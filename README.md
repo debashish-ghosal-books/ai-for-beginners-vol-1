@@ -29,7 +29,7 @@ Leave names, account numbers, and private details out, or use placeholders such 
 
 | Folder | What it holds |
 |---|---|
-| [`prompts/`](prompts/) | The book's 305 numbered prompts, the five guardrail phrases, and the Fresh-Start Summary, one file per chapter |
+| [`prompts/`](prompts/) | The book's 305 numbered prompts, the five guardrail phrases, and the Fresh-Start Summary, one file per chapter, plus a desk cheat sheet with your context card and 10 rescue follow-ups |
 
 ## About the Author
 

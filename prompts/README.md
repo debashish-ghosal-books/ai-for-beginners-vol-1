@@ -4,6 +4,7 @@ Every prompt from the book, one file per chapter. Click the copy button on a box
 
 | Chapter | Prompts |
 |---|---|
+| [Desk cheat sheet and context card](00-desk-cheat-sheet.md) | 16 |
 | [1. Why Your AI Chat Feels Hit-or-Miss (And How to Fix It in 30 Seconds)](01-why-your-ai-chat-feels-hit-or-miss.md) | 10 |
 | [2. The 5 Magic Phrases That Stop Fluff, Guessing, and Robotic Tone](02-the-5-magic-phrases-that-stop-fluff-guessing-and-robotic-tone.md) | 17 |
 | [3. The 3-Round Chat Rhythm (Explore, Draft, Polish)](03-the-3-round-chat-rhythm-explore-draft-polish.md) | 11 |
