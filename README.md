@@ -12,7 +12,7 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 
 The book is for people who want real help from AI chat without becoming tech experts. It teaches a four-part way of asking (context, task, rules, format), five short phrases that keep replies honest, and a three-round rhythm for bigger jobs. Then it gives ready-made prompts for 25 areas of work and life, from email and meetings to money, cooking, travel, and home.
 
-- Status: Coming soon
+- Status: Coming February 2027
 
 <br clear="right">
 
