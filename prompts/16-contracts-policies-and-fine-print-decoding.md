@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Plain-English Translation
 
 ```text
-Explain the clause below in plain English for someone with no legal background. Say what it requires me to do, what it requires the other party to do, and what happens if someone does not follow it. Stay faithful to the wording, do not add terms that are not there, and tell me which words you are least sure about. Remind me that this is not legal advice.
+Explain the clause below in plain English for someone with no legal background. Say what it requires me to do, what it requires the other party to do, and what happens if someone doesn't follow it. Stay faithful to the wording, don't add terms that aren't there, and tell me which words you're least sure about. Remind me that this isn't legal advice.
 --- CLAUSE START ---
 [Paste the clause]
 --- CLAUSE END ---
@@ -23,7 +23,7 @@ From the agreement below, list every date, deadline, notice period, and payment 
 ### 3. Renewal, Cancellation, and Fine Print on Leaving
 
 ```text
-In the text below, find everything about how the agreement renews, how I can cancel or end it, how much notice I must give, and what fees or penalties apply. Quote each relevant sentence word for word with its section number, and then explain it in one plain sentence. If the text does not cover one of these points, say "Not covered."
+In the text below, find everything about how the agreement renews, how I can cancel or end it, how much notice I must give, and what fees or penalties apply. Quote each relevant sentence word for word with its section number, and then explain it in one plain sentence. If the text doesn't cover one of these points, say "Not covered."
 --- TEXT START ---
 [Paste the text]
 --- TEXT END ---
@@ -41,7 +41,7 @@ Read the agreement below from my point of view as the [tenant / customer / emplo
 ### 5. Questions to Ask Before I Sign
 
 ```text
-I am about to sign [type of agreement] with [who]. Based on the text below, write 10 questions I should ask before signing, grouped under Costs, Time, Risks, and Leaving. Put the 3 most important first, and say in a line why each matters. Use only the text.
+I'm about to sign [type of agreement] with [who]. Based on the text below, write 10 questions I should ask before signing, grouped under Costs, Time, Risks, and Leaving. Put the 3 most important first, and say in a line why each matters. Use only the text.
 --- AGREEMENT START ---
 [Paste the agreement]
 --- AGREEMENT END ---
@@ -50,7 +50,7 @@ I am about to sign [type of agreement] with [who]. Based on the text below, writ
 ### 6. Compare Two Versions
 
 ```text
-Compare the old and new versions of the text below. List every change in a table with: Section, Old Wording, New Wording, and What It Changes for Me in plain English. Include small changes to numbers, dates, and words such as "may" and "must." If nothing changed in a section, do not list it.
+Compare the old and new versions of the text below. List every change in a table with: Section, Old Wording, New Wording, and What It Changes for Me in plain English. Include small changes to numbers, dates, and words such as "may" and "must." If nothing changed in a section, don't list it.
 --- OLD VERSION START ---
 [Paste]
 --- OLD VERSION END ---
@@ -63,7 +63,7 @@ Compare the old and new versions of the text below. List every change in a table
 ### 7. Every Fee and Penalty in One Table
 
 ```text
-List every fee, charge, penalty, deposit, and price increase mentioned in the text below, in a table with the columns: What, Amount, When It Applies, and Section. Copy amounts exactly as written. Write "Not stated" where an amount is not given, and list any wording about changes to fees.
+List every fee, charge, penalty, deposit, and price increase mentioned in the text below, in a table with the columns: What, Amount, When It Applies, and Section. Copy amounts exactly as written. Write "Not stated" where an amount isn't given, and list any wording about changes to fees.
 --- TEXT START ---
 [Paste the text]
 --- TEXT END ---
@@ -72,7 +72,7 @@ List every fee, charge, penalty, deposit, and price increase mentioned in the te
 ### 8. Insurance: What Is Covered and What Is Not
 
 ```text
-From the insurance policy text below, explain in plain English what is covered, what is not covered (exclusions), what I must do to make a claim, any deductible or limits, and any deadlines. Quote the section for each point. Then list 8 questions I should ask the insurer to be sure I understand it.
+From the insurance policy text below, explain in plain English what's covered, what isn't covered (exclusions), what I must do to make a claim, any deductible or limits, and any deadlines. Quote the section for each point. Then list 8 questions I should ask the insurer so I know I understand it.
 --- POLICY START ---
 [Paste the policy text]
 --- POLICY END ---

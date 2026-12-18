@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Explain It With an Everyday Analogy
 
 ```text
-Explain [concept] using an everyday analogy from [cooking, sports, travel, or something I know: ___]. Use plain words, in about 120 words. Then tell me one place where the analogy breaks down, so I do not take it too far, and ask me one question to check what I understood.
+Explain [concept] using an everyday analogy from [cooking, sports, travel, or something I know: ___]. Use plain words, in about 120 words. Then tell me one place where the analogy breaks down, so I don't take it too far, and ask me one question to check what I understood.
 ```
 
 ### 2. Explain It at Three Levels
@@ -32,7 +32,7 @@ Turn my notes below into 15 flashcards. Put a question on the front and a short 
 ### 5. Quiz Me, One Question at a Time
 
 ```text
-Quiz me on [topic]. Ask one question at a time and wait for my answer. After each answer, tell me whether I was right, explain briefly, and ask the next question, making them a little harder if I am doing well and easier if I struggle. After 8 questions, tell me what to review.
+Quiz me on [topic]. Ask one question at a time and wait for my answer. After each answer, tell me whether I was right, explain briefly, and ask the next question. Make the questions a little harder if I'm doing well and easier if I struggle. After 8 questions, tell me what to review.
 ```
 
 ### 6. Practice a Language in Conversation
@@ -44,13 +44,13 @@ Be my conversation partner for practicing [language]. My level is [beginner / in
 ### 7. Troubleshoot My Mistakes
 
 ```text
-I am learning [skill] and I keep having trouble with [problem]. Here is what I did and what happened: [description or example]. List the 3 most likely reasons, tell me how I can tell which one it is, and give me one small exercise for each. Ask me questions if you need more detail.
+I'm learning [skill] and I keep having trouble with [problem]. Here is what I did and what happened: [description or example]. List the 3 most likely reasons, tell me how I can tell which one it is, and give me one small exercise for each. Ask me questions if you need more detail.
 ```
 
 ### 8. Teach It Back
 
 ```text
-I am going to explain [topic] in my own words, as if teaching a friend. Listen, then tell me what I explained well, what I got wrong or left out, and one question a curious student might ask that I could not answer. Do not correct me until I finish.
+I'm going to explain [topic] in my own words, as if teaching a friend. Listen, then tell me what I explained well, what I got wrong or left out, and one question a curious student might ask that I could not answer. Don't correct me until I finish.
 --- MY EXPLANATION START ---
 [Paste or type your explanation]
 --- MY EXPLANATION END ---

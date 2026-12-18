@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Describe It, Get the Formula
 
 ```text
-I am using [Excel or Google Sheets]. My data is in columns: A is [what], B is [what], C is [what], with headings in row 1 and data from row 2 to row [number]. I want to [describe what you want in plain words]. Give me the exact formula to put in cell [cell], explain in 2 sentences how it works, and tell me what to check if it shows an error.
+I'm using [Excel or Google Sheets]. My data is in columns: A is [what], B is [what], C is [what], with headings in row 1 and data from row 2 to row [number]. I want to [describe what you want in plain words]. Give me the exact formula to put in cell [cell], explain in 2 sentences how it works, and tell me what to check if it shows an error.
 ```
 
 ### 2. Explain a Formula I Inherited
@@ -20,53 +20,62 @@ Explain this formula in plain English, step by step, as if to someone new to spr
 This formula gives me [the error or wrong result]: [paste the formula]. My data looks like this: [paste 3 to 5 sample rows, with any private details removed]. Tell me the most likely cause, give a corrected formula, and explain what was wrong in one sentence.
 ```
 
-### 4. Trends and Outliers in Pasted Data
+### 4. Match Two Lists
 
 ```text
-Look at the data below. Describe in plain words the 3 most noticeable patterns, any values that look unusually high or low, and anything that might be a data entry mistake. Do not explain causes unless the data shows them. Tell me which numbers you checked, so I can verify them in my sheet.
+I'm using [Excel or Google Sheets]. List 1 is in column A, with headings in row 1, and it holds [what, such as invoices sent]. List 2 is in column D, and it holds [what, such as payments received]. I want to find the items in List 1 that are not in List 2. Give me one formula that marks each row in List 1 as "Found" or "Missing," tell me which cell to put it in, and explain in 2 sentences how it works. Then tell me what could cause a false "Missing," such as extra spaces or different spelling.
+```
+
+### 5. Highlight What Needs Attention
+
+```text
+I'm using [Excel or Google Sheets]. My data is in rows 2 to [number], and column [letter] holds [what, such as the due date]. I want a row to turn [color] when [condition in plain words, such as the due date is in the past and the status is not Done]. Give me the click-by-click steps for my app and the exact rule or formula to enter. Tell me what to check if the whole sheet changes color instead of only the rows I meant.
+```
+
+### 6. A Summary Table, Click by Click
+
+```text
+I'm using [Excel or Google Sheets]. My data has these columns: [list each column with one or two example values]. I want a summary table that shows [what to total or count] for each [group, such as each month or each person]. Walk me through making a pivot table one click at a time, and tell me which column goes under Rows, Columns, Values, and Filters. Then give me one quick way to check that the totals match my original data.
+```
+
+### 7. Trends and Outliers in Pasted Data
+
+```text
+Look at the data below. Describe in plain words the 3 most noticeable patterns, any values that look unusually high or low, and anything that might be a data entry mistake. Don't explain causes unless the data shows them. Tell me which numbers you checked, so I can verify them in my sheet.
 --- DATA START ---
 [Paste a small table, with private details removed]
 --- DATA END ---
 ```
 
-### 5. Messy Comments to Clean Categories
-
-```text
-Sort the comments below into 5 to 8 clear categories. Show a table with the category name, a one-line description, how many comments fall into it, and two example comments. Put anything that does not fit in "Other." If you are unsure where a comment belongs, put it in "Other" and do not force it.
---- COMMENTS START ---
-[Paste the comments, with names removed]
---- COMMENTS END ---
-```
-
-### 6. Clean Up Messy Entries
+### 8. Clean Up Messy Entries
 
 ```text
 My column has entries typed inconsistently, for example: [paste 5 to 8 samples]. Tell me how to clean them in [Excel or Google Sheets], with the exact steps or formulas, so that all entries match this format: [format you want]. Warn me about any entries that might get changed incorrectly.
 ```
 
-### 7. A Table to Three Sentences
+### 9. A Table to Three Sentences
 
 ```text
-Turn the table below into a three-sentence takeaway for [boss or audience]. Sentence 1 says what happened, sentence 2 says what it means, and sentence 3 says what I recommend or what to watch next. Use only numbers from the table, copied exactly, and add no explanations that the data does not show.
+Turn the table below into a three-sentence takeaway for [boss or audience]. Sentence 1 says what happened, sentence 2 says what it means, and sentence 3 says what I recommend or what to watch next. Use only numbers from the table, copied exactly, and don't add explanations that the data doesn't show.
 --- TABLE START ---
 [Paste the table]
 --- TABLE END ---
 ```
 
-### 8. Design a Simple Tracker
+### 10. Design a Simple Tracker
 
 ```text
 I want a spreadsheet to track [what, such as invoices, a job search, or household expenses]. Suggest the columns I need, what kind of data goes in each, which columns should be dropdowns, and 3 simple summaries I would like to see at the top. Keep it simple enough for one person to maintain.
 ```
 
-### 9. Pick the Right Chart
+### 11. Pick the Right Chart
 
 ```text
 I want to show [what I want people to see] to [audience]. My data is [describe the data]. Recommend the best chart type and one alternative, explain why in one sentence each, and tell me which labels, colors, and title would make it easy to read. Suggest what to leave out.
 ```
 
-### 10. Sanity-Check My Numbers
+### 12. Sanity-Check My Numbers
 
 ```text
-Here are my numbers and what I calculated: [paste]. Check the logic, not just the arithmetic. Does the calculation answer the question I asked? Are the units consistent? Is anything double-counted or missing? Show your steps, and tell me which results I should confirm in the spreadsheet itself.
+Here are my numbers and what I calculated: [paste]. Check the logic as well as the arithmetic. Does the calculation answer the question I asked, are the units consistent, and is anything double-counted or missing? Show your steps, and tell me which results I should confirm in the spreadsheet itself.
 ```

@@ -5,19 +5,19 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. The Story Arc Architect
 
 ```text
-I am giving a [length]-minute talk on [topic] to [audience]. Their main concern is [concern]. Do not write slides yet. Suggest 2 different story arcs, such as problem to solution or past to present to future. For each, give a one-line description, the 4 to 6 main beats, and when to pick it. Use only the information I gave you.
+I'm giving a [length]-minute talk on [topic] to [audience]. Their main concern is [concern]. Don't write slides yet. Suggest 2 different story arcs, such as problem to solution or past to present to future. For each, give a one-line description, the 4 to 6 main beats, and when to pick it. Use only the information I gave you.
 ```
 
-### 2. What This Audience Really Cares About
+### 2. Your Audience's Top Concerns
 
 ```text
-My audience is [who they are and their roles]. I am presenting [topic] and want them to [decision or action]. List the 5 questions they are most likely thinking before I say a word, and the 3 things that would make them stop listening. Mark anything you are guessing rather than knowing.
+My audience is [who they are and their roles]. I'm presenting [topic] and want them to [decision or action]. List the 5 questions they are most likely thinking before I say a word, and the 3 things that would make them stop listening. Mark anything you're guessing rather than knowing.
 ```
 
 ### 3. Messy Notes to a Slide Outline
 
 ```text
-Turn the notes below into an outline for a [number]-slide deck for [audience]. Give each slide a one-line headline that states a takeaway and 2 to 3 supporting points taken only from my notes. Put anything in my notes that does not fit in a separate list called Leftovers. Do not add facts, numbers, or examples I did not give you.
+Turn the notes below into an outline for a [number]-slide deck for [audience]. Give each slide a one-line headline that states a takeaway and 2 to 3 supporting points taken only from my notes. Put anything in my notes that doesn't fit in a separate list called Leftovers. Don't add facts, numbers, or examples I didn't give you.
 --- NOTES START ---
 [Paste your notes]
 --- NOTES END ---
@@ -26,7 +26,7 @@ Turn the notes below into an outline for a [number]-slide deck for [audience]. G
 ### 4. Takeaway Headlines
 
 ```text
-Rewrite each slide title below as a takeaway headline: a short sentence of 12 words or fewer that tells the audience what to conclude from the slide. Keep every number as written, and do not make claims stronger than the content supports.
+Rewrite each slide title below as a takeaway headline: a short sentence of 12 words or fewer that tells the audience what to conclude from the slide. Keep every number as written, and don't make claims stronger than the content supports.
 --- TITLES AND CONTENT START ---
 [Paste each slide title and its main points]
 --- TITLES AND CONTENT END ---
@@ -44,7 +44,7 @@ Trim the slide text below to a headline and no more than 3 bullets of 8 words or
 ### 6. Speaker Notes in Your Own Voice
 
 ```text
-Write speaker notes for the slide below, about 60 words, in a natural spoken voice with short sentences, as if I were talking to a colleague. Use this sample of my own writing to match my voice: "[paste 3 to 4 sentences you wrote]." Use only the facts on the slide and the notes I gave, and add no new claims.
+Write speaker notes for the slide below, about 60 words, in a natural spoken voice with short sentences, as if I were talking to a colleague. Use this sample of my own writing to match my voice: "[paste 3 to 4 sentences you wrote]." Use only the facts on the slide and the notes I gave, and don't add new claims.
 --- SLIDE START ---
 [Paste the slide]
 --- SLIDE END ---
@@ -68,7 +68,7 @@ Write 3 different openings of about 30 seconds for my talk on [topic] to [audien
 ### 9. The Skeptical Audience Member
 
 ```text
-Act as a skeptical [role, e.g., finance director / customer / senior leader] listening to my presentation summary below. Ask me the 7 toughest questions you would raise, from hardest to easiest, and for each one add a two-sentence answer I could give based only on my summary. Where my summary has no answer, write "I would need to find out."
+Act as a skeptical [role, such as finance director, customer, or senior leader] listening to my presentation summary below. Ask me the 7 toughest questions you would raise, from hardest to easiest, and for each one add a two-sentence answer I could give based only on my summary. Where my summary has no answer, write "I would need to find out."
 --- SUMMARY START ---
 [Paste your summary]
 --- SUMMARY END ---
@@ -86,5 +86,5 @@ My talk is [original length] minutes and I have just been given [new length]. He
 ### 11. A Strong Close and a Clear Ask
 
 ```text
-Write 3 closing options for my talk, each under 40 words and ending with a clear ask. The ask is: [what I want the audience to do or decide]. Make one practical, one inspiring, and one direct. Do not promise outcomes or numbers that are not in my summary.
+Write 3 closing options for my talk, each under 40 words and ending with a clear ask. The ask is: [what I want the audience to do or decide]. Make one practical, one inspiring, and one direct. Don't promise outcomes or numbers that aren't in my summary.
 ```

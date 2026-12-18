@@ -7,7 +7,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### Fresh-Start Summary
 
 ```text
-Summarize what we have decided so far in 5 short bullets that I can paste into a new chat: the goal, the audience, the approach we chose, the facts that matter, and what is left to do. Use only what we discussed. If something was never settled, write "Not stated."
+Summarize what we have decided so far in 5 short bullets that I can paste into a new chat: the goal, the audience, the approach we chose, the facts that matter, and what's left to do. Use only what we discussed. If something was never settled, write "Not stated."
 ```
 
 ## Three-round workflows
@@ -17,7 +17,7 @@ Summarize what we have decided so far in 5 short bullets that I can paste into a
 **Round 1: Explore**
 
 ```text
-I need to decline [a request] from [person or role]. Do not write the message yet. Suggest 3 genuinely different ways to say no, such as a clean no, a no with an alternative, and a not-now, with one sentence on when to pick each.
+I need to decline [a request] from [person or role]. Don't write the message yet. Suggest 3 really different ways to say no, such as a clean no, a no with an alternative, and a not-now, with one sentence on when to pick each.
 ```
 
 **Round 2: Draft**
@@ -37,7 +37,7 @@ Read it as [person]. Tell me how it lands and which one change would make it kin
 **Round 1: Explore**
 
 ```text
-I am leading a [length] meeting about [topic] with [who is attending]. Ask me up to 4 short questions about the decisions we need to make, then suggest 2 different ways to structure the time.
+I'm leading a [length] meeting about [topic] with [who is attending]. Ask me up to 4 short questions about the decisions we need to make, then suggest 2 different ways to structure the time.
 ```
 
 **Round 2: Draft**
@@ -57,7 +57,7 @@ Check the agenda for any item that will probably run long or has no clear owner.
 **Round 1: Explore**
 
 ```text
-My topic is [topic] and my audience is [audience]. Do not write slides. Suggest 2 different story arcs, and tell me the one question this audience cares about most.
+My topic is [topic] and my audience is [audience]. Don't write slides. Suggest 2 different story arcs, and tell me the one question this audience cares about most.
 ```
 
 **Round 2: Draft**
@@ -77,13 +77,13 @@ Act as a skeptical member of the audience and list the 3 toughest questions. For
 **Round 1: Explore**
 
 ```text
-I am deciding between [Option A] and [Option B]. Ask me up to 4 short questions about what matters most to me, then list the criteria you would use to compare them and ask me to rate each one from 1 to 5 for importance.
+I'm deciding between [Option A] and [Option B]. Ask me up to 4 short questions about what matters most to me, then list the criteria you would use to compare them and ask me to rate each one from 1 to 5 for importance.
 ```
 
 **Round 2: Draft**
 
 ```text
-Build a simple table that scores each option from 1 to 5 on each criterion, weighted by the importance I gave. Use only my facts, and mark every score that is a guess.
+Build a simple table that scores each option from 1 to 5 on each criterion, weighted by the importance I gave. Use only my facts, and mark every score that's a guess.
 ```
 
 **Round 3: Polish**
@@ -92,7 +92,7 @@ Build a simple table that scores each option from 1 to 5 on each criterion, weig
 Imagine I chose the top option and it failed six months from now. Give me 3 reasons it could have failed and one thing I can check today to prevent each.
 ```
 
-### 5. A Week That Actually Fits
+### 5. A Week That Fits
 
 **Round 1: Explore**
 
@@ -106,7 +106,7 @@ Here is everything on my plate this week. Sort it by impact and effort, and tell
 **Round 2: Draft**
 
 ```text
-Build a realistic schedule for the items I am keeping. My fixed commitments are [meetings and deadlines]. Leave buffer time each day.
+Build a realistic schedule for the items I'm keeping. My fixed commitments are [meetings and deadlines]. Leave buffer time each day.
 ```
 
 **Round 3: Polish**
@@ -140,19 +140,19 @@ Read it as the person who must say yes. List the 2 objections they would raise, 
 **Round 1: Explore**
 
 ```text
-I have a meeting about [topic] with [person or team] on [day]. In plain English, list the 5 things a smart newcomer should understand and the 3 terms I should know. Tell me which parts you are least sure about.
+I have a meeting about [topic] with [person or team] on [day]. In plain English, list the 5 things a smart newcomer should understand and the 3 terms I should know. Tell me which parts you're least sure about.
 ```
 
 **Round 2: Draft**
 
 ```text
-Turn that into a one-page briefing: key points, plain-English definitions, and 5 questions I can ask in the meeting.
+Turn that into a one-page briefing: main points, plain-English definitions, and 5 questions I can ask in the meeting.
 ```
 
 **Round 3: Polish**
 
 ```text
-Label each key point "well established", "check before you rely on it", or "depends on the situation." Then give me the final briefing.
+Mark every number, date, rule, or name in the briefing with "Check this," since those can be out of date. Then give me the final briefing and a short list of what to verify before the meeting.
 ```
 
 ### 8. Interview Preparation
@@ -182,18 +182,18 @@ Write a 4 to 5 sentence answer for each of the 5 problems, in my natural voice, 
 Act as the interviewer. Ask me one tough follow-up question on each answer, wait for my reply, and then tell me how to tighten it.
 ```
 
-### 9. A Trip That Is Not Exhausting
+### 9. A Trip That Isn't Exhausting
 
 **Round 1: Explore**
 
 ```text
-I am planning [number] days in [place] with [who is traveling]. Ask me up to 4 short questions about pace, budget, and must-sees, then suggest 2 different itinerary styles.
+I'm planning [number] days in [place] with [who is traveling]. Ask me up to 4 short questions about pace, budget, and must-sees, then suggest 2 different itinerary styles.
 ```
 
 **Round 2: Draft**
 
 ```text
-Build a day-by-day plan in style [A], with no more than [3] stops a day and a rest break after lunch. Do not guess prices or opening hours. Write "Check before you go" for anything that can change.
+Build a day-by-day plan in style [A], with no more than [3] stops a day and a rest break after lunch. Don't guess prices or opening hours. Write "Check before you go" for anything that can change.
 ```
 
 **Round 3: Polish**

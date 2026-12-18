@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Voice Notes to a Clean Outline
 
 ```text
-Below is a rough voice transcript of my thoughts about [topic]. Turn it into an outline for a [document type] for [audience], with a working title, 4 to 6 main sections, and 2 to 3 bullet points under each. Keep my ideas and my order where it makes sense, and put anything that does not fit under "Parked." Add nothing I did not say.
+Below is a rough voice transcript of my thoughts about [topic]. Turn it into an outline for a [document type] for [audience], with a working title, 4 to 6 main sections, and 2 to 3 bullet points under each. Keep my ideas and my order where it makes sense, and put anything that doesn't fit under "Parked." Don't add anything I didn't say.
 --- TRANSCRIPT START ---
 [Paste your transcript]
 --- TRANSCRIPT END ---
@@ -14,7 +14,7 @@ Below is a rough voice transcript of my thoughts about [topic]. Turn it into an 
 ### 2. Outline to a First Draft
 
 ```text
-Write a first draft from the outline below, about [length] words, for [audience], in a [plain and direct] tone. Use only the points in the outline and the facts I list here: [facts]. Where a fact or example is missing, write "[ADD: what is needed]." Do not invent numbers or quotes.
+Write a first draft from the outline below, about [length] words, for [audience], in a [plain and direct] tone. Use only the points in the outline and the facts I list here: [facts]. Where a fact or example is missing, write "[ADD: what's needed]." Don't invent numbers or quotes.
 --- OUTLINE START ---
 [Paste your outline]
 --- OUTLINE END ---
@@ -32,7 +32,7 @@ Write a one-page proposal for [idea] addressed to [decision-maker]. Use these he
 ### 4. An Executive Summary
 
 ```text
-Write an executive summary of about [150] words for the report below, for [reader]. Include the purpose, the 3 most important findings with their numbers copied exactly, what I recommend, and the decision needed. Do not add anything the report does not say.
+Write an executive summary of about [150] words for the report below, for [reader]. Include the purpose, the 3 most important findings with their numbers copied exactly, what I recommend, and the decision needed. Don't add anything the report doesn't say.
 --- REPORT START ---
 [Paste the report]
 --- REPORT END ---
@@ -41,7 +41,7 @@ Write an executive summary of about [150] words for the report below, for [reade
 ### 5. One Report, Three Audiences
 
 ```text
-Adapt the report below for three audiences: (1) my executive team, in 5 sentences focused on decisions and risks, (2) the team doing the work, in a bullet list of what changes for them, and (3) customers, in plain language focused on what is in it for them. Keep every fact consistent across the three versions, and use no facts that the report does not give.
+Adapt the report below for three audiences: (1) my executive team, in 5 sentences focused on decisions and risks, (2) the team doing the work, in a bullet list of what changes for them, and (3) customers, in plain language focused on what's in it for them. Keep every fact consistent across the three versions, and don't use facts that the report doesn't give.
 --- REPORT START ---
 [Paste the report]
 --- REPORT END ---
@@ -65,7 +65,7 @@ I need to write a [type of document] about [topic] for [reader], who will use it
 ### 8. Find the Ask
 
 ```text
-Read the draft below and tell me: what is the one thing the reader should decide or do after reading it? Is that ask clear, specific, and placed where they will see it? Show me where it appears now, and suggest a stronger wording and a better placement. Do not change the facts.
+Read the draft below and tell me: what's the one thing the reader should decide or do after reading it? Is that ask clear, specific, and placed where they will see it? Show me where it appears now, and suggest a stronger wording and a better placement. Don't change the facts.
 --- DRAFT START ---
 [Paste the draft]
 --- DRAFT END ---
@@ -74,7 +74,7 @@ Read the draft below and tell me: what is the one thing the reader should decide
 ### 9. The "So What?" Paragraph
 
 ```text
-Below are my findings. Write one paragraph for [audience] that explains what they mean, why they matter for [goal], and what the reader might do about them. Use only my findings, state clearly what the data does not tell us, and avoid claims of cause unless I state one.
+Below are my findings. Write one paragraph for [audience] that explains what they mean, why they matter for [goal], and what the reader might do about them. Use only my findings, state clearly what the data doesn't tell us, and avoid claims of cause unless I state one.
 --- FINDINGS START ---
 [Paste your findings]
 --- FINDINGS END ---

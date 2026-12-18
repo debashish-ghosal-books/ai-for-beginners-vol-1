@@ -11,7 +11,7 @@ I have these ingredients: [list]. I also always have [pantry basics, such as oil
 ### 2. A Five-Day Family Meal Plan
 
 ```text
-Plan 5 dinners for [number] people. Dietary needs and dislikes: [list, including any allergies]. Weeknight cooking time: [minutes]. Budget level: [low / medium]. Include one meal that makes leftovers for lunch and one very quick meal for a busy night. Keep the recipes simple, and give a one-line description of each dinner.
+Plan 5 dinners for [number] people. Dietary needs and dislikes: [list, including any allergies]. Weeknight cooking time: [minutes]. Budget level: [low / medium]. Include one meal that makes leftovers for lunch and one quick meal for a busy night. Use simple recipes, and give a one-line description of each dinner.
 ```
 
 ### 3. A Grocery List by Store Aisle
@@ -26,7 +26,7 @@ Turn the meal plan below into a grocery list grouped by store section: produce, 
 ### 4. Scale a Recipe Up or Down
 
 ```text
-Scale the recipe below from [number] servings to [number] servings. Show each ingredient with the new amount, and note anything that does not scale in a straight line, such as seasoning, baking time, pan size, and baking ingredients. Keep my original units, and tell me which amounts to taste and adjust.
+Scale the recipe below from [number] servings to [number] servings. Show each ingredient with the new amount, and note anything that doesn't scale in a straight line, such as seasoning, baking time, pan size, and baking ingredients. Keep my original units, and tell me which amounts to taste and adjust.
 --- RECIPE START ---
 [Paste the recipe]
 --- RECIPE END ---
@@ -35,13 +35,13 @@ Scale the recipe below from [number] servings to [number] servings. Show each in
 ### 5. Swap an Ingredient
 
 ```text
-I am making [dish] and I do not have [ingredient]. Suggest 3 substitutes I might have at home, and tell me how each could change the taste, the texture, and the amounts. If the missing ingredient is important to the recipe, say so. My dietary limits: [list].
+I'm making [dish] and I don't have [ingredient]. Suggest 3 substitutes I might have at home, and tell me how each could change the taste, the texture, and the amounts. If the missing ingredient is important to the recipe, say so. My dietary limits: [list].
 ```
 
 ### 6. Use It Up Before It Spoils
 
 ```text
-These items need to be used within a few days: [list with how long each has been in the house]. Suggest a 3-day plan of simple meals and snacks that uses them up, with one idea for freezing or saving each item if I cannot get to it. Remind me to check food safety guidance from a trusted source when in doubt.
+These items need to be used within a few days: [list with how long each has been in the house]. Suggest a 3-day plan of simple meals and snacks that uses them up, with one idea for freezing or saving each item if I can't get to it. Remind me to check food safety guidance from a trusted source when in doubt.
 ```
 
 ### 7. A 30-Minute Weeknight Menu
@@ -60,10 +60,4 @@ I have [90 minutes] on Sunday to prepare food for the week for [number] people. 
 
 ```text
 Suggest a kid-friendly version of [dish] for [age]-year-olds who dislike [foods]. Keep the same basic ingredients where possible, and suggest 3 ways to serve it, such as in a wrap, separated on a plate, or as a build-your-own meal. Include one way to involve the child in making it.
-```
-
-### 10. A Leftover Makeover
-
-```text
-I have leftover [food]. Suggest 5 different ways to turn it into a new meal, such as a soup, a wrap, a salad, a fried rice, or a pasta. For each, give the extra ingredients I will need and a 3-step method. Tell me how long leftovers are generally kept, and remind me to follow trusted food-safety guidance.
 ```

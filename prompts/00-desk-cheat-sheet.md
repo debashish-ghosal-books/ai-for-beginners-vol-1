@@ -9,10 +9,10 @@ About Me (Use This Context for My Request):
 
 - My Role & Work: [e.g., Operations manager at a 40-person retail company / freelance graphic designer]
 - My Typical Audience: [e.g., busy store leads, non-technical clients, and vendors]
-- My Natural Voice: [e.g., warm, plain-spoken, practical, and concise—never stiff or buzzword-heavy]
+- My Natural Voice: [e.g., warm, plain-spoken, practical, and concise]
 - Default Formatting Preference: [e.g., short paragraphs, clear bold headers, and bullet points under 150 words unless I ask for more]
 - Words or Habits to Avoid: [e.g., no exclamation points, no "delve/leverage/tapestry," no long intros]
-- Accuracy Rule: [e.g., never guess missing facts—ask me up to 3 quick questions if anything is unclear]
+- Accuracy Rule: [e.g., never guess missing facts. Ask me up to 3 quick questions if anything is unclear]
 ```
 
 ## Guardrail Phrases, Short Versions
@@ -23,7 +23,7 @@ About Me (Use This Context for My Request):
 Do not guess or invent missing details. Ask me up to 3 short questions first.
 ```
 
-**Kill fluff**
+**Cut fluff**
 
 ```text
 Write like a calm, direct colleague. Skip intros, conclusions, buzzwords, and exclamation points.
@@ -38,7 +38,7 @@ Use only the facts provided below. Write 'Not stated' if a detail is missing.
 **Force variety**
 
 ```text
-Give me 3 genuinely different options—not slight rewrites—and state when to pick each.
+Give me 3 really different options, not slight rewrites, and state when to pick each.
 ```
 
 **Test blind spots**
@@ -50,7 +50,7 @@ Do not flatter me. List the top 2 flaws or risks in this idea before suggesting 
 ## Rescue Follow-Ups, When the First Reply Misses
 
 ```text
-Start directly with the answer—cut the opening and closing paragraphs.
+Start directly with the answer. Cut the opening and closing paragraphs.
 ```
 
 ```text
@@ -82,9 +82,9 @@ Now act as [reader/customer/boss] and tell me what questions you still have.
 ```
 
 ```text
-Now poke holes in your own answer—what did you miss?
+Now poke holes in your own answer. What did you miss?
 ```
 
 ```text
-Too stiff—rewrite this like I'm texting a trusted colleague.
+Too stiff. Rewrite this like I'm texting a trusted colleague.
 ```

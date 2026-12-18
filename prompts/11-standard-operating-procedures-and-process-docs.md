@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Ramble to Checklist
 
 ```text
-Below is a rough explanation of how I do [process], typed or dictated as I thought of it. Turn it into a numbered checklist for someone doing it the first time. Put the steps in the order they happen, keep each step to one action, and add a "Check" line where a mistake is easy to make. If a step is unclear or missing, write "Question for [my name]" and do not guess.
+Below is a rough explanation of how I do [process], typed or dictated as I thought of it. Turn it into a numbered checklist for someone doing it the first time. Put the steps in the order they happen, keep each step to one action, and add a "Check" line where a mistake is easy to make. If a step is unclear or missing, write "Question for [my name]" and don't guess.
 --- EXPLANATION START ---
 [Paste your notes or transcript]
 --- EXPLANATION END ---
@@ -23,7 +23,7 @@ Write a standard operating procedure from my notes. Use these sections: Purpose,
 ### 3. The Gap Finder
 
 ```text
-Read the process below as if you were a new teammate doing it alone for the first time. List every place where you would get stuck: undefined terms, missing steps, unclear decisions, or places where I assume something I did not say. For each, ask one question that would fix it.
+Read the process below as if you were a new teammate doing it alone for the first time. List every place where you would get stuck: undefined terms, missing steps, unclear decisions, or places where I assume something I didn't say. For each, ask one question that would fix it.
 --- PROCESS START ---
 [Paste your process]
 --- PROCESS END ---
@@ -50,7 +50,7 @@ I will be away from [date] to [date]. Turn my notes into a handoff guide for [na
 ### 6. A Long Policy to One Clear Page
 
 ```text
-Summarize the policy below in plain English on one page: who it applies to, the 5 most important rules, what happens if someone does not follow them, and who to ask with questions. Stay faithful to the text, add no rules that are not there, and write "Not stated" where the policy is silent. Add the section number for each rule so a reader can check the original.
+Summarize the policy below in plain English on one page: who it applies to, the 5 most important rules, what happens if someone doesn't follow them, and who to ask with questions. Stay faithful to the text, don't add rules that aren't there, and write "Not stated" where the policy is silent. Add the section number for each rule so a reader can check the original.
 --- POLICY START ---
 [Paste the policy text]
 --- POLICY END ---
@@ -68,25 +68,7 @@ Below are notes on mistakes we have made doing [task]. Turn them into a pre-flig
 ### 8. Rewrite for a Total Beginner
 
 ```text
-Rewrite the document below for someone who has never worked here. Replace shorthand and acronyms with plain words, or add a short definition the first time each appears. Keep every step and fact, and do not remove any step. List the terms you defined at the end.
---- DOCUMENT START ---
-[Paste the document]
---- DOCUMENT END ---
-```
-
-### 9. Decision Rules in a Table
-
-```text
-Turn my explanation of how I decide [type of decision] into a simple table with the columns "If this is true," "Then do this," and "Notes." Use only the rules in my explanation, and add a final row called "When in doubt" that says who to ask.
---- EXPLANATION START ---
-[Paste your explanation]
---- EXPLANATION END ---
-```
-
-### 10. A Quarterly Process Review
-
-```text
-Here is a process document and a list of things that have changed since it was written ([changes]). List every step that may be out of date, suggest an updated version of each, and mark any step you cannot judge with "Owner to check." Then write a one-line change note with today's date.
+Rewrite the document below for someone who has never worked here. Replace shorthand and acronyms with plain words, or add a short definition the first time each appears. Keep every step and fact, and don't remove any step. List the terms you defined at the end.
 --- DOCUMENT START ---
 [Paste the document]
 --- DOCUMENT END ---

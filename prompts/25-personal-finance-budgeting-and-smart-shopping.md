@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Sort My Month's Spending
 
 ```text
-Below is a list of my spending last month, with names of stores and amounts. Sort it into categories (for example housing, food, transport, subscriptions, fun, and other), and show a table with each category and its total. Do not change any amount. If an item could belong in two categories, put it in the more likely one and tell me which items you were unsure about. Then tell me the three biggest categories.
+Below is a list of my spending last month, with names of stores and amounts. Sort it into categories (such as housing, food, transport, subscriptions, fun, and other), and show a table with each category and its total. Don't change any amount. If an item could belong in two categories, put it in the more likely one and tell me which items you were unsure about. Then tell me the three biggest categories.
 --- SPENDING START ---
 [Paste your list, with account numbers removed]
 --- SPENDING END ---
@@ -14,7 +14,7 @@ Below is a list of my spending last month, with names of stores and amounts. Sor
 ### 2. Find the Quiet Leaks
 
 ```text
-From the list below, point out charges that look like subscriptions or repeating payments. For each, show the name, the amount, and how often it appears. Then give me a short list of questions to ask myself about each one, such as "Did I use this in the last month?" Do not tell me to cancel anything. I will decide.
+From the list below, point out charges that look like subscriptions or repeating payments. For each, show the name, the amount, and how often it appears. Then give me a short list of questions to ask myself about each one, such as "Did I use this in the last month?" Don't tell me to cancel anything. I will decide.
 --- LIST START ---
 [Paste your list]
 --- LIST END ---
@@ -35,7 +35,7 @@ Compare these two options for me: [Option A with price and features] and [Option
 ### 5. Compare Service Plans by True Cost
 
 ```text
-Compare the plans below by total cost over [12] months, including setup fees, promotional prices that end, and any required extras. Show the calculation for each in a table, and list anything in the text that is unclear or that I should ask about. Use only the text I paste.
+Compare the plans below by total cost over [12] months, including setup fees, promotional prices that end, and any required extras. Show the calculation for each in a table, and list anything in the text that's unclear or that I should ask about. Use only the text I paste.
 --- PLANS START ---
 [Paste each plan's details]
 --- PLANS END ---
@@ -44,13 +44,13 @@ Compare the plans below by total cost over [12] months, including setup fees, pr
 ### 6. Negotiate a Bill Politely
 
 ```text
-Help me prepare a call to [company] to ask for a lower price on my [service]. I have been a customer for [time], I pay [amount], and I have seen a competing offer: [offer or "none"]. Write a calm opening, 3 points that I can make politely, what to say if they decline, and a closing that thanks them. Do not suggest anything dishonest.
+Help me prepare a call to [company] to ask for a lower price on my [service]. I have been a customer for [time], I pay [amount], and I have seen a competing offer: [offer or "none"]. Write a calm opening, 3 points that I can make politely, what to say if they decline, and a closing that thanks them. Don't suggest anything dishonest.
 ```
 
 ### 7. Questions Before Talking to a Bank or Advisor
 
 ```text
-I have a meeting with [a bank / a lender / a financial advisor] about [topic, such as a loan or saving for retirement]. List 10 questions I should ask, grouped under Costs and Fees, Risks, What Happens If Things Change, and What I Need to Bring. Explain any term in plain English. Do not give me advice or recommend a product.
+I have a meeting with [a bank / a lender / a financial advisor] about [topic, such as a loan or saving for retirement]. List 10 questions I should ask, grouped under Costs and Fees, Risks, What Happens If Things Change, and What I Need to Bring. Explain any term in plain English. Don't give me advice or recommend a product.
 ```
 
 ### 8. A Money Term in Plain English
@@ -62,11 +62,11 @@ Explain [term, such as APR, deductible, or compound interest] in plain English w
 ### 9. A Smart-Shopping Checklist for a Big Purchase
 
 ```text
-I am thinking about buying [item] for about [price]. Ask me 8 short questions to help me decide: what problem it solves, how often I will use it, what I already own that does something similar, what else the money could do, and whether I can wait a week. After my answers, tell me what my answers suggest, without telling me what to buy.
+I'm thinking about buying [item] for about [price]. Ask me 8 short questions to help me decide: what problem it solves, how often I will use it, what I already own that does something similar, what else the money could do, and whether I can wait a week. After my answers, tell me what my answers suggest, without telling me what to buy.
 ```
 
 ### 10. A Ten-Minute Monthly Money Check-In
 
 ```text
-Guide me through a 10-minute monthly money check-in. Ask me 6 questions, one at a time: income this month, bills paid, what I spent compared with what I planned, any surprise costs, how I felt about it, and one change for next month. After my answers, summarize in 5 bullets. Do not make predictions or give investment advice.
+Guide me through a 10-minute monthly money check-in. Ask me 6 questions, one at a time: income this month, bills paid, what I spent compared with what I planned, any surprise costs, how I felt about it, and one change for next month. After my answers, summarize in 5 bullets. Don't make predictions or give investment advice.
 ```

@@ -10,7 +10,7 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 
 ## About the Book
 
-The book is for people who want real help from AI chat without becoming tech experts. It teaches a four-part way of asking (context, task, rules, format), five short phrases that keep replies honest, and a three-round rhythm for bigger jobs. Then it gives ready-made prompts for 25 areas of work and life, from email and meetings to money, cooking, travel, and home.
+The book is for people who want real help from AI chat without becoming tech experts. It teaches a four-part way of asking (context, task, rules, format), five short phrases that keep replies honest, and a three-round rhythm for bigger jobs. Then it gives ready-made prompts for 31 areas of work and life, from email and meetings to money, cooking, travel, home, tech help, homework, health questions, shopping, and repairs.
 
 - Status: Coming February 2027
 
@@ -28,7 +28,7 @@ Leave names, account numbers, and private details out, or use placeholders such 
 
 | Folder | What it holds |
 |---|---|
-| [`prompts/`](prompts/) | The book's 305 numbered prompts, the five guardrail phrases, and the Fresh-Start Summary, one file per chapter, plus a desk cheat sheet with your context card and 10 rescue follow-ups |
+| [`prompts/`](prompts/) | The book's 330 numbered prompts, the five guardrail phrases, and the Fresh-Start Summary, one file per chapter, plus a desk cheat sheet with your context card and 10 rescue follow-ups |
 
 ## About the Author
 

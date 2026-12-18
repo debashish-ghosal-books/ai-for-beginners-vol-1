@@ -25,7 +25,7 @@ Use only the facts provided below. If something is not mentioned in my notes, wr
 ### 4. The Real-Variety Rule
 
 ```text
-Give me 3 genuinely different options—not slight rewrites of the same idea—and explain in one sentence when to pick each.
+Give me 3 really different options, not slight rewrites of the same idea, and explain in one sentence when to pick each.
 ```
 
 ### 5. The Honest-Critic Rule
@@ -39,13 +39,13 @@ Do not just agree with me. Point out the 2 biggest flaws, blind spots, or risks 
 ### 1. Asking Questions Before Drafting
 
 ```text
-I need help writing [an email / a proposal / a plan] about [topic] for [audience]. My main goal is [goal]. Do not write the draft yet—ask me up to 4 short questions to gather the details you need so the first draft hits the mark.
+I need help writing [an email / a proposal / a plan] about [topic] for [audience]. My main goal is [goal]. Do not write the draft yet. Ask me up to 4 short questions to gather the details you need so the first draft hits the mark.
 ```
 
 ### 2. The Buzzword Broom
 
 ```text
-Rewrite the text below so it sounds like a grounded, thoughtful human speaking plainly. Remove all clichés, corporate buzzwords, filler openers, and exclamation points. Keep the exact same meaning and roughly the same length.
+Rewrite the text below so it sounds like a grounded, thoughtful human speaking plainly. Remove all clichés, corporate buzzwords, filler openers, and exclamation points. Keep the same meaning and roughly the same length.
 --- TEXT START ---
 [Paste text here]
 --- TEXT END ---
@@ -54,7 +54,7 @@ Rewrite the text below so it sounds like a grounded, thoughtful human speaking p
 ### 3. Strictly-From-My-Notes Summarizer
 
 ```text
-Summarize the notes below into up to 5 clear bullet points for [audience]. Rely strictly on the text provided—do not guess or add outside facts. If a key detail like a date or owner is missing, note "Not stated."
+Summarize the notes below into up to 5 clear bullet points for [audience]. Rely strictly on the text provided. Do not guess or add outside facts. If a detail like a date or owner is missing, note "Not stated."
 --- NOTES START ---
 [Paste notes here]
 --- NOTES END ---
@@ -78,7 +78,7 @@ Review my plan below as a skeptical, experienced colleague. Do not flatter me or
 ### 6. Length-Locked Answer
 
 ```text
-Answer the question below in no more than [number, e.g., 4] sentences. Start directly with the answer in the first sentence—no background preamble or closing wrap-up.
+Answer the question below in no more than [number, e.g., 4] sentences. Start directly with the answer in the first sentence, with no background preamble or closing wrap-up.
 
 Question: [Your question]
 ```
@@ -95,13 +95,13 @@ I dictated the rough brain dump below while thinking out loud. Clean up the gram
 ### 8. Side-by-Side Trade-Off Checker
 
 ```text
-Help me weigh [Choice A] against [Choice B] for [situation]. Give an honest, balanced breakdown of what I gain and what I give up with each option. Avoid declaring a winner—instead, tell me: "Pick A if you care most about ___; pick B if you care most about ___."
+Help me weigh [Choice A] against [Choice B] for [situation]. Give an honest, balanced breakdown of what I gain and what I give up with each option. Avoid declaring a winner. Instead, tell me: "Pick A if you care most about ___. Pick B if you care most about ___."
 ```
 
 ### 9. Jargon-to-Plain-English Translator
 
 ```text
-Translate the passage below into plain, everyday English for someone with no background in this field. First give a two-sentence summary of what this actually means in practice, then list any deadlines, obligations, or catches hidden in the wording.
+Translate the passage below into plain, everyday English for someone with no background in this field. First give a two-sentence summary of what this means in practice, then list any deadlines, obligations, or catches hidden in the wording.
 --- PASSAGE START ---
 [Paste dense text here]
 --- PASSAGE END ---
@@ -119,7 +119,7 @@ Take the core update below and write two short versions: Version A for [Audience
 ### 11. Stop-When-Uncertain Fact Checker
 
 ```text
-Answer my question below about [topic]. Separate your response into two short lists: (1) What is well-established and certain, and (2) What depends on context, changes frequently, or needs to be double-checked against a live source.
+Answer my question below about [topic]. Separate your response into two short lists: (1) What is well-established and certain, and (2) What depends on context, changes often, or needs to be double-checked against a live source.
 
 Question: [Your question]
 ```
@@ -127,8 +127,8 @@ Question: [Your question]
 ### 12. Style-Match From Your Own Sample
 
 ```text
-Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic] using that exact same natural voice. Do not copy phrases word-for-word—just match the rhythm and warmth.
+Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic] using that same natural voice. Do not copy phrases word for word. Just match the rhythm and warmth.
 
---- MY WRITING SAMPLE --- [Paste 1–2 paragraphs you wrote previously]
+--- MY WRITING SAMPLE --- [Paste 1 or 2 paragraphs you wrote before]
 --- SAMPLE END ---
 ```
