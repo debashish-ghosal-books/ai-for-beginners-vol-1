@@ -35,7 +35,7 @@ Help me write an apology to [friend] for [what happened, in one or two plain sen
 ### 6. Telling a Friend Something Hard
 
 ```text
-Help me tell [friend] something hard: [what happened, in plain facts]. How it affected me: [one sentence]. What I'd like to happen: [request]. Write a message that begins by saying the friendship matters, describes what happened without blame or labels, uses "I" statements, makes one clear request, and invites their side. Keep it calm and under 150 words. Don't guess at their motives.
+Help me tell [friend] something hard: [what happened, in plain facts]. How it affected me: [one sentence]. What I'd like to happen: [one request]. Write a message that begins by saying the friendship matters, describes what happened without blame or labels, uses "I" statements, makes one clear request, and invites their side. Keep it calm and under 150 words. Don't guess at their motives.
 ```
 
 ### 7. A Kind No to a Family Member

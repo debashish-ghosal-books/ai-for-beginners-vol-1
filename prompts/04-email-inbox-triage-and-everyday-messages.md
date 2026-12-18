@@ -41,7 +41,7 @@ Write a reply to the email below. The reader is my [relationship, such as manage
 ### 5. Soften a Blunt Draft
 
 ```text
-Rewrite the draft below so it's kind and still clear. Keep every fact, number, and request exactly as written, remove anything that sounds sharp or accusatory, and keep it within 20 words of the draft's length. The reader is my [relationship, such as teammate or client]. After the rewrite, list in two bullets what you softened.
+Rewrite the draft below so it's kind and still clear. Keep every fact, number, and request, and change only how they're said, so nothing sounds sharp or accusatory. Keep it within 20 words of the draft's length. The reader is my [relationship, such as teammate or client]. After the rewrite, list in two bullets what you softened.
 --- DRAFT START ---
 [Paste your draft]
 --- DRAFT END ---

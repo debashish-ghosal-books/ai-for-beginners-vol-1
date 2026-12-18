@@ -17,7 +17,7 @@ My child is stuck on this homework question: "[paste the question]". Don't give 
 ### 3. Check My Child's Answer Without Giving It Away
 
 ```text
-Here is a homework question and my [age]-year-old's answer. The question: "[question]". My child's answer and working, exactly as written: "[answer and working]". Tell me whether the answer is right. If it isn't, tell me which step went wrong, but don't give me the correct answer. Give me one question I can ask my child to help them find the slip, and one encouraging sentence about something they did well. If you do any arithmetic, show it only for the step that went wrong, so I can check it.
+Here is a homework question and my [age]-year-old's answer. The question: "[question]". My child's answer and working, exactly as written: "[answer and working]". Tell me whether the answer is right. If it isn't, tell me which step went wrong, but don't give me the correct answer. Give me one question I can ask my child to help them find the slip, and one encouraging sentence about something they did well. Quote the step that went wrong as my child wrote it and name the kind of slip, such as a missed carry, but don't work out the right result.
 ```
 
 ### 4. A Practice Quiz From Today's Lesson

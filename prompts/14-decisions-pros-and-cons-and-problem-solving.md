@@ -35,7 +35,7 @@ Help me find the root cause of this problem: [problem]. Ask "why" in a chain, up
 ### 6. The Best Case for the Other Side
 
 ```text
-I lean toward [my view] on [topic]. Present the strongest, fairest case for the opposite view, as its most thoughtful supporter would make it. Use 4 points with the reasoning behind each, don't make fun of either side, and don't just agree with me. Then tell me what evidence would change my mind.
+I lean toward [my view] on [topic]. Present the strongest, fairest case for the opposite view, as its most thoughtful supporter would make it. Use 4 points with the reasoning behind each, don't make fun of either side, and don't just agree with me. Then tell me what evidence, if I found it, should make me switch to the opposite view.
 ```
 
 ### 7. Questions Only, Please

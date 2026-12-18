@@ -62,5 +62,5 @@ Write a post announcing [the news] for [platform] in about [100] words. Say what
 ### 9. A Short Bio for Your Profile
 
 ```text
-Write three versions of a short bio for me, in the third person: about 20 words for a social profile, about 50 words for a speaker page or team site, and about 100 words for a website. Use only these facts: [your role, what you do, one thing you're known for, and one personal detail you're happy to share]. Keep it plain and friendly, with no buzzwords, and don't invent awards, employers, or numbers.
+Write three versions of a short bio for me, in the third person: about 20 words for a social profile, about 50 words for a speaker page or team site, and about 100 words for a website. Use only these facts: [your role, what you do, one thing you're known for, and one personal detail you're happy to share]. Keep it plain and friendly, with no buzzwords, and don't invent awards, employers, or numbers. If my facts aren't enough for a length, write it shorter and tell me.
 ```

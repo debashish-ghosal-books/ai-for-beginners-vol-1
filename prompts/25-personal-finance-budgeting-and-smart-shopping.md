@@ -62,7 +62,7 @@ I have a meeting with [a bank / a lender / a financial advisor] about [topic, su
 ### 9. A Calm Money Talk
 
 ```text
-I want to talk with my [partner / parent / roommate] about [money topic, such as a shared budget or a big purchase]. The facts: [facts]. What matters to me: [what matters]. Write (1) a calm, kind opening of 2 or 3 sentences, (2) 3 questions that help me hear their view, (3) one sentence I can say if it gets tense, and (4) a small, specific next step to suggest. Don't blame anyone, and don't guess what they will say.
+I want to talk with my [partner / parent / roommate] about [money topic, such as a shared budget or a big purchase]. The facts: [facts]. What matters to me: [what matters]. Write (1) a calm, kind opening of 2 or 3 sentences, (2) 3 questions that help me hear their view, (3) one sentence of 20 words or fewer that I can say if it gets tense, and (4) one small, specific next step to suggest. Don't blame anyone, and don't guess what they will say.
 ```
 
 ### 10. A Ten-Minute Monthly Money Check-In
