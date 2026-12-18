@@ -23,7 +23,7 @@ This formula gives me [the error or wrong result]: [paste the formula]. My data 
 ### 4. Match Two Lists
 
 ```text
-I'm using [Excel or Google Sheets]. List 1 is in column A, with headings in row 1, and it holds [what, such as invoices sent]. List 2 is in column D, and it holds [what, such as payments received]. I want to find the items in List 1 that are not in List 2. Give me one formula that marks each row in List 1 as "Found" or "Missing," tell me which cell to put it in, and explain in 2 sentences how it works. Then tell me what could cause a false "Missing," such as extra spaces or different spelling.
+I'm using [Excel or Google Sheets]. List 1 is in column [A], with headings in row 1, and it holds [what, such as invoices sent]. List 2 is in column [D], and it holds [what, such as payments received]. I want to find the items in List 1 that are not in List 2. Give me one formula that marks each row in List 1 as "Found" or "Missing," tell me which cell to put it in, and explain in 2 sentences how it works. Then tell me what could cause a false "Missing," such as extra spaces or different spelling.
 ```
 
 ### 5. Highlight What Needs Attention

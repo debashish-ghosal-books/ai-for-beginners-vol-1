@@ -11,7 +11,7 @@ I'm giving a [length]-minute talk on [topic] to [audience]. Their main concern i
 ### 2. Your Audience's Top Concerns
 
 ```text
-My audience is [who they are and their roles]. I'm presenting [topic] and want them to [decision or action]. List the 5 questions they are most likely thinking before I say a word, and the 3 things that would make them stop listening. Mark anything you're guessing rather than knowing.
+My audience is [who they are and their roles]. I'm presenting [topic] and want them to [decision or action]. List the 5 questions they are most likely thinking before I say a word, and the 3 things that would make them stop listening. For each question, quote the words in my message that it comes from (such as "three-month pilot"), or write "General guess" if none of my words apply.
 ```
 
 ### 3. Messy Notes to a Slide Outline
@@ -44,7 +44,7 @@ Trim the slide text below to a headline and no more than 3 bullets of 8 words or
 ### 6. Speaker Notes in Your Own Voice
 
 ```text
-Write speaker notes for the slide below, about 60 words, in a natural spoken voice with short sentences, as if I were talking to a colleague. Use this sample of my own writing to match my voice: "[paste 3 to 4 sentences you wrote]." Use only the facts on the slide and the notes I gave, and don't add new claims.
+Write speaker notes for the slide below, about 60 words, in a natural spoken voice with short sentences, as if I were talking to a colleague. Use this sample of my own writing to match my voice: "[paste 3 to 4 sentences you wrote]." Use only the facts on the slide, and don't add new claims.
 --- SLIDE START ---
 [Paste the slide]
 --- SLIDE END ---
@@ -62,7 +62,7 @@ For each point below, suggest the simplest visual that would help the audience, 
 ### 8. The First 30 Seconds
 
 ```text
-Write 3 different openings of about 30 seconds for my talk on [topic] to [audience]. Make one start with a question, one with a short scenario that I describe below, and one with a plain statement of why this matters to them today. Use only this scenario: [one real situation or fact, or "none"].
+Write 3 different openings of about 30 seconds for my talk on [topic] to [audience]. Make one start with a question, one with a short scenario that I describe below, and one with a plain statement of why this matters to them today. Use only this scenario, and add no fact, number, or claim about [topic] or the audience that I haven't given you, in any of the three openings: [one real situation or fact, or "none"]. If I write "none," use a second plain statement instead of a scenario.
 ```
 
 ### 9. The Skeptical Audience Member
@@ -86,5 +86,5 @@ My talk is [original length] minutes and I have just been given [new length]. He
 ### 11. A Strong Close and a Clear Ask
 
 ```text
-Write 3 closing options for my talk, each under 40 words and ending with a clear ask. The ask is: [what I want the audience to do or decide]. Make one practical, one inspiring, and one direct. Don't promise outcomes or numbers that aren't in my summary.
+Write 3 closing options for my talk on [topic], each under 40 words and ending with a clear ask. The ask is: [what I want the audience to do or decide]. Make one practical, one inspiring, and one direct. Don't promise outcomes or numbers I haven't given you.
 ```

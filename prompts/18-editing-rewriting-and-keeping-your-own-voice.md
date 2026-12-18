@@ -14,7 +14,7 @@ Below are two samples of my own writing. Describe my style in 8 short bullets: s
 ### 2. Edit in My Voice
 
 ```text
-Edit the draft below for clarity and flow. Follow my voice card: [paste your voice card]. Keep my meaning, my facts, and my sentence rhythm. Don't add new ideas, and don't make it more formal than my samples. After the edit, list in 3 bullets what you changed.
+Edit the draft below for clarity and flow. Follow my voice card: [paste your voice card]. Keep my meaning, my facts, and my sentence rhythm. Don't add new ideas, and don't make it more formal than my voice card. After the edit, list the main changes in up to 5 bullets.
 --- DRAFT START ---
 [Paste your draft]
 --- DRAFT END ---
@@ -23,7 +23,7 @@ Edit the draft below for clarity and flow. Follow my voice card: [paste your voi
 ### 3. Cut It to [Number] Words
 
 ```text
-Cut the text below to about [number] words. Keep the main point, every number, and my own wording wherever possible. Remove repeated ideas, warm-up sentences, and details the reader doesn't need. After the cut, list in 3 bullets what you removed, so I can put anything back.
+Cut the text below to about [number] words. Keep the main point, every number, and my own wording wherever possible. Remove repeated ideas, warm-up sentences, and details the reader doesn't need. After the cut, list everything you removed, one short bullet each, so I can put anything back.
 --- TEXT START ---
 [Paste your text]
 --- TEXT END ---
@@ -32,7 +32,7 @@ Cut the text below to about [number] words. Keep the main point, every number, a
 ### 4. Flag Weak Phrasing, Do Not Rewrite
 
 ```text
-Don't rewrite my text. Instead, list the 10 weakest phrases or sentences, quote each exactly, say in a few words what's wrong (vague, wordy, repeated, unclear, or weak), and give one hint for fixing it. I will do the rewriting.
+Don't rewrite my text. Instead, list up to 10 of the weakest phrases or sentences (fewer if the text is short or already clear), quote each exactly, say in a few words what's wrong (vague, wordy, repeated, unclear, or weak), and give one hint for fixing it. I will do the rewriting.
 --- TEXT START ---
 [Paste your text]
 --- TEXT END ---
@@ -41,7 +41,7 @@ Don't rewrite my text. Instead, list the 10 weakest phrases or sentences, quote 
 ### 5. A Plain-Language Pass
 
 ```text
-Edit the text below for plain language. Break up sentences over 25 words, replace jargon with everyday words, and prefer active voice where it reads naturally. Keep every fact and every number. Mark the sentences you changed with an asterisk.
+Edit the text below for plain language. Break up sentences over 25 words, replace jargon with everyday words, and prefer active voice where it reads naturally. Keep every fact and every number. Mark each changed sentence with [CHANGED] at the end.
 --- TEXT START ---
 [Paste your text]
 --- TEXT END ---

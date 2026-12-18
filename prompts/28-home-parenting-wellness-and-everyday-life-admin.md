@@ -23,7 +23,7 @@ Help me run a 20-minute family meeting to agree on rules for [topic, such as scr
 ### 4. A Fair Family Chore Chart
 
 ```text
-Create a weekly chore chart for [household members and ages]. The chores that need doing: [list]. Make it fair by age, rotate the least popular chores, add a small reward system if I want one ([yes/no]), and keep it to one page. Give me a version that I can print and one that I can put in a notes app.
+Create a weekly chore chart for [household members and ages]. The chores that need doing: [list]. Give each person chores that are safe for their age, rotate the least popular chores, add a small reward system if I want one ([yes/no]), and keep it to one page. Give me a version that I can print and one that I can put in a notes app.
 ```
 
 ### 5. A Family Weekly Planner
@@ -41,7 +41,7 @@ Write a friendly, respectful note to my neighbor about [issue, such as noise, a 
 ### 7. A Clear Message to a Landlord or Contractor
 
 ```text
-Write a clear, polite message to my [landlord / contractor] about [problem]. Include what's wrong, when it started ([date]), what I have already done ([actions]), what I am asking for, and a reasonable date to hear back ([date]). Keep it factual and calm, under 120 words, with no threats or legal claims.
+Write a clear, polite message to my [landlord / contractor] about [problem]. Include what's wrong, when it started ([date]), what I have already done ([actions]), what I am asking for ([my request]), and a reasonable date to hear back ([date]). Keep it factual and calm, under 120 words, with no threats or legal claims.
 ```
 
 ### 8. A Complaint Letter That Gets Read

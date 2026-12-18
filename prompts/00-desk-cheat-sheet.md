@@ -20,7 +20,7 @@ About Me (Use This Context for My Request):
 **Stop guessing**
 
 ```text
-Do not guess or invent missing details. Ask me up to 3 short questions first.
+Do not guess or invent missing details. If you need more information to give a strong answer, ask me up to 3 short questions first.
 ```
 
 **Cut fluff**
@@ -32,19 +32,19 @@ Write like a calm, direct colleague. Your first sentence must state the point, a
 **Lock to text**
 
 ```text
-Use only the facts provided below. Write 'Not stated' if a detail is missing.
+Use only the facts I have given you. If something is not mentioned in my notes, write 'Not stated' instead of filling in the blanks.
 ```
 
 **Force variety**
 
 ```text
-Give me 3 really different options, not slight rewrites, and state when to pick each.
+Give me 3 really different options, not slight rewrites of the same idea, and explain in one sentence when to pick each.
 ```
 
 **Test blind spots**
 
 ```text
-Do not flatter me. List the top 2 flaws or risks in this idea before suggesting fixes.
+Do not just agree with me. Point out the 2 biggest flaws, blind spots, or risks in my idea before suggesting improvements.
 ```
 
 ## Rescue Follow-Ups, When the First Reply Misses
@@ -74,7 +74,7 @@ You assumed [X]. Redo this assuming [Y].
 ```
 
 ```text
-Highlight anything in your answer you aren't 100% sure about.
+List the statements in your answer I should double-check, and where I could check each one.
 ```
 
 ```text

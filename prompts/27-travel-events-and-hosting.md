@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Planning Questions First
 
 ```text
-I'm planning [a trip / an event] for [who] around [dates or timeframe]. Don't plan anything yet. Ask me up to 6 short questions about pace, budget, must-haves, things to avoid, and anyone with special needs. Then suggest 2 different styles for the plan, with one sentence on each.
+I'm planning [a trip / an event] for [who] around [dates or timeframe]. Don't plan anything yet. Ask me up to 6 short questions about pace, budget, must-haves, things to avoid, and anyone with special needs. Wait for my answers before you suggest anything. Then suggest 2 different styles for the plan, with one sentence on each.
 ```
 
 ### 2. A Paced Day-by-Day Itinerary
@@ -59,5 +59,5 @@ I'm hosting a dinner for [number] guests on [day] at [time]. The menu: [dishes].
 ### 9. A Party Plan and Budget
 
 ```text
-Help me plan a [birthday / family gathering] for [who] with about [number] guests and a budget of [amount]. Suggest a simple schedule, a list of what we need grouped by category with rough shares of the budget, and 3 low-cost ways to make it feel special. Mark any prices as estimates that I should check.
+Help me plan a [birthday / family gathering] for [who] with about [number] guests and a budget of [amount]. Allergies or dietary needs: [list, or "none"]. Suggest a simple schedule, a list of what we need grouped by category with rough shares of the budget, and 3 low-cost ways to make it feel special. Mark any prices as estimates that I should check.
 ```

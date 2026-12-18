@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Work Backward From a Deadline
 
 ```text
-My deadline is [date] for [project], and today is [date]. Work backward and build a plan with milestones and dates. My fixed limits are: [meetings, days off, approvals that take a set time]. Put the riskiest or slowest steps first. Where the timing is a guess, write "Estimate. Check with [person]."
+My deadline is [date] for [project]. What the project involves, in a few lines: [steps or deliverables]. Today is [date]. Work backward and build a plan with milestones and dates. My fixed limits are: [meetings, days off, approvals that take a set time]. Keep the steps in date order, and mark the riskiest or slowest ones with the word RISK. Where the timing is a guess, write "Estimate. Check with [person]."
 ```
 
 ### 2. Time-Block My Day
@@ -17,7 +17,7 @@ Build a schedule for [today / tomorrow] from [start time] to [end time]. My fixe
 ### 3. Impact Versus Effort
 
 ```text
-Sort my to-do list into four groups: High Impact and Low Effort (do first), High Impact and High Effort (plan), Low Impact and Low Effort (batch), and Low Impact and High Effort (consider dropping). Base the sorting on my goals: [goals]. If you can't tell the impact of an item, put it in a group called "Ask me."
+Sort my to-do list into four groups: High Impact and Low Effort (do first), High Impact and High Effort (plan), Low Impact and Low Effort (batch), and Low Impact and High Effort (consider dropping). Base the sorting on my goals: [goals]. If you can't tell the impact or the effort of an item, put it in a group called "Ask me."
 --- LIST START ---
 [Paste your list]
 --- LIST END ---
@@ -41,7 +41,7 @@ Turn my notes into a one-page project plan with: the goal in one sentence, why i
 ### 6. Rescue a Slipping Project
 
 ```text
-My project is behind. The deadline is [date], and I have [time left]. What's done: [done]. What's left: [left]. Give me 3 options: cut scope, add help, or move the date, and list what each would cost. Then draft a short message to [the person who needs to know] that explains the situation plainly and asks which option they prefer. Don't promise anything that I have not listed.
+My project is behind. The deadline is [date], and I have [time left]. What's done: [done]. What's left: [left]. What I can change: [scope / help / date]. Give me options only for those, list the likely cost of each, and write "Estimate" on any cost you guessed. Then draft a short message to [the person who needs to know] that explains the situation plainly and asks which option they prefer. Don't promise anything that I have not listed.
 ```
 
 ### 7. Add This New Request to My Plate

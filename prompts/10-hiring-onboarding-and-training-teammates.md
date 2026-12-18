@@ -14,7 +14,7 @@ Turn my wish list below into a clear job posting for [role] at [type of organiza
 ### 2. The Plain-Language and Fairness Check
 
 ```text
-Review the job posting below. Point out (1) any jargon or phrases a newcomer would not understand, (2) any requirement that might not be truly necessary, and (3) any wording that might discourage qualified people from applying. For each, suggest a clearer alternative that uses only facts already in the posting. If a better version needs a detail I haven't given, write [ADD: what's needed] instead of making one up. Don't change the facts about the role.
+Review the job posting below. Point out (1) any jargon or phrases a newcomer would not understand, (2) any requirement that might not be truly necessary, and (3) any wording that might discourage qualified people from applying, such as hints about age, gender, race, disability, or family status. For each, suggest a clearer alternative that uses only facts already in the posting. If a better version needs a detail I haven't given, write [ADD: what's needed] instead of making one up. Don't change the facts about the role.
 --- JOB POSTING START ---
 [Paste the posting]
 --- JOB POSTING END ---
@@ -23,7 +23,7 @@ Review the job posting below. Point out (1) any jargon or phrases a newcomer wou
 ### 3. Structured Interview Questions
 
 ```text
-Write 8 interview questions for a [role], the same for every candidate. Include 3 about their experience, 2 that both ask how they would handle the exact situation I describe below, without changing it, and 3 about how the person works with others. For each question, add what a strong answer might include. Don't include questions about age, family, health, religion, or other personal topics.
+Write 8 interview questions for a [role], the same for every candidate. Include 3 about their experience, 2 that both ask how they would handle the exact situation I describe below, without changing it, and 3 about how the person works with others. For each question, add what a strong answer might include. Don't include questions about age, marriage, children, pregnancy, health, disability, religion, race, national origin, or other personal topics.
 
 Situation: [a realistic situation from the role]
 ```
@@ -31,7 +31,7 @@ Situation: [a realistic situation from the role]
 ### 4. A Simple Interview Scorecard
 
 ```text
-Create an interview scorecard for a [role], based only on the job posting below. List 5 things we are looking for. For each, give a one-line description, what a strong answer shows, what a weak answer shows, and a 1 to 4 rating scale. Use plain words, and don't include anything about age, family, health, religion, or other personal topics.
+Create an interview scorecard for a [role], based only on the job posting below. List 5 things we are looking for. For each, give a one-line description, what a strong answer shows, what a weak answer shows, and a 1 to 4 rating scale. Use plain words, and don't include anything about age, marriage, children, pregnancy, health, disability, religion, race, national origin, or other personal topics.
 --- JOB POSTING START ---
 [Paste the posting]
 --- JOB POSTING END ---
@@ -41,6 +41,10 @@ Create an interview scorecard for a [role], based only on the job posting below.
 
 ```text
 Turn my interview notes below into a short summary with 4 headings: Strengths I Observed, Concerns I Observed, Questions I Still Have, and Evidence for Each Scorecard Item. Use only what's in my notes and write "Not covered" for anything I didn't discuss. Don't recommend whether to hire. That decision is mine.
+--- SCORECARD ITEMS START ---
+[List your scorecard items]
+--- SCORECARD ITEMS END ---
+
 --- NOTES START ---
 [Paste your notes, without the candidate's personal details]
 --- NOTES END ---

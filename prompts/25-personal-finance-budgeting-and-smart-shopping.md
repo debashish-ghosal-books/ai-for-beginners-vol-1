@@ -1,11 +1,11 @@
-# Chapter 25: Personal Finance, Budgeting & Smart Shopping
+# Chapter 25: Personal Finance, Budgeting & Bills
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 
 ### 1. Sort My Month's Spending
 
 ```text
-Below is a list of my spending last month, with names of stores and amounts. Sort it into categories (such as housing, food, transport, subscriptions, fun, and other), and show a table with each category and its total. Don't change any amount. If an item could belong in two categories, put it in the more likely one and tell me which items you were unsure about. Then tell me the three biggest categories.
+Below is a list of my spending last month, with names of stores and amounts. Sort it into categories (such as housing, food, transport, subscriptions, fun, and other), and show a table with each category and its total. Don't change any amount. Leave out income, transfers between my own accounts, and credit-card payments, and list what you left out. If an item could belong in two categories, put it in the more likely one and tell me which items you were unsure about. Then tell me the three biggest categories.
 --- SPENDING START ---
 [Paste your list, with account numbers removed]
 --- SPENDING END ---

@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. A Sympathy Note That Sounds Like You
 
 ```text
-Help me write a short note to [name] after [loss, such as the death of their father]. My relationship to them is [relationship]. One true thing I remember about the person who died, or about them: [memory, or "I didn't know them well"]. One practical thing I can offer: [offer, or "nothing right now"]. Keep it under 80 words, plain and sincere. Don't use phrases like "they're in a better place" or "everything happens for a reason," and don't ask them to reply.
+Help me write a short note to [name] after [loss, such as the death of their father]. My relationship to them is [relationship]. One true thing I remember about the person who died, or about them: [memory, or "I didn't know them well"]. One practical thing I can offer: [offer, or "nothing right now"]. Keep it under 80 words, plain and sincere. Don't use phrases like "they're in a better place" or "everything happens for a reason," and don't ask them to reply. Use only the details I gave you, and don't invent memories.
 ```
 
 ### 2. A Toast You Can Say in a Minute
@@ -53,7 +53,7 @@ Help me write a short tribute to [name] for [occasion, such as a memorial, a ret
 ### 9. What to Say When You Don't Know What to Say
 
 ```text
-A friend just told me [news, such as they lost their job or had a hard diagnosis]. I want to help, and I'm afraid of saying something clumsy. Give me 5 simple things I could say or ask, 3 things not to say and why, and one specific offer I could make instead of "let me know if you need anything." My friend usually copes by [how they handle hard times, such as wanting space or wanting to talk].
+A friend just told me [the news, in general words, such as they lost their job or had a hard diagnosis]. I want to help, and I'm afraid of saying something clumsy. Give me 5 simple things I could say or ask, 3 things not to say and why, and one specific offer I could make instead of "let me know if you need anything." My friend usually copes by [how they handle hard times, such as wanting space or wanting to talk].
 ```
 
 ### 10. A Letter to Open Later

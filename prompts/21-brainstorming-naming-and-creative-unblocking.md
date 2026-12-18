@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Push Past the Obvious
 
 ```text
-I need ideas for [goal]. First list the 8 most obvious ideas everyone would think of, so we can set them aside. Then give me 8 ideas that are less obvious, and 3 that are surprising or a little bold. For each, add one line on how I could test it cheaply.
+I need ideas for [goal]. First list the 8 most obvious ideas everyone would think of, so we can set them aside. Then give me 8 ideas that are not on that list and are less obvious, and 3 that are surprising or a little bold. For each, add one line on how I could test it cheaply.
 ```
 
 ### 2. Ideas From Different Points of View
@@ -29,7 +29,7 @@ Here are my ideas: [list]. Help me choose. First ask me up to 3 questions about 
 ### 5. One Vague Idea to One Clear Paragraph
 
 ```text
-Here is my rough idea, exactly as I would say it out loud: [idea]. Turn it into one clear paragraph that says what it is, who it's for, the problem it solves, and the first small step to try. Then ask me the 3 questions that would make the idea stronger. Don't add features or facts I didn't mention.
+Here is my rough idea, exactly as I would say it out loud: [idea]. Turn it into one clear paragraph that says what it is, who it's for, the problem it solves, and the first small step to try. If I haven't said who it's for, write [who it's for?] instead of guessing. Then ask me the 3 questions that would make the idea stronger. Don't add features or facts I didn't mention.
 ```
 
 ### 6. A Name Generator With Criteria

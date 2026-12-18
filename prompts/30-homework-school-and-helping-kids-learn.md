@@ -17,7 +17,7 @@ My child is stuck on this homework question: "[paste the question]". Don't give 
 ### 3. Check My Child's Answer Without Giving It Away
 
 ```text
-Here is a homework question and my [age]-year-old's answer. The question: "[question]". My child's answer and working, exactly as written: "[answer and working]". Tell me whether the answer is right. If it isn't, tell me which step went wrong, but don't give me the correct answer. Give me one question I can ask my child to help them find the slip, and one encouraging sentence about something they did well. Show any calculation so I can check it.
+Here is a homework question and my [age]-year-old's answer. The question: "[question]". My child's answer and working, exactly as written: "[answer and working]". Tell me whether the answer is right. If it isn't, tell me which step went wrong, but don't give me the correct answer. Give me one question I can ask my child to help them find the slip, and one encouraging sentence about something they did well. If you do any arithmetic, show it only for the step that went wrong, so I can check it.
 ```
 
 ### 4. A Practice Quiz From Today's Lesson
@@ -38,7 +38,7 @@ My [grade] child has a [subject] test on [date], and today is [date]. The topics
 ### 6. Math, Another Way
 
 ```text
-My child learned to solve [type of problem, such as long division] one way in class, and I learned a different way. Here's the problem: [problem]. Show the solution step by step using the method my child's class uses: [the class method, or "not sure"]. Then show one other common method and explain how the two connect. Show every calculation so I can check it, and tell me if there's a step where I should ask the teacher.
+My child learned to solve [type of problem, such as long division] one way in class, and I learned a different way. Here's the problem: [problem]. Show the solution step by step using the method my child's class uses: [the class method, or "not sure"]. Then show one other common method and explain how the two connect. Show every calculation so I can check it, Then give me a different problem of the same type for my child to try, without its answer. Tell me if there's a step where I should ask the teacher.
 ```
 
 ### 7. Break Down This Assignment

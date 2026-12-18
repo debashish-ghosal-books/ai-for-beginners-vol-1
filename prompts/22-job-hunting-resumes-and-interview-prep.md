@@ -14,7 +14,7 @@ Read the job posting below and tell me, in plain English: the top 5 problems thi
 ### 2. Resume Bullets That Show Results
 
 ```text
-Rewrite each of my resume bullets below to show what I did and what changed because of it. Use this pattern: action verb, what I did, the result. Use only the facts and numbers I give you. Where a result or number is missing, write "[ADD: result or number]" and add one short question under that bullet to help me find it. Keep each bullet under 25 words.
+Rewrite each of my resume bullets below to show what I did and what changed because of it. Use this pattern: action verb, what I did, the result. Use only the facts and numbers I give you. Where a result or number is missing, write "[ADD: result or number]" and add one short question under that bullet to help me find it. Don't change my job titles, dates, or employers. Keep each bullet under 25 words.
 --- BULLETS START ---
 [Paste your current bullets]
 --- BULLETS END ---
@@ -23,7 +23,7 @@ Rewrite each of my resume bullets below to show what I did and what changed beca
 ### 3. Tailor My Resume to a Posting
 
 ```text
-Compare my resume with the job posting below. List the 5 requirements where my experience is a strong match and quote the line from my resume, and 3 requirements where my resume is thin. Then suggest which of my existing bullets to move higher and how to reword them using the posting's language. Don't add skills or experience I have not listed.
+Compare my resume with the job posting below. List up to 5 requirements where my experience is a strong match and quote the line from my resume, and up to 3 requirements where my resume is thin. If fewer apply, list fewer. Then suggest which of my existing bullets to move higher and how to reword them using the posting's language. Don't add skills or experience I have not listed.
 --- MY RESUME START ---
 [Paste]
 --- MY RESUME END ---
@@ -42,7 +42,7 @@ Write a cover note of about 120 words for the [role] at [company]. Open with why
 ### 5. A Realistic Mock Interview
 
 ```text
-Act as an interviewer for a [role] at [type of company]. Ask me one question at a time, and wait for my answer. After each answer, give me short feedback in two parts: what worked and one way to improve it. Ask 8 questions in all, mixing questions about my experience, how I handle problems, and how I work with others. Begin when I say "ready."
+Act as an interviewer for a [role] at [type of company]. Ask me one question at a time, and wait for my answer. After each answer, give me short feedback in two parts: what worked and one way to improve it. Ask 8 questions in all, mixing questions about my experience, how I handle problems, and how I work with others. Don't invent facts about me or the company. Begin when I say "ready."
 ```
 
 ### 6. "Tell Me About Yourself"
@@ -75,7 +75,7 @@ Write a thank-you email to [name, role] after my interview for the [role] positi
 ### 10. Prepare for the Salary Conversation
 
 ```text
-Help me prepare for a salary conversation for [role]. My experience: [facts]. The range I have found from sources I trust: [range and source, or "not yet researched"]. Write: a calm one-sentence way to give my range, 3 reasons that support it using only my real accomplishments, and 3 things I can say if the offer is lower than I hoped. Don't give me market figures. I will research them myself.
+Help me prepare for a salary conversation for [role]. My experience: [facts]. The range I have found from sources I trust: [range and source, or "not yet researched"]. Write: a calm one-sentence way to give my range, 3 reasons that support it, copying my facts as I gave them and adding no results, skills, or benefits of your own, and 3 things I can say if the offer is lower than I hoped. Don't give me market figures or tell me what the company will pay. I will research that myself.
 ```
 
 ### 11. Tell the Story of a Gap or a Change

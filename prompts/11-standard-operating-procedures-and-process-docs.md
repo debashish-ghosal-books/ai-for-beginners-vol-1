@@ -20,7 +20,7 @@ Read the process below as if you were a new teammate doing it alone for the firs
 --- PROCESS END ---
 ```
 
-### 3. A Troubleshooting Tree
+### 3. A Fix-It Guide for Common Problems
 
 ```text
 Turn the notes below into a simple troubleshooting guide for [problem area]. Use "If this happens, check this, then do this" statements, ordered from the most common cause to the least common. End with when to stop and call [person or team]. Use only my notes, and mark anything uncertain with "Verify."
@@ -50,7 +50,7 @@ Summarize the policy below in plain English on one page: who it applies to, the 
 ### 6. A Checklist From Past Mistakes
 
 ```text
-Below are notes on mistakes we have made doing [task]. Turn them into a pre-flight checklist of 8 to 12 items that would have caught each mistake. Write each item as a yes-or-no question. Group the items under Before, During, and After. Use only the mistakes in my notes.
+Below are notes on mistakes we have made doing [task]. Turn them into a pre-flight checklist with one item for each mistake, up to 12 items, that would have caught it. Write each item as a yes-or-no question. Group the items under Before, During, and After. Use only the mistakes in my notes, and don't add items for mistakes I didn't list.
 --- MISTAKES START ---
 [Paste your notes]
 --- MISTAKES END ---

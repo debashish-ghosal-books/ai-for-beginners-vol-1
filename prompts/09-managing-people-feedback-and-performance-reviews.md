@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Observations to Balanced Feedback
 
 ```text
-Turn my notes below into feedback for [name, role]. Use this structure: the situation (when and where), what I saw them do, and the effect it had. Start with what worked, then the one thing to change, then how I can help. Keep a respectful tone and stay under 150 words. Use only my notes, and don't add examples I didn't give you.
+Turn my notes below into feedback for [name, role]. Write it in this order: first what worked, then the one thing to change ([the change I'm asking for]), then how I can help ([my offer]). For each of the first two, include the situation (when and where), what I saw them do, and the effect it had. Keep a respectful tone and stay under 150 words. Use only my notes, and don't add examples or effects I didn't give you.
 --- NOTES START ---
 [Paste your observations]
 --- NOTES END ---
@@ -23,7 +23,7 @@ Help me prepare a serious conversation with [name, role] about a pattern that ha
 ### 3. A Fair Performance Review From Real Notes
 
 ```text
-Using only my notes below, draft a performance review for [name, role] covering [period]. Include: strengths with an example for each, areas to grow with an example for each, and 3 goals for next period. Where I have not given an example, write "Example needed" and don't make one up. Keep the language balanced, specific, and free of exaggeration.
+Using only my notes below, draft a performance review for [name, role] covering [period]. Include: strengths with an example for each, areas to grow with an example for each, and 3 goals for next period drawn from the areas to grow. Where I have not given an example, write "Example needed" and don't make one up. Describe actions and results, not personality, and don't mention age, health, family, or background. Keep the language balanced, specific, and free of exaggeration.
 --- NOTES START ---
 [Paste your notes, dates, and outcomes]
 --- NOTES END ---
@@ -32,7 +32,7 @@ Using only my notes below, draft a performance review for [name, role] covering 
 ### 4. Write Your Own Self-Review
 
 ```text
-Help me write my self-review for [period]. Below are my real accomplishments, with numbers and results where I have them. Turn them into 5 clear bullets that start with what I did and end with the result. Then write a short paragraph on what I want to grow in next, based only on this: [what I want to grow in]. Don't exaggerate or add accomplishments I didn't list.
+Help me write my self-review for [period]. Below are my real accomplishments, with numbers and results where I have them. Turn them into up to 5 clear bullets that start with what I did and end with the result. Then write a short paragraph on what I want to grow in next, based only on this: [what I want to grow in]. Don't exaggerate or add accomplishments I didn't list.
 --- MY ACCOMPLISHMENTS START ---
 [Paste your list]
 --- MY ACCOMPLISHMENTS END ---
@@ -62,17 +62,17 @@ Turn the task description below into a delegation brief with these parts: the go
 ### 8. A Missed Deadline, Handled Constructively
 
 ```text
-Write a short message to [name] about the missed deadline for [task]. State the facts neutrally (due [date], delivered or still open on [date]), ask what got in the way, ask what they need to get it done, and agree on a new date together. Keep the tone supportive and under 100 words, and don't assume the cause.
+Write a short message to [name] about the missed deadline for [task]. State the facts neutrally (due [date]; still open, or delivered on [date]), ask what got in the way, ask what they need to get it done, and ask them to suggest a new date. Keep the tone supportive and under 100 words, and don't assume the cause.
 ```
 
 ### 9. Sharing Unwelcome Team News
 
 ```text
-Write a short message to my team announcing [news]. Lead with the news in the first sentence, explain the reason in plain, honest words ([reason]), say what it means for them ([impact]), say what I don't know yet, and say when I will update them next ([date]). Don't use phrases like "we are excited" and don't promise anything that isn't listed here. Keep it under 150 words.
+Write a short message to my team announcing [news]. Lead with the news in the first sentence, explain the reason in plain, honest words ([reason]), say what it means for them ([impact]), say what I don't know yet ([what is still unknown]), and say when I will update them next ([date]). Mention no unknowns other than these. Don't use phrases like "we are excited" and don't promise anything that isn't listed here. Keep it under 150 words.
 ```
 
 ### 10. Recognition That Feels Real
 
 ```text
-Write a thank-you message to [name] for [what they did]. Mention the specific action, the effect it had on [the team or customer], and one quality it showed. Keep it warm, honest, and under 50 words. Use only these facts: [facts], with no other results or reactions. No clichés like "above and beyond."
+Write a thank-you message to [name], warm and honest, under [60] words. Use only these facts, with no other results or reactions: [what they did, and what happened because of it]. Name the action, its effect, and one quality it showed, taken from the facts. No clichés like "above and beyond."
 ```

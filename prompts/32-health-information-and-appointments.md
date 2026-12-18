@@ -17,13 +17,13 @@ I have an appointment with [type of doctor or nurse] about [reason]. Here are my
 ### 3. Appointment Notes to a Plain Summary
 
 ```text
-Here are my rough notes from a medical appointment: [paste your notes]. Turn them into a plain-English summary with 4 headings: What the Doctor Said, What I Need to Do (with dates if I wrote them), Questions I Still Have, and What to Watch For and When to Call. Use only my notes. Where my notes are unclear, write "Check with the doctor's office" instead of filling in the gap.
+Here are my rough notes from a medical appointment: [paste your notes]. Turn them into a plain-English summary with 4 headings: What the Doctor Said, What I Need to Do (with dates if I wrote them), Questions I Still Have, and What to Watch For and When to Call. Use only my notes, and don't add medical facts that aren't in them. Where my notes are unclear, write "Check with the doctor's office" instead of filling in the gap.
 ```
 
 ### 4. A Symptom Diary the Doctor Can Use
 
 ```text
-Design a simple log I can keep for [two weeks / a month] to track [what I want to track, such as headaches, sleep, or how I feel after meals]. Give me the columns, what to write in each, and a one-minute daily routine for filling it in. At the end, tell me how to turn the log into a one-page summary I can bring to an appointment. Don't interpret the entries or suggest causes.
+Design a simple log I can keep for [two weeks / a month] to track [what I want to track, such as headaches, sleep, or how I feel after meals]. Give me the columns, what to write in each, and a one-minute daily routine for filling it in. At the end, tell me how to turn the log into a one-page summary I can bring to an appointment. Don't interpret the entries or suggest causes. If anything I log could be an emergency, tell me to call my local emergency number.
 ```
 
 ### 5. Questions Before a Test or Procedure
@@ -44,13 +44,13 @@ Below are the results from my lab report, copied exactly as printed, with each r
 ### 7. Questions to Ask the Pharmacist
 
 ```text
-I've been given a new medicine, [name], by my [doctor]. Write 10 questions to ask the pharmacist, grouped under How to Take It, What to Watch For, Mixing With Other Things I Take, and Practical Questions (storage, refills, cost). Put the 3 most important first. Don't tell me doses, and don't tell me whether it's safe for me. Those are questions for the pharmacist.
+I've been given a new medicine, [name], by my [doctor]. Write 10 questions to ask the pharmacist, grouped under How to Take It, What to Watch For, Mixing With Other Things I Take, and Practical Questions (storage, refills, cost). Put the 3 most important first and mark them with a star. Don't tell me doses, and don't tell me whether it's safe for me. Those are questions for the pharmacist.
 ```
 
 ### 8. Read the Leaflet With Me
 
 ```text
-Below is the information leaflet that came with my medicine. Summarize it in plain English: what it's for, how it should be taken according to the leaflet, the warnings it lists, and when it says to call a doctor or emergency services. Quote the leaflet's exact words for the warnings. Don't add anything the leaflet doesn't say, and write "Not stated" where it's silent.
+Below is the information leaflet that came with my medicine. Summarize this package insert in plain English: what it's for, how it should be taken according to the leaflet, the warnings it lists, and when it says to call a doctor or emergency services. Quote the leaflet's exact words for the warnings. Don't add anything the leaflet doesn't say, and write "Not stated" where it's silent.
 --- LEAFLET START ---
 [Paste the text]
 --- LEAFLET END ---

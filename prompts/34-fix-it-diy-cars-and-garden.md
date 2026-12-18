@@ -11,13 +11,13 @@ I have this problem at home: [describe what you see, hear, or smell]. Help me de
 ### 2. Step-by-Step for a Small Fix
 
 ```text
-I want to [small repair, such as stop a dripping tap or patch a small hole in plaster]. My home is [house / owned flat / rented flat], and I have these tools: [list]. Give me numbered steps for a beginner. Start with the safety steps, such as turning off the water at the shut-off valve, and add a "Stop and call a professional if" line after any step that could go wrong. List the materials I'd need, and tell me to check sizes against the parts I already have. If I rent, remind me to check with my landlord first. Don't guess at my brand or fittings.
+I want to [small repair, such as stop a dripping faucet or patch a small hole in drywall]. My home is [house / owned apartment / rented apartment], and I have these tools: [list]. Give me numbered steps for a beginner. Start with the safety steps, such as turning off the water at the shut-off valve, and add a "Stop and call a professional if" line after any step that could go wrong. List the materials I'd need, and tell me to check sizes against the parts I already have. If I rent, remind me to check with my landlord first. Don't guess at my brand or fittings.
 ```
 
 ### 3. A Tools and Materials List
 
 ```text
-I'm planning to [project, such as hang three shelves or paint a bedroom]. The surface or room is [details, such as plaster walls, 3 by 4 meters]. Give me a list of tools and materials grouped under Must Have, Nice to Have, and Rent or Borrow. For each item, say in one line what it's for. For materials, show me how to work out the quantity from my measurements, with the arithmetic so I can check it. Finish with a short "Before you start" checklist.
+I'm planning to [project, such as hang three shelves or paint a bedroom]. The surface or room is [details, such as painted drywall walls, 3 by 4 meters]. Give me a list of tools and materials grouped under Must Have, Nice to Have, and Rent or Borrow. For each item, say in one line what it's for. For materials, show me how to work out the quantity from my measurements, with the arithmetic so I can check it. Finish with a short "Before you start" checklist.
 ```
 
 ### 4. Questions to Ask Before Hiring Someone
@@ -60,16 +60,16 @@ My [car make, model, and year] [shows a warning light that looks like this: ___ 
 ### 9. Decode a Mechanic's Estimate
 
 ```text
-Below is a repair estimate for my [car]. Explain each line in plain English: what the part or job is, and why it might be needed. Group the lines into Needed Now, Could Wait (and ask how long), and Questions to Ask. Don't tell me whether the price is fair or whether the work is necessary. Tell me what to ask the mechanic to show me.
+Below is a repair estimate for my [car]. Explain each line in plain English: what the part or job is, and why it might be needed. Group the lines into Safety-Related (ask the mechanic about these first), Other Repairs, and Questions to Ask. Don't tell me whether the price is fair or whether the work is necessary. Tell me what to ask the mechanic to show me, and what to ask about which items could wait and for how long.
 --- ESTIMATE START ---
-[Paste the estimate, with your name and registration number removed]
+[Paste the estimate, with your name and license plate number removed]
 --- ESTIMATE END ---
 ```
 
 ### 10. A Home Maintenance Calendar
 
 ```text
-Make a yearly home maintenance calendar for a [house / flat] in [climate or region, such as cold winters and humid summers] with these features: [garden, gutters, heating, air conditioning, fireplace]. Group the tasks by season, with how long each takes and whether it's a do-it-yourself or a call-a-professional job. Add a list of 5 jobs people often forget. Remind me to check the manuals for my appliances.
+Make a yearly home maintenance calendar for a [house / apartment] in [climate or region, such as cold winters and humid summers] with these features: [garden, gutters, heating, air conditioning, fireplace]. Group the tasks by season, with how long each takes and whether it's a do-it-yourself or a call-a-professional job. Add a list of 5 jobs people often forget. Remind me to check the manuals for my appliances.
 ```
 
 ### 11. Plants That Suit My Spot

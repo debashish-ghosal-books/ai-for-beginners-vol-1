@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. What Can I Make With This?
 
 ```text
-I have these ingredients: [list]. I also always have [pantry basics, such as oil, salt, rice, pasta]. I have [time] and [equipment, such as one pan, an oven, or a microwave]. Suggest 3 dinners I can make using mostly what I have, with a one-line description of each. Then give the full steps for the one I choose. Tell me clearly what, if anything, I need to buy.
+I have these ingredients: [list]. I also always have [pantry basics, such as oil, salt, rice, pasta]. I have [time] and [equipment, such as one pan, an oven, or a microwave]. Allergies or foods I avoid: [list, or "none"]. Suggest 3 dinners I can make using mostly what I have, with a one-line description of each. Then give the full steps for the one I choose. Tell me clearly what, if anything, I need to buy.
 ```
 
 ### 2. A Five-Day Family Meal Plan
@@ -41,7 +41,7 @@ I'm making [dish] and I don't have [ingredient]. Suggest 3 substitutes I might h
 ### 6. Use It Up Before It Spoils
 
 ```text
-These items need to be used within a few days: [list with how long each has been in the house]. Suggest a 3-day plan of simple meals and snacks that uses them up, with one idea for freezing or saving each item if I can't get to it. Remind me to check food safety guidance from a trusted source when in doubt.
+These items need to be used within a few days: [list with how long each has been in the house]. Suggest a 3-day plan of simple meals and snacks that uses them up, with one idea for freezing or saving each item if I can't get to it. If anything might be unsafe to eat, such as past its date, smelling off, or left out too long, tell me to throw it out instead of using it.
 ```
 
 ### 7. A Sunday Prep Plan
@@ -53,7 +53,7 @@ I have [90 minutes] on Sunday to prepare food for the week for [number] people. 
 ### 8. A First-Timer's Walkthrough
 
 ```text
-I've never cooked [dish] before, and I'm a beginner. Walk me through the recipe below one step at a time. First list the equipment and ingredients to set out, and explain in plain language any cooking word I might not know. Then give each step with what it should look, smell, or sound like when it's going right, and what to do if it isn't. Wait for me to type "next" before you give the following step.
+I've never cooked [dish] before, and I'm a beginner. Walk me through the recipe below one step at a time. First list the equipment and ingredients to set out, and explain in plain language any cooking word I might not know. Then give each step with what it should look, smell, or sound like when it's going right, and what to do if it isn't. For meat, poultry, or fish, give the safe internal temperature and tell me to check it with a food thermometer rather than by color. Wait for me to type "next" before you give the following step.
 --- RECIPE START ---
 [Paste the recipe]
 --- RECIPE END ---

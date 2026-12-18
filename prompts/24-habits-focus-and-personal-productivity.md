@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Brain Dump to a Calm List
 
 ```text
-Here is everything on my mind, in no order: [type or dictate it all]. Sort it into five groups: Do Today (no more than 3 things), This Week, Later, Not Mine (things someone else should handle), and Let Go. Turn anything vague into the next physical action. Ask me before you drop anything, and use only what I wrote.
+Here is everything on my mind, in no order: [type or dictate it all]. Sort it into five groups: Do Today (no more than 3 things), This Week, Later, Not Mine (things someone else should handle), and Let Go (only for things I confirm, so ask me before you put anything there). Turn anything vague into the next physical action. Use only what I wrote.
 ```
 
 ### 2. Break a Big Task Into Tiny Steps
@@ -47,7 +47,7 @@ Be my daily check-in partner for [my goal]. Ask me these questions one at a time
 ### 8. Turn My Week Into a Wins List
 
 ```text
-Below are rough notes from my week, including the small things. Turn them into a wins list of 5 to 8 bullets, each saying what I did and what it made possible. Group them by theme if that helps. Use only my notes, and write "Add the result" where I haven't said what came of it.
+Below are rough notes from my week, including the small things. Turn them into a wins list of 5 to 8 bullets, each saying what I did and what it made possible. Group them by theme if that helps. Use only my notes, and write "[ADD: result]" where I haven't said what came of it.
 --- NOTES START ---
 [Paste your calendar, messages, or a rough recap]
 --- NOTES END ---

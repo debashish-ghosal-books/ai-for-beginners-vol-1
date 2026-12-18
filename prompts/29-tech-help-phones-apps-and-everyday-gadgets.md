@@ -53,7 +53,7 @@ Help me write a message to tech support about this problem: [what's wrong]. Here
 I just got a new [device and model] to replace my old [device and model]. I use [services, such as email, photos, banking apps, and messages]. Make me a setup plan in this order: what to do on the old device first, how to move my data, which accounts to sign in to, which security settings to turn on right away, and when it's safe to erase the old device. Ask me up to 3 questions first. Put "Check first" next to any step that can't be undone, and don't ask me to type any passwords into this chat.
 ```
 
-### 9. A Back-Up and Clean-Up Plan
+### 9. A Backup and Clean-Up Plan
 
 ```text
 Help me make a simple plan to back up and tidy my [device]. I have [rough amount, or "no idea"] of photos, files, and apps, and I use [cloud service, or "none yet"]. I'm most worried about losing [photos / documents / messages]. Ask me up to 4 questions first. Then give me a plan in 3 stages: protect what I can't replace, free up space safely, and set up a habit that takes under 5 minutes a month. Put "Check first" next to any step that deletes something for good.

@@ -7,7 +7,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### Fresh-Start Summary
 
 ```text
-Summarize what we have decided so far in 5 short bullets that I can paste into a new chat: the goal, the audience, the approach we chose, the facts that matter, and what's left to do. Use only what we discussed. If something was never settled, write "Not stated."
+Summarize what we have decided so far in 6 short bullets that I can paste into a new chat: the goal, the audience, the approach we chose, the facts that matter, the rules I set (tone, length, use only my facts), and what's left to do. Use only what we discussed. If something was never settled, write "Not stated."
 ```
 
 ## Three-round workflows
@@ -17,7 +17,7 @@ Summarize what we have decided so far in 5 short bullets that I can paste into a
 **Round 1: Explore**
 
 ```text
-I need to decline [a request] from [person or role]. Don't write the message yet. Suggest 3 really different ways to say no, such as a clean no, a no with an alternative, and a not-now, with one sentence on when to pick each.
+I need to decline [a request] from [person or role]. Don't write the message yet. Suggest 3 really different ways to say no, such as a clean no, a no with an alternative, and a not-now, with one sentence on when to pick each. If an option needs an alternative to offer, ask me for one instead of inventing it.
 ```
 
 **Round 2: Draft**
@@ -43,7 +43,7 @@ I'm leading a [length] meeting about [topic] with [who is attending]. Ask me up 
 **Round 2: Draft**
 
 ```text
-Use structure [A]. Write the agenda with a time for each item and the decision or outcome we want from it. Use only what I told you.
+Use structure [A]. Write the agenda with a time for each item, the decision or outcome we want from it, and an owner for each item chosen only from the people I listed. Use only what I told you.
 ```
 
 **Round 3: Polish**
@@ -57,19 +57,19 @@ Check the agenda for any item that will probably run long or has no clear owner.
 **Round 1: Explore**
 
 ```text
-My topic is [topic] and my audience is [audience]. Don't write slides. Suggest 2 different story arcs, and tell me the one question this audience cares about most.
+My topic is [topic] and my audience is [audience]. Here are my rough points: [paste them]. Don't write slides. Suggest 2 different story arcs, and tell me the one question this audience cares about most.
 ```
 
 **Round 2: Draft**
 
 ```text
-Using arc [A], write a headline for each slide that states the takeaway, with one supporting point under each. Use no more than [8] slides.
+Using arc [A], write a headline for each slide that states the takeaway, with one supporting point under each. Use only my points, and where a slide needs a number or example I haven't given, write [ADD: what's needed]. Use no more than [8] slides.
 ```
 
 **Round 3: Polish**
 
 ```text
-Act as a skeptical member of the audience and list the 3 toughest questions. For each, suggest a two-sentence answer I can say out loud.
+Act as a skeptical member of the audience and list the 3 toughest questions. For each, suggest a two-sentence answer I can say out loud, based only on my points.
 ```
 
 ### 4. A Decision You Can Stand Behind
@@ -77,13 +77,13 @@ Act as a skeptical member of the audience and list the 3 toughest questions. For
 **Round 1: Explore**
 
 ```text
-I'm deciding between [Option A] and [Option B]. Ask me up to 4 short questions about what matters most to me, then list the criteria you would use to compare them and ask me to rate each one from 1 to 5 for importance.
+I'm deciding between [Option A] and [Option B]. Ask me up to 4 short questions about what matters most to me, then ask what I know about each option, list the criteria you would use to compare them, and ask me to rate each one from 1 to 5 for importance.
 ```
 
 **Round 2: Draft**
 
 ```text
-Build a simple table that scores each option from 1 to 5 on each criterion, weighted by the importance I gave. Use only my facts, and mark every score that's a guess.
+Build a simple table that scores each option from 1 to 5 on each criterion, weighted by the importance I gave. Use only my facts, mark every score that's a guess, and show the weighted totals so I can check the math.
 ```
 
 **Round 3: Polish**
@@ -106,7 +106,7 @@ Here is everything on my plate this week. Sort it by impact and effort, and tell
 **Round 2: Draft**
 
 ```text
-Build a realistic schedule for the items I'm keeping. My fixed commitments are [meetings and deadlines]. Leave buffer time each day.
+Build a realistic schedule for these items I'm keeping: [list]. My fixed commitments and working hours are [meetings, deadlines, hours]. Leave buffer time each day.
 ```
 
 **Round 3: Polish**
@@ -126,7 +126,7 @@ I want to propose [idea] to [decision-maker]. Ask me up to 5 questions this pers
 **Round 2: Draft**
 
 ```text
-Write a one-page proposal that opens with the ask in one sentence, then covers the problem, the proposal, and the cost. Use only my answers, and write "Not stated" for anything missing.
+Use opening [A]. Write a one-page proposal that covers the problem, the proposal, and the cost. Use only my idea and my answers, and write "Not stated" for anything missing.
 ```
 
 **Round 3: Polish**
@@ -140,7 +140,7 @@ Read it as the person who must say yes. List the 2 objections they would raise, 
 **Round 1: Explore**
 
 ```text
-I have a meeting about [topic] with [person or team] on [day]. In plain English, list the 5 things a smart newcomer should understand and the 3 terms I should know. Tell me which parts you're least sure about.
+I have a meeting about [topic] with [person or team] on [day]. In plain English, list the 5 things a smart newcomer should understand and the 3 terms I should know. Give general background only, and don't state anything about [person or team] that I haven't told you.
 ```
 
 **Round 2: Draft**
@@ -173,13 +173,13 @@ Here is the job description and a summary of my background. Tell me the top 5 pr
 **Round 2: Draft**
 
 ```text
-Write a 4 to 5 sentence answer for each of the 5 problems, in my natural voice, using only my real experience and nothing I haven't told you. Don't add skills, numbers, or feelings that aren't in my background. If it doesn't support a sentence, write "Add detail here" instead of that sentence.
+For each of the 5 problems, write a 4 to 5 sentence answer to "Tell me about a time you handled something like this," in my natural voice, using only my real experience and nothing I haven't told you. Don't add skills, numbers, or feelings that aren't in my background. If it doesn't support a sentence, write "Add detail here" instead of that sentence.
 ```
 
 **Round 3: Polish**
 
 ```text
-Act as the interviewer. Ask me one tough follow-up question on each answer, wait for my reply, and then tell me how to tighten it.
+Act as the interviewer. Ask me one tough follow-up question at a time, starting with answer 1, and wait for my reply before the next. After each reply, tell me how to tighten that answer.
 ```
 
 ### 9. A Trip That Isn't Exhausting
@@ -193,7 +193,7 @@ I'm planning [number] days in [place] with [who is traveling]. Ask me up to 4 sh
 **Round 2: Draft**
 
 ```text
-Build a day-by-day plan in style [A], with no more than [3] stops a day, counting meals, and a rest break after lunch every day. Don't guess prices or opening hours. Write "Check before you go" for anything that can change.
+Build a day-by-day plan in style [A], with no more than [3] sightseeing stops a day (meals don't count), and a rest break after lunch every day. Don't guess prices or opening hours. Write "Check before you go" for anything that can change.
 ```
 
 **Round 3: Polish**
@@ -219,5 +219,5 @@ Build the 14-day plan on path [A]: one task per day, each under 20 minutes, endi
 **Round 3: Polish**
 
 ```text
-Write 5 quiz questions on week one to check what I remember. After I answer, tell me how to adjust the plan.
+Check the plan for any day that would take more than 20 minutes or needs something I haven't learned yet, and fix it. Then write 5 quiz questions on week one for me to answer after I finish that week.
 ```

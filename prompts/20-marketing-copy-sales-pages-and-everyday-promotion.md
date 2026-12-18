@@ -20,19 +20,19 @@ Write a product description of up to [80] words for [product]. For each feature 
 ### 3. Landing Page Sections
 
 ```text
-Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and a label for the call-to-action button. Every sentence must restate one of these facts: [facts, including the problem this solves]. Where you would need more, write [ADD: what's needed] instead of inventing it. Use plain language and no hype. Leave "[ADD: proof]" where I need a real testimonial or number.
+Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and the words on the button (for example, "Book a call"). Every sentence must restate one of these facts: [facts, including the problem this solves]. Where you would need more, write [ADD: what's needed] instead of inventing it. Use plain language and no hype. Leave "[ADD: proof]" where I need a real testimonial or number.
 ```
 
-### 4. Test Different Headlines
+### 4. Write Headlines to Test
 
 ```text
-Write 8 headlines for [offer], each from a different angle: the problem, the result, a question, a plain description, the time saved, the audience, a fresh viewpoint, and a simple promise I can keep. Keep each under 12 words, and don't claim anything beyond these facts: [facts]. Tell me which 2 you would test first and why.
+Write 8 headlines for [offer], each from a different angle: the problem, what the customer gets (from my facts only), a question, a plain description, a plain benefit from my facts, the audience, a fresh viewpoint, and a simple promise I can keep. Keep each under 12 words, and don't claim anything beyond these facts: [facts]. Skip any angle my facts don't support. Tell me which 2 you would test first and why.
 ```
 
 ### 5. A Friendly Follow-Up Sequence
 
 ```text
-Write a 3-message follow-up sequence for someone who showed interest in [offer] but has not decided. Message 1, sent after 2 days, offers a helpful answer to a likely question. Message 2, sent after 5 more days, shares one useful tip or story. Message 3, sent after a week, politely checks in and makes it easy to say no. Keep each under 90 words, with no pressure or false urgency. Use only these facts: [facts].
+Write a 3-message follow-up sequence for someone who showed interest in [offer] but has not decided. Message 1, sent after 2 days, answers this common question: [question and its true answer]. Message 2, sent after 5 more days, shares this tip or story: [one real tip or story]. Message 3, sent after a week, politely checks in and makes it easy to say no. Keep each under 90 words, with no pressure or false urgency. Use only these facts: [facts].
 ```
 
 ### 6. "Why Choose Us" Without Putting Others Down
@@ -50,7 +50,7 @@ Write an FAQ section with 8 questions that a new customer is likely to ask about
 ### 8. The Honest Claims Check
 
 ```text
-Read the copy below and flag every claim that might be exaggerated, unproven, or risky: guarantees, rankings, "best," numbers, results, health or money promises, and before-and-after claims. For each, quote it, explain the concern in a few words, and suggest a more modest, accurate wording. Remind me that advertising rules vary and that I should check them.
+Read the copy below and flag every claim that might be exaggerated, unproven, or risky: guarantees, rankings, "best," numbers, results, health or money promises, and before-and-after claims. For each, quote it, explain the concern in a few words, and suggest a more modest wording that uses only facts in the copy, or write "Remove, or add proof" if none exists. Also check testimonials, "free" or "limited time" offers, and words like "natural" or "eco-friendly." Remind me that advertising rules vary and that I should check them.
 --- COPY START ---
 [Paste your copy]
 --- COPY END ---

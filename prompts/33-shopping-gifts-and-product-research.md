@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Gift Ideas From What I Know About Them
 
 ```text
-I need a gift for [person and relationship], for [occasion], with a budget of about [amount]. What I know about them: [interests, recent things they've mentioned, what they already have, things they dislike]. Give me 8 ideas in 3 groups: something useful, something personal, and something to do together instead of an object. For each idea, add one line about why it fits them and one thing to check before buying. Don't invent facts about products or prices.
+I need a gift for [person and relationship], for [occasion], with a budget of about [amount]. What I know about them: [interests, recent things they've mentioned, what they already have, things they dislike]. Ask me up to 3 short questions if you need more detail first, then give me 8 ideas in 3 groups: something useful, something personal, and something to do together instead of an object. For each idea, add one line about why it fits them and one thing to check before buying. Don't invent facts about products or prices.
 ```
 
 ### 2. Product Specs in Plain English
@@ -35,7 +35,7 @@ Below are customer reviews of [product]. Group them into themes. For each theme,
 ### 5. A Polite Return or Refund Request
 
 ```text
-Write a polite, clear message to [shop or company] about [what went wrong]. I ordered it on [date], order number [number, or "I'll add it"], and I paid [amount]. What I'm asking for: [refund / replacement / repair]. State the facts in order, mention what I've already tried, and ask for a reply by [date]. Keep it calm and under 120 words, with no threats and no legal claims, and don't add details I haven't given you.
+Write a polite, clear message to [store or company] about [what went wrong]. I ordered it on [date], order number [number, or "I'll add it"], and I paid [amount]. What I'm asking for: [refund / replacement / repair]. State the facts in order, mention what I've already tried, and ask for a reply by [date]. Keep it calm and under 120 words, with no threats and no legal claims, and don't add details I haven't given you.
 ```
 
 ### 6. Cancel a Subscription Cleanly

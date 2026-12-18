@@ -11,7 +11,7 @@ Write a short, friendly note to [name], whom I last spoke with [when] when we [w
 ### 2. The Coffee-Chat Request
 
 ```text
-Write a message to [name, role] asking for a 20-minute conversation. I admire [specific thing about their work, as I know it]. I would like to learn about [topic]. Offer two easy ways to say yes (a call or a coffee) and make it easy to say no without any awkwardness. Keep it under 90 words and don't flatter or exaggerate.
+Write a message to [name, role] asking for a 20-minute conversation. One plain fact I know about their work: [fact]. I would like to learn about [topic]. Offer two easy ways to say yes (a call or a coffee) and make it easy to say no without any awkwardness. Use only the details I gave you. Keep it under 90 words and don't flatter or exaggerate.
 ```
 
 ### 3. A Thank-You That Keeps the Door Open
@@ -23,19 +23,19 @@ Write a thank-you message to [name and role] for [what they did, such as a 30-mi
 ### 4. A Conference Follow-Up
 
 ```text
-Write a follow-up message to [name], whom I met at [event] on [day]. We talked about [topic]. Mention one specific thing from our conversation: [detail]. Offer [one useful thing, such as an article or an introduction, or "nothing"] and suggest a next step: [next step]. Keep it under 90 words and friendly.
+Write a follow-up message to [name], whom I met at [event] on [day]. We talked about [topic]. Mention one specific thing from our conversation: [detail]. Offer [one useful thing, such as an article or an introduction, or "nothing"] and suggest a next step: [next step]. Use only the details I gave you, and don't mention any talk, project, or conversation I didn't describe. Keep it under 90 words and friendly.
 ```
 
 ### 5. Asking for an Introduction
 
 ```text
-Write a message to [name] asking for an introduction to [person they know]. Say in one sentence why I would like to meet them ([reason]), and include a short blurb about me that [name] can forward as is, in 3 sentences, using only these facts: [my facts]. Make it easy to say no. Keep the whole message under 120 words.
+Write a message to [name] asking for an introduction to [person they know]. Say in one sentence why I would like to meet them ([reason]), and include a 3-sentence blurb about me, written in the third person so [name] can forward it as is, using only these facts: [my facts]. Make it easy to say no. Keep the whole message under 120 words.
 ```
 
 ### 6. What I Do, in Plain English
 
 ```text
-Write 3 versions of a spoken answer to "What do you do?" of about 20 seconds each. Base them on this: my role is [role], I help [who] with [what problem], and I'm proudest of [real achievement]. Use everyday words that a relative could understand. Use only these facts and don't invent examples. Make one friendly, one curious, and one confident. Avoid buzzwords and clichés, and keep each to 50 words or fewer.
+Write 3 versions of a spoken answer to "What do you do?" of about 20 seconds each. Base them on this: my role is [role], I help [who] with [what problem], and I'm proudest of [real achievement]. Use everyday words that a relative could understand. Use only these facts and don't invent examples. Make one friendly, one that ends with a question back to them, and one confident. Avoid buzzwords and clichés, and keep each to 50 words or fewer.
 ```
 
 ### 7. Your LinkedIn About Section

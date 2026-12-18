@@ -1,4 +1,4 @@
-# Chapter 14: Decisions, Pros & Cons & Problem Solving
+# Chapter 14: Decisions, Pros, Cons & Problem Solving
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 
@@ -11,7 +11,7 @@ I'm trying to decide about [situation]. Don't recommend anything yet. Ask me up 
 ### 2. A Weighted Decision Matrix
 
 ```text
-Help me compare these options: [options]. First ask me which 4 to 6 criteria matter most and how important each is, from 1 to 5. Then build a table that scores each option from 1 to 5 on each criterion, using only the facts I give you. Show the weighted total, and flag every score that's a guess so I can correct it.
+Help me compare these options: [options, with what I know about each]. First ask me which 4 to 6 criteria matter most and how important each is, from 1 to 5. Then build a table that scores each option from 1 to 5 on each criterion, using only the facts I give you. Show the weighted total, and flag every score that's a guess so I can correct it.
 ```
 
 ### 3. Pros and Cons, Sized by What Matters
@@ -23,19 +23,19 @@ For the choice between [option A] and [option B], list the pros and cons of each
 ### 4. The Pre-Mortem
 
 ```text
-Imagine it's six months from now and my plan to [plan] has failed. Give me 7 likely reasons it failed, from most to least likely, and for each reason one thing I can do now to prevent it and one early warning sign to watch for. Base this only on the plan I describe: [plan details].
+Imagine it's six months from now and my plan to [plan] has failed. Give me 7 likely reasons it failed, from most to least likely, and for each reason one thing I can do now to prevent it and one early warning sign to watch for. Base this only on the plan I describe: [plan details], and don't invent facts about my situation.
 ```
 
 ### 5. Root-Cause Breakdown
 
 ```text
-Help me find the root cause of this problem: [problem]. Ask "why" in a chain, up to 5 levels, and after each level show me your answer and ask whether it matches what I know. Don't assume the cause. If you need more facts, ask me.
+Help me find the root cause of this problem: [problem]. Ask "why" in a chain, up to 5 levels, one level at a time. After each level, show me your answer and ask whether it matches what I know, then wait for my reply before the next level. Don't assume the cause. If you need more facts, ask me.
 ```
 
 ### 6. The Best Case for the Other Side
 
 ```text
-I lean toward [my view] on [topic]. Present the strongest, fairest case for the opposite view, as its most thoughtful supporter would make it. Use 4 points with the reasoning behind each, and don't make fun of either side. Then tell me what evidence would change my mind.
+I lean toward [my view] on [topic]. Present the strongest, fairest case for the opposite view, as its most thoughtful supporter would make it. Use 4 points with the reasoning behind each, don't make fun of either side, and don't just agree with me. Then tell me what evidence would change my mind.
 ```
 
 ### 7. Questions Only, Please

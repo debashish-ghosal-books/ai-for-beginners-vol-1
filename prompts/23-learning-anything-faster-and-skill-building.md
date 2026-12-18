@@ -17,13 +17,13 @@ I want to learn [skill] over 14 days, with 20 minutes a day. My current level is
 ### 3. A Review Schedule That Helps You Remember
 
 ```text
-I've been learning [topic or skill], and these are the things I covered, with the dates I first studied them: [list]. Build me a review schedule that brings each one back after about 1 day, 3 days, 1 week, 2 weeks, and 1 month. Show it as one table with a row for every single review (5 per topic), with the columns Date, What to Review, and How, such as quizzing myself, explaining it out loud, or doing one practice problem. Keep each session under [15] minutes, count forward carefully from my dates, and use only my topics and dates.
+I've been learning [topic or skill], and these are the things I covered, with the dates I first studied them: [list]. Build me a review schedule that brings each one back 1, 3, 7, 14, and 30 days after the day I first studied it. Show it as one table with a row for every single review (5 per topic), with the columns Date, What to Review, and How, such as quizzing myself, explaining it out loud, or doing one practice problem. Keep each session under [15] minutes, count forward carefully from my dates, and use only my topics and dates.
 ```
 
 ### 4. Flashcards for Active Recall
 
 ```text
-Turn my notes below into 15 flashcards. Put a question on the front and a short answer on the back, in a table with two columns. Focus on the ideas I would most need to remember, and use only my notes. Add 3 harder questions that make me connect two ideas.
+Turn my notes below into up to 15 flashcards. Put a question on the front and a short answer on the back, in a table with two columns. Focus on the ideas I would most need to remember, and use only my notes. Add up to 3 harder questions that make me connect two ideas, only if my notes support them.
 --- NOTES START ---
 [Paste your notes]
 --- NOTES END ---
@@ -38,7 +38,7 @@ Quiz me on [topic]. Ask one question at a time and wait for my answer. After eac
 ### 6. Practice a Language in Conversation
 
 ```text
-Be my conversation partner for practicing [language]. My level is [beginner / intermediate]. The scene is [at a cafe / meeting a neighbor / asking for directions]. Speak mostly in [language] with short sentences, and after each of my replies, gently show any corrections with a brief reason. Add English translations in brackets only when I ask.
+Be my conversation partner for practicing [language]. My level is [beginner / intermediate]. The scene is [at a cafe / meeting a neighbor / asking for directions]. Speak mostly in [language] with short sentences, and after each of my replies, gently show any corrections with a brief reason. Add English translations in parentheses only when I ask.
 ```
 
 ### 7. Troubleshoot My Mistakes
@@ -71,7 +71,7 @@ Suggest 5 small projects, each doable in under 2 hours, that would help me pract
 ### 11. A One-Page Cheat Sheet
 
 ```text
-Turn the notes below into a one-page cheat sheet on [topic]: the 5 to 8 key ideas in one line each, any formulas, steps, or dates written exactly as in my notes, and 3 common mistakes to avoid. Use only my notes. If something important seems to be missing, list it at the bottom under "Maybe check this," without filling it in.
+Turn the notes below into a one-page cheat sheet on [topic]: the 5 to 8 key ideas in one line each, any formulas, steps, or dates written exactly as in my notes, and up to 3 common mistakes to avoid, only if my notes mention them. Use only my notes. If something important seems to be missing, list it at the bottom under "Maybe check this," without filling it in.
 --- NOTES START ---
 [Paste your notes]
 --- NOTES END ---

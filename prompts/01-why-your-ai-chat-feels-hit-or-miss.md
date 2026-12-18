@@ -12,22 +12,24 @@ Write a short email to my team of [number, e.g., 6] people letting them know we 
 
 ```text
 Read the text below and give me a summary tailored for a [your role, e.g., project manager / busy parent / small business owner]. Include: (1) a two-sentence big-picture takeaway, (2) up to 5 bullet points of what changes or matters in practice, and (3) one open question or risk to watch. Do not add outside facts not in the text.
-
-Text: [Paste article or notes here]
+--- TEXT START ---
+[Paste article or notes here]
+--- TEXT END ---
 ```
 
 ### 3. Cutting Through Wordiness Without Losing Meaning
 
 ```text
 Tighten the draft below so it is easier to skim while keeping every fact, number, and decision intact. Cut filler phrases and repetition, keep my direct tone, and aim for roughly [target length, e.g., half the length / under 100 words]. Show me the tightened version first, followed by a two-bullet note on what you cut.
-
-Draft: [Paste your draft here]
+--- DRAFT START ---
+[Paste your draft here]
+--- DRAFT END ---
 ```
 
 ### 4. Getting Real Options Instead of Slight Rewrites
 
 ```text
-Give me 5 subject line options for a [newsletter / email / post] about [topic] aimed at [audience]. Make each option take a noticeably different angle, such as curiosity, practical benefit, a relatable problem, a bold observation, and a quick how-to. Keep each to [word/character limit, e.g., 7 words] or fewer.
+Give me 5 subject line options for a [newsletter / email / announcement] about [topic] aimed at [audience]. Make each option take a noticeably different angle, such as curiosity, practical benefit, a relatable problem, a bold observation, and a quick how-to. Keep each to [word/character limit, e.g., 7 words] or fewer.
 ```
 
 ### 5. Explaining Something Simply Without Talking Down
@@ -40,8 +42,9 @@ Explain [topic or concept] in plain, everyday language for someone who is smart 
 
 ```text
 Turn the rough notes below into a clean action list. Group the output into three short sections: (1) Decisions Made, (2) Action Items (for each, show Task, Owner, and Due Date, using "Unassigned" or "No date due" if not stated), and (3) Open Questions. Do not invent owners or deadlines that aren't in the notes.
-
-Notes: [Paste rough notes here]
+--- NOTES START ---
+[Paste rough notes here]
+--- NOTES END ---
 ```
 
 ### 7. Preparing Before a Tough Conversation
@@ -66,4 +69,7 @@ I have been putting off [big task, e.g., organizing my taxes / writing a project
 
 ```text
 Act as a careful reader and review the draft below before I send it to [audience/person]. Point out: (1) anything unclear, ambiguous, or easy to misread, (2) any missing information the reader will likely ask about, and (3) any tone slip (such as sounding harsher or vaguer than intended). Keep feedback concise and bulleted, and do not rewrite the whole draft unless I ask.
+--- DRAFT START ---
+[Paste your draft here]
+--- DRAFT END ---
 ```

@@ -23,7 +23,7 @@ Write a first draft from the outline below, up to [length] words, for [audience]
 ### 3. A One-Page Proposal That Answers Questions Up Front
 
 ```text
-Write a one-page proposal for [idea] addressed to [decision-maker]. Use these headings: The Problem, The Proposal, What It Costs (money and time), What We Expect, Risks and How We Handle Them, and The Ask. Open with the ask in one sentence. Use only my notes, and write "To confirm" where a detail is missing.
+Write a one-page proposal for [idea] addressed to [decision-maker]. Use these headings: The Problem, The Proposal, What It Costs (money and time), What We Expect, and Risks and How We Handle Them. Open with one sentence saying what I'm asking [decision-maker] to decide. Use only my notes, and write "To confirm" where a detail is missing.
 --- NOTES START ---
 [Paste your notes]
 --- NOTES END ---
@@ -32,7 +32,7 @@ Write a one-page proposal for [idea] addressed to [decision-maker]. Use these he
 ### 4. An Executive Summary
 
 ```text
-Write an executive summary of about [150] words for the report below, for [reader]. Include the purpose, the 3 most important findings with their numbers copied exactly, what I recommend, and the decision needed. Don't add anything the report doesn't say.
+Write an executive summary of about [150] words for the report below, for [reader]. Include the purpose, the 3 most important findings with their numbers copied exactly, what I recommend, and the decision needed. If the report states no recommendation or decision, write "Not stated" for that part. Don't add anything the report doesn't say.
 --- REPORT START ---
 [Paste the report]
 --- REPORT END ---
@@ -41,16 +41,16 @@ Write an executive summary of about [150] words for the report below, for [reade
 ### 5. One Report, Three Audiences
 
 ```text
-Adapt the report below for three audiences: (1) my executive team, in 5 sentences focused on decisions and risks, (2) the team doing the work, in a bullet list of what changes for them, and (3) customers, in plain language focused on what's in it for them. Keep every fact consistent across the three versions, and don't use facts that the report doesn't give.
+Adapt the report below for three audiences: (1) my executive team, in 5 sentences focused on decisions and risks, (2) the team doing the work, in a bullet list of what changes for them, and (3) customers, in plain language focused on what's in it for them. Leave out costs, risks, and internal details from the customer version unless I say they can be shared, and if the report doesn't say what's in it for customers, write "Not stated." Keep every fact consistent across the three versions, and don't use facts that the report doesn't give.
 --- REPORT START ---
 [Paste the report]
 --- REPORT END ---
 ```
 
-### 6. Find the Ask
+### 6. Find the Request
 
 ```text
-Read the draft below and tell me: what's the one thing the reader should decide or do after reading it? Is that ask clear, specific, and placed where they will see it? Show me where it appears now, and suggest a stronger wording and a better placement. Don't change the facts.
+Read the draft below and tell me: what's the one thing the reader should decide or do after reading it? Is that request clear, specific, and placed where they will see it? Show me where it appears now, and suggest a stronger wording and a better placement. Don't change the facts.
 --- DRAFT START ---
 [Paste the draft]
 --- DRAFT END ---

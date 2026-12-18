@@ -18,7 +18,7 @@ Every prompt from the book, one file per chapter. Click the copy button on a box
 | [11. Standard Operating Procedures (SOPs) & Process Docs](11-standard-operating-procedures-and-process-docs.md) | 8 |
 | [12. Project Planning, Deadlines & Time Management](12-project-planning-deadlines-and-time-management.md) | 8 |
 | [13. Reading, Research & Fast Summaries](13-reading-research-and-fast-summaries.md) | 8 |
-| [14. Decisions, Pros & Cons & Problem Solving](14-decisions-pros-and-cons-and-problem-solving.md) | 9 |
+| [14. Decisions, Pros, Cons & Problem Solving](14-decisions-pros-and-cons-and-problem-solving.md) | 9 |
 | [15. Spreadsheets, Data & Everyday Numbers](15-spreadsheets-data-and-everyday-numbers.md) | 12 |
 | [16. Contracts, Policies & Fine-Print Decoding](16-contracts-policies-and-fine-print-decoding.md) | 9 |
 | [17. Everyday Writing, Reports & Proposals](17-everyday-writing-reports-and-proposals.md) | 10 |
@@ -29,7 +29,7 @@ Every prompt from the book, one file per chapter. Click the copy button on a box
 | [22. Job Hunting, Resumes & Interview Prep](22-job-hunting-resumes-and-interview-prep.md) | 11 |
 | [23. Learning Anything Faster & Skill Building](23-learning-anything-faster-and-skill-building.md) | 11 |
 | [24. Habits, Focus & Personal Productivity](24-habits-focus-and-personal-productivity.md) | 8 |
-| [25. Personal Finance, Budgeting & Smart Shopping](25-personal-finance-budgeting-and-smart-shopping.md) | 10 |
+| [25. Personal Finance, Budgeting & Bills](25-personal-finance-budgeting-and-smart-shopping.md) | 10 |
 | [26. Cooking, Meal Planning & Groceries](26-cooking-meal-planning-and-groceries.md) | 9 |
 | [27. Travel, Events & Hosting](27-travel-events-and-hosting.md) | 9 |
 | [28. Home, Parenting, Wellness & Everyday Life Admin](28-home-parenting-wellness-and-everyday-life-admin.md) | 11 |

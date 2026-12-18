@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. The Master Briefing
 
 ```text
-[Paste your Personal Context Card.] Context: [who this is for and what's happening]. Task: [the one job I want done]. Rules: [tone, length, and "don't guess or invent missing details, and ask me up to 3 short questions first"]. Format: [bullets, table, short email, or numbered steps].
+[Paste your Personal Context Card.] Context: [who this is for and what's happening]. Task: [the one job I want done]. Rules: [tone and length]. Don't guess or invent missing details, and ask me up to 3 short questions first. Format: [bullets, table, short email, or numbered steps].
 ```
 
 ### 2. The Brain-Dump Organizer
@@ -56,7 +56,11 @@ Do not flatter me. Act as a thoughtful, friendly critic of the draft or idea bel
 ### 7. Explain It Simply
 
 ```text
-Explain [topic or passage] in plain English for someone new to it. Use one everyday analogy, define each technical term in a few words, and end with 3 questions I can use to check my understanding. Tell me where the analogy stops working, and mark anything you're unsure about.
+Explain [topic or passage] in plain English for someone new to it. If I paste a passage, use only that passage:
+--- PASSAGE START ---
+[Paste it, or delete this part and name a topic]
+--- PASSAGE END ---
+. Use one everyday analogy, define each technical term in a few words, and end with 3 questions I can use to check my understanding. Tell me where the analogy stops working, and mark anything you're unsure about.
 ```
 
 ### 8. Messy Notes to Decisions and Actions

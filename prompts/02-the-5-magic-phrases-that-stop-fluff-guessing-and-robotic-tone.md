@@ -19,7 +19,7 @@ Write like a calm, direct colleague. Your first sentence must state the point, a
 ### 3. The Stick-to-the-Facts Rule
 
 ```text
-Use only the facts provided below. If something is not mentioned in my notes, write 'Not stated' instead of filling in the blanks.
+Use only the facts I have given you. If something is not mentioned in my notes, write 'Not stated' instead of filling in the blanks.
 ```
 
 ### 4. The Real-Variety Rule
@@ -95,7 +95,7 @@ I dictated the rough brain dump below while thinking out loud. Clean up the gram
 ### 8. Side-by-Side Trade-Off Checker
 
 ```text
-Help me weigh [Choice A] against [Choice B] for [situation]. Give an honest, balanced breakdown of what I gain and what I give up with each option. Avoid declaring a winner. Instead, tell me: "Pick A if you care most about ___. Pick B if you care most about ___."
+Help me weigh [Choice A] against [Choice B] for [situation]. Give an honest, balanced breakdown of what I gain and what I give up with each option. Avoid declaring a winner. Instead, end with two lines that complete these sentences: "Pick [Choice A] if you care most about..." and "Pick [Choice B] if you care most about..."
 ```
 
 ### 9. Jargon-to-Plain-English Translator
@@ -116,10 +116,10 @@ Take the core update below and write two short versions: Version A for [Audience
 --- UPDATE END ---
 ```
 
-### 11. Stop-When-Uncertain Fact Checker
+### 11. Sure-or-Check-Again Sorter
 
 ```text
-Answer my question below about [topic]. Separate your response into two short lists: (1) What is well-established and certain, and (2) What depends on context, changes often, or needs to be double-checked against a live source.
+Answer my question below about [topic]. Separate your response into two short lists: (1) What is widely agreed and unlikely to change, and (2) What depends on context, changes often, or needs to be double-checked against a live source.
 
 Question: [Your question]
 ```
@@ -127,8 +127,8 @@ Question: [Your question]
 ### 12. Style-Match From Your Own Sample
 
 ```text
-Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic] using that same natural voice. Do not reuse any sentence, phrase, or sign-off from my sample. Just match the rhythm and warmth. Use only the topic and facts I give you, and don't invent dates, names, or details. If a date or name is missing, write it in [brackets] so I can fill it in.
-
---- MY WRITING SAMPLE --- [Paste 1 or 2 paragraphs you wrote before]
+Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic and the facts to include] using that same natural voice. Do not reuse any sentence, phrase, or sign-off from my sample. Just match the rhythm and warmth. Use only the topic and facts I give you, and don't invent dates, names, or details. If a date or name is missing, write it in [brackets] so I can fill it in.
+--- SAMPLE START ---
+[Paste 1 or 2 paragraphs you wrote before]
 --- SAMPLE END ---
 ```
