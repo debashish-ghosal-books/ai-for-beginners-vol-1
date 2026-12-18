@@ -75,7 +75,7 @@ Turn the notes below into three lists: Decisions Made, Action Items (Task, Owner
 ### 9. Plan Backward From a Deadline
 
 ```text
-My deadline is [date] for [project], and today is [date]. Work backward and build a plan with milestones and dates. My fixed limits: [meetings, days off, approvals that take time]. Put the slowest or riskiest steps first, and write "Estimate. Check with [person]" where the timing is a guess.
+My deadline is [date] for [project], and today is [date]. Work backward and build a plan with milestones and dates. My fixed limits: [meetings, days off, approvals that take time]. Keep the steps in date order, mark the slowest or riskiest ones with the word RISK, and write "Estimate. Check with [person]" where the timing is a guess.
 ```
 
 ### 10. The Fact-Check Flag

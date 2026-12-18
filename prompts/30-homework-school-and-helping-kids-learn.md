@@ -38,7 +38,7 @@ My [grade] child has a [subject] test on [date], and today is [date]. The topics
 ### 6. Math, Another Way
 
 ```text
-My child learned to solve [type of problem, such as long division] one way in class, and I learned a different way. Here's the problem: [problem]. Show the solution step by step using the method my child's class uses: [the class method, or "not sure"]. Then show one other common method and explain how the two connect. Show every calculation so I can check it, Then give me a different problem of the same type for my child to try, without its answer. Tell me if there's a step where I should ask the teacher.
+My child learned to solve [type of problem, such as long division] one way in class, and I learned a different way. Here's the problem: [problem]. Show the solution step by step using the method my child's class uses: [the class method, or "not sure"]. Then show one other common method and explain how the two connect. Show every calculation so I can check it. Then give me a different problem of the same type for my child to try, without its answer. Tell me if there's a step where I should ask the teacher.
 ```
 
 ### 7. Break Down This Assignment
