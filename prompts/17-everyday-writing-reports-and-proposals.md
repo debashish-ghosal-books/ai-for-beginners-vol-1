@@ -14,7 +14,7 @@ Below is a rough voice transcript of my thoughts about [topic]. Turn it into an 
 ### 2. Outline to a First Draft
 
 ```text
-Write a first draft from the outline below, about [length] words, for [audience], in a [plain and direct] tone. Use only the points in the outline and the facts I list here: [facts]. Where a fact or example is missing, write "[ADD: what's needed]." Don't invent numbers or quotes.
+Write a first draft from the outline below, up to [length] words, for [audience], in a [plain and direct] tone. Use only the points in the outline and the facts I list here: [facts]. Where a fact or example is missing, write "[ADD: what's needed]." Don't invent numbers or quotes.
 --- OUTLINE START ---
 [Paste your outline]
 --- OUTLINE END ---
@@ -47,22 +47,7 @@ Adapt the report below for three audiences: (1) my executive team, in 5 sentence
 --- REPORT END ---
 ```
 
-### 6. Headline and Opening Options
-
-```text
-Give me 5 title options and 3 opening paragraphs for the document below. Make the titles specific and honest, with no hype. Make the openings differ: one starts with the main finding, one with a short real scenario I give here ([scenario or "none"]), and one with the reader's problem. Use only the content of the document.
---- DOCUMENT START ---
-[Paste the draft]
---- DOCUMENT END ---
-```
-
-### 7. Choosing the Right Structure
-
-```text
-I need to write a [type of document] about [topic] for [reader], who will use it to [decision or action]. Suggest 2 different structures, with the section headings and what goes in each. Tell me which structure suits a reader who has [5 minutes / 30 minutes] and why.
-```
-
-### 8. Find the Ask
+### 6. Find the Ask
 
 ```text
 Read the draft below and tell me: what's the one thing the reader should decide or do after reading it? Is that ask clear, specific, and placed where they will see it? Show me where it appears now, and suggest a stronger wording and a better placement. Don't change the facts.
@@ -71,7 +56,7 @@ Read the draft below and tell me: what's the one thing the reader should decide 
 --- DRAFT END ---
 ```
 
-### 9. The "So What?" Paragraph
+### 7. The "So What?" Paragraph
 
 ```text
 Below are my findings. Write one paragraph for [audience] that explains what they mean, why they matter for [goal], and what the reader might do about them. Use only my findings, state clearly what the data doesn't tell us, and avoid claims of cause unless I state one.
@@ -80,20 +65,26 @@ Below are my findings. Write one paragraph for [audience] that explains what the
 --- FINDINGS END ---
 ```
 
-### 10. A One-Page Memo
-
-```text
-Turn my notes into a one-page memo with this layout: To, From, Date, Subject, a Summary of 2 sentences, Background in 3 sentences, Details in up to 5 bullets, and Next Steps with owners and dates. Use only my notes, and write "To confirm" for missing information.
---- NOTES START ---
-[Paste your notes]
---- NOTES END ---
-```
-
-### 11. A Status Report in Five Lines
+### 8. A Status Report in Five Lines
 
 ```text
 Turn my notes into a status report with 5 lines: Overall Status (on track, at risk, or off track), What Got Done, What Is Next, Risks or Blockers, and What I Need. Use plain words and no more than 25 words per line. Use only my notes.
 --- NOTES START ---
 [Paste your notes]
 --- NOTES END ---
+```
+
+### 9. A "What We Learned" Write-Up
+
+```text
+Turn my notes below into a short lessons-learned write-up for [audience] about [project]. Use these headings: What We Set Out to Do, What Happened, What Went Well, What Didn't, and What We'll Do Differently Next Time, with up to 3 bullets under each. Describe events and decisions, not people's faults. Use only my notes, and write "Not stated" where I haven't said.
+--- NOTES START ---
+[Paste your notes]
+--- NOTES END ---
+```
+
+### 10. A Reference or Recommendation Letter
+
+```text
+Write a recommendation letter for [name] for [the job, program, or purpose], from me, [my name and role]. I have worked with them for [how long] as [relationship]. Use only these real examples of their work, in my voice: [two or three specific examples, with results]. Open with how I know them, give the examples in plain language, and end with a clear recommendation. Keep it under [300] words, and don't add praise, skills, or achievements that aren't listed.
 ```

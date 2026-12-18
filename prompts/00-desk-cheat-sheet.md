@@ -26,7 +26,7 @@ Do not guess or invent missing details. Ask me up to 3 short questions first.
 **Cut fluff**
 
 ```text
-Write like a calm, direct colleague. Skip intros, conclusions, buzzwords, and exclamation points.
+Write like a calm, direct colleague. Your first sentence must state the point, and your last sentence must state a fact. Skip intros, greetings, sign-offs, conclusions, buzzwords, and exclamation points.
 ```
 
 **Lock to text**

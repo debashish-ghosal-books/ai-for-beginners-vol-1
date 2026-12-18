@@ -26,26 +26,38 @@ Create a packing checklist for [number] days in [place] during [time of year], w
 Build a timeline for my travel day: departure at [time] from [place] to [place]. Work backward from the departure to give me when to leave home, when to arrive, and what to do the night before. Add buffer time for [kids / luggage / traffic]. Use the times I give you, and write "Check airline or transit guidance" for check-in and arrival rules.
 ```
 
-### 5. A Dinner-Party Timeline
+### 5. Booking Emails to One Itinerary
 
 ```text
-I'm hosting a dinner for [number] guests on [day] at [time]. The menu: [dishes]. I have [oven / stove capacity]. Build a timeline that works backward: what to shop for, what to prepare ahead, what to do on the day, and what to do in the last hour. Include time to get myself ready. Mention any dish that can be made a day early.
+Below are details from my booking confirmations for a trip to [place]. Put them into one itinerary in date and time order, with each item's name, time, place, and what I need to bring or do. Replace confirmation codes with [code in email], and leave out card numbers and passport details. If two items overlap or leave too little time between them, point it out. Use only what I pasted, with no weekdays, years, or other details I didn't give, and write "Check the confirmation" where something is missing.
+--- CONFIRMATIONS START ---
+[Paste the key details from each booking, without codes or payment details]
+--- CONFIRMATIONS END ---
 ```
 
-### 6. A Party Plan and Budget
+### 6. Read the Listing Like a Skeptic
+
+```text
+Read the listing below as a careful traveler. List (1) vague or glowing phrases that don't say anything I can check, (2) what the listing leaves out that I would want to know, such as noise, cleaning fees, cancellation rules, and who to contact, and (3) 8 questions to ask the host or hotel before I book. My priorities are [priorities]. Use only the listing, and don't state facts about the place yourself.
+--- LISTING START ---
+[Paste the description and house rules]
+--- LISTING END ---
+```
+
+### 7. The Costs I Forgot
+
+```text
+I'm planning [number] days in [place] for [who]. Here are the costs I already know: [list with amounts]. List the kinds of costs I may have forgotten, such as baggage fees, airport transfers, tips, local transport, parking, tickets, phone roaming, travel insurance, and extra meals. Put them in a table with a category and "Look up" in the amount column. Don't guess prices. I'll check them myself.
+```
+
+### 8. A Dinner-Party Timeline
+
+```text
+I'm hosting a dinner for [number] guests on [day] at [time]. The menu: [dishes]. I have [oven / stove capacity]. Build a short timeline that works backward from the time we sit down, as a list of days and clock times: what to shop for, what to prepare ahead, what to do on the day, and what to do in the last hour. Include time to get myself ready. Mention any dish that can be made a day early.
+```
+
+### 9. A Party Plan and Budget
 
 ```text
 Help me plan a [birthday / family gathering] for [who] with about [number] guests and a budget of [amount]. Suggest a simple schedule, a list of what we need grouped by category with rough shares of the budget, and 3 low-cost ways to make it feel special. Mark any prices as estimates that I should check.
-```
-
-### 7. A Guest Invitation
-
-```text
-Write an invitation for [event] on [date] at [time] at [place]. Include what to bring or wear if relevant ([details]), whether kids and plus-ones are welcome ([answer]), how to reply and by when ([how and date]), and a warm line that sounds like me: [one sample sentence of how I write]. Make 2 versions: one for a text message and one for an email.
-```
-
-### 8. A Plan B for Surprises
-
-```text
-For my [trip / event] on [date] with these plans: [plans], list the 5 most likely things that could go wrong, such as weather, delays, illness, or a canceled booking. For each, give me a Plan B I can use and what I should do ahead of time to be ready. Keep each in two lines.
 ```

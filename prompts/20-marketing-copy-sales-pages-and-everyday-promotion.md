@@ -14,13 +14,13 @@ I offer [product or service] to [type of customer]. Using the customer comments 
 ### 2. A Benefit-Focused Product Description
 
 ```text
-Write a product description of about [80] words for [product]. For each feature below, explain the benefit to the customer in plain words. Features: [list]. Customer: [who]. Use a [warm and honest] tone. Use only these features and facts, and don't claim results, awards, or comparisons that I have not listed.
+Write a product description of up to [80] words for [product]. For each feature below, explain the benefit to the customer in one plain sentence, with no speed or savings claims. Features: [list]. Customer: [who]. Use a [warm and honest] tone. Use only these features and facts, and don't add outcomes, use cases, results, awards, or comparisons that I have not listed.
 ```
 
 ### 3. Landing Page Sections
 
 ```text
-Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and a label for the call-to-action button. Use only these facts: [facts]. Use plain language and no hype. Leave "[ADD: proof]" where I need a real testimonial or number.
+Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and a label for the call-to-action button. Every sentence must restate one of these facts: [facts, including the problem this solves]. Where you would need more, write [ADD: what's needed] instead of inventing it. Use plain language and no hype. Leave "[ADD: proof]" where I need a real testimonial or number.
 ```
 
 ### 4. Test Different Headlines
@@ -38,7 +38,7 @@ Write a 3-message follow-up sequence for someone who showed interest in [offer] 
 ### 6. "Why Choose Us" Without Putting Others Down
 
 ```text
-Help me explain what makes my [offer] different, in an honest way that respects the alternatives. Here are the true differences: [list]. Write 3 short statements, each tied to something a customer cares about, and avoid superlatives such as "best" or "leading." Mention no competitor by name.
+Help me explain what makes my [offer] different, in an honest way that respects the alternatives. Here are the true differences: [list]. What my customers care about: [list]. Use only these, and add no other benefits or promises. Write 3 short statements, each tying one difference to one of those concerns, and avoid superlatives such as "best" or "leading." Mention no competitor by name.
 ```
 
 ### 7. A Sales Page FAQ
@@ -54,4 +54,13 @@ Read the copy below and flag every claim that might be exaggerated, unproven, or
 --- COPY START ---
 [Paste your copy]
 --- COPY END ---
+```
+
+### 9. Reply to an Online Review
+
+```text
+Write a public reply to the review below for [business]. If the review is positive, thank them for one specific thing they mentioned. If it's negative, thank them for the feedback, acknowledge only what's fair, say what I'll do about it ([what I'll do, or "look into it"]), and invite them to contact me at [contact], without arguing or blaming. Keep it calm, friendly, and under 70 words. Don't admit fault for anything I haven't told you was our mistake. Use only these facts: [facts].
+--- REVIEW START ---
+[Paste the review]
+--- REVIEW END ---
 ```

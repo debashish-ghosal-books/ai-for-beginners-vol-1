@@ -14,7 +14,7 @@ Read the job posting below and tell me, in plain English: the top 5 problems thi
 ### 2. Resume Bullets That Show Results
 
 ```text
-Rewrite each of my resume bullets below to show what I did and what changed because of it. Use this pattern: action verb, what I did, the result. Use only the facts and numbers I give you. Where a result or number is missing, write "[ADD: result or number]" and ask me one question to help me find it. Keep each bullet under 25 words.
+Rewrite each of my resume bullets below to show what I did and what changed because of it. Use this pattern: action verb, what I did, the result. Use only the facts and numbers I give you. Where a result or number is missing, write "[ADD: result or number]" and add one short question under that bullet to help me find it. Keep each bullet under 25 words.
 --- BULLETS START ---
 [Paste your current bullets]
 --- BULLETS END ---
@@ -54,7 +54,7 @@ Write a 60-second answer to "Tell me about yourself" for a [role] interview. Str
 ### 7. Build a Story From My Real Experience
 
 ```text
-Help me turn this real experience into a clear interview story: [describe what happened, in rough notes]. Ask me up to 4 questions to fill the gaps. Then organize it into: the situation, my task, what I did, and the result, in about 150 words that I can say aloud. Don't add details I have not confirmed.
+Help me turn this real experience into a clear interview story: [describe what happened, in rough notes]. Ask me up to 4 questions to fill the gaps. Then organize it into: the situation, my task, what I did, and the result, in about 150 words that I can say aloud. Don't add details I have not confirmed, and list anything you inferred under "Check these" after the story.
 ```
 
 ### 8. Questions to Ask the Interviewer
@@ -66,14 +66,20 @@ Write 10 thoughtful questions for me to ask in an interview for [role] at [compa
 --- JOB POSTING END ---
 ```
 
-### 9. Prepare for the Salary Conversation
+### 9. A Thank-You After the Interview
+
+```text
+Write a thank-you email to [name, role] after my interview for the [role] position on [day]. Thank them for their time, mention one specific thing we talked about ([detail]), add one sentence that links it to something real I've done ([my example]), and say I'm still interested. Keep it warm and professional, under [100] words, and free of clichés. Use only these details.
+```
+
+### 10. Prepare for the Salary Conversation
 
 ```text
 Help me prepare for a salary conversation for [role]. My experience: [facts]. The range I have found from sources I trust: [range and source, or "not yet researched"]. Write: a calm one-sentence way to give my range, 3 reasons that support it using only my real accomplishments, and 3 things I can say if the offer is lower than I hoped. Don't give me market figures. I will research them myself.
 ```
 
-### 10. Tell the Story of a Gap or a Change
+### 11. Tell the Story of a Gap or a Change
 
 ```text
-Help me explain [a career gap / a change of field / a short job] to interviewers in an honest and positive way. The facts: [facts]. Write a 3-sentence answer I can say aloud that states what happened plainly, what I learned or did during it, and why I'm ready now. Don't hide or invent anything.
+Help me explain [a career gap / a change of field / a short job] to interviewers in an honest and positive way. The facts: [facts]. Write a 3-sentence answer I can say aloud that states what happened plainly, what I learned or did during it, and why I'm ready now. Use only my facts, and don't add dates, reasons, or qualifications I haven't listed. Don't hide anything.
 ```

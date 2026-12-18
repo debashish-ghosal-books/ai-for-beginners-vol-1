@@ -20,13 +20,13 @@ Edit the draft below for clarity and flow. Follow my voice card: [paste your voi
 --- DRAFT END ---
 ```
 
-### 3. Fix Clunky Transitions
+### 3. Cut It to [Number] Words
 
 ```text
-The draft below has awkward jumps between paragraphs. Point out each place where the flow breaks, suggest a short bridging sentence for each, and leave the rest of the text unchanged. Show the new sentences in bold so I can see exactly what's added.
---- DRAFT START ---
-[Paste your draft]
---- DRAFT END ---
+Cut the text below to about [number] words. Keep the main point, every number, and my own wording wherever possible. Remove repeated ideas, warm-up sentences, and details the reader doesn't need. After the cut, list in 3 bullets what you removed, so I can put anything back.
+--- TEXT START ---
+[Paste your text]
+--- TEXT END ---
 ```
 
 ### 4. Flag Weak Phrasing, Do Not Rewrite
@@ -56,16 +56,7 @@ Proofread the text below. Fix only spelling, grammar, punctuation, and obvious t
 --- TEXT END ---
 ```
 
-### 7. Strengthen the Opening and the Close
-
-```text
-Give me 3 alternative openings and 3 alternative closings for the text below. Make each opening grab attention in an honest way, without hype or cliché, and make each closing leave the reader with one clear next thought or action. Use only what's in the text, and keep my voice: [voice card].
---- TEXT START ---
-[Paste your text]
---- TEXT END ---
-```
-
-### 8. Remove the Robot Sound
+### 7. Remove the Robot Sound
 
 ```text
 Find the phrases in the text below that sound generic, inflated, or machine-written, such as stock openers, big claims with no detail, and filler transitions. Quote each one and suggest a plainer, more specific replacement using only the facts in the text. If the text has no specific detail to put in, write "Add a real example here" and don't invent one.
@@ -74,15 +65,24 @@ Find the phrases in the text below that sound generic, inflated, or machine-writ
 --- TEXT END ---
 ```
 
-### 9. Merge the Best of Two Drafts
+### 8. The Three Biggest Fixes
 
 ```text
-Below are two drafts of the same piece. Tell me what each does best, then combine them into one version that keeps the strongest parts of each. Use only the wording and facts from the two drafts, and tell me which draft each section came from.
---- DRAFT A START ---
-[Paste]
---- DRAFT A END ---
+Read the draft below as a tough but fair editor. The reader is [who], and I want them to [understand or do what]. Don't edit any sentences yet. Tell me the 3 biggest problems, ranked, such as a buried main point, a missing step, or a section that doesn't belong. For each, quote the spot where you see it and say in one line how to fix it. If the draft is already in good shape, say so.
+--- DRAFT START ---
+[Paste your draft]
+--- DRAFT END ---
+```
 
---- DRAFT B START ---
-[Paste]
---- DRAFT B END ---
+### 9. Check My Draft Against My Source
+
+```text
+Compare my draft with the source below. List (1) any claim in my draft that the source doesn't support, (2) any number, date, or name that differs from the source, and (3) any important point in the source that my draft leaves out. Quote the draft and the source for each item. Don't rewrite anything.
+--- MY DRAFT START ---
+[Paste your draft]
+--- MY DRAFT END ---
+
+--- SOURCE START ---
+[Paste the report, transcript, or notes it came from]
+--- SOURCE END ---
 ```

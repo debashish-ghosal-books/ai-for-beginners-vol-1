@@ -27,7 +27,7 @@ Draft: [Paste your draft here]
 ### 4. Getting Real Options Instead of Slight Rewrites
 
 ```text
-Give me 5 subject line options for a [newsletter / email / post] about [topic] aimed at [audience]. Make each option take a noticeably different angle, such as curiosity, practical benefit, a relatable problem, a bold observation, and a quick how-to. Keep each under [word/character limit, e.g., 8 words].
+Give me 5 subject line options for a [newsletter / email / post] about [topic] aimed at [audience]. Make each option take a noticeably different angle, such as curiosity, practical benefit, a relatable problem, a bold observation, and a quick how-to. Keep each to [word/character limit, e.g., 7 words] or fewer.
 ```
 
 ### 5. Explaining Something Simply Without Talking Down
@@ -53,7 +53,7 @@ Help me prepare for a conversation with [person/role, e.g., a vendor / a teammat
 ### 8. Comparing Two or Three Choices Fairly
 
 ```text
-Compare [Option A] and [Option B] (and [Option C, if any]) for someone whose top priorities are [priority 1, e.g., low cost] and [priority 2, e.g., ease of setup]. Present the comparison as a simple table with columns for Option, Best For, Main Trade-Off, and Watch-Out. Finish with a three-sentence recommendation on how I should decide based on my situation: [add brief situation].
+Compare [Option A] and [Option B] (and [Option C, if any]) for someone whose top priorities are [priority 1, e.g., low cost] and [priority 2, e.g., ease of setup]. If you don't know one of the options well, say so instead of guessing. Present the comparison as a simple table with columns for Option, Best For, Main Trade-Off, and Watch-Out. Finish with a three-sentence recommendation on how I should decide based on my situation: [add brief situation].
 ```
 
 ### 9. Breaking an Overwhelming Task Into a Starter Step

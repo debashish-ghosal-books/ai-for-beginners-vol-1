@@ -38,29 +38,23 @@ Help me find the root cause of this problem: [problem]. Ask "why" in a chain, up
 I lean toward [my view] on [topic]. Present the strongest, fairest case for the opposite view, as its most thoughtful supporter would make it. Use 4 points with the reasoning behind each, and don't make fun of either side. Then tell me what evidence would change my mind.
 ```
 
-### 7. Poke Holes in My Reasoning
-
-```text
-Here is my reasoning for a decision. Act as a thoughtful, friendly critic. Point out the weakest link, anything I'm assuming without evidence, a bias that might be affecting me, and one question I should ask someone who disagrees. Don't tell me what to decide.
---- MY REASONING START ---
-[Paste your reasoning]
---- MY REASONING END ---
-```
-
-### 8. How Much Thought Does This Deserve?
-
-```text
-Help me decide how much time to spend on this decision: [decision]. Ask me whether it can be undone, how much it costs if I get it wrong, and how much it will matter in a year. Then tell me whether to decide now, take a short trial, or invest more time, and suggest the quickest useful step.
-```
-
-### 9. A Decision Record
-
-```text
-Write a short record of this decision in 6 parts: the decision, the date, the options we considered, why we chose this one, the main risks we accepted, and when we will review it. Use only what I tell you: [decision details]. Write "Not stated" where I have not said.
-```
-
-### 10. Questions Only, Please
+### 7. Questions Only, Please
 
 ```text
 I want to think through [situation]. Don't give advice or opinions. Ask me one question at a time that helps me see my own thinking more clearly. After about 8 questions, summarize what I seem to value, what I seem to be avoiding, and what my own answers suggest.
+```
+
+### 8. A Two-Week Trial Before You Commit
+
+```text
+I'm weighing [the decision]. Design a trial I can run for [two weeks] before I commit: what I will try, what it will cost me in time and money (my limits are: [limits]), 3 things to notice or measure, what result would mean yes, what result would mean no, and a clear stop rule if it goes badly. Keep it small and easy to undo. If this decision can't be tested, say so and suggest the closest safe step.
+```
+
+### 9. A One-Page Recommendation for the Person Who Decides
+
+```text
+Write a one-page recommendation for [name, role], who must approve [the decision]. Put my recommendation in the first sentence. Then give the 2 or 3 options we considered with one pro and one con each, the main risks and how I would handle them, the cost in time or money if I've stated it, and the exact approval I need by [date]. Use only the facts below, and write "To confirm" where I haven't given one.
+--- MY FACTS START ---
+[Paste your notes, options, and numbers]
+--- MY FACTS END ---
 ```

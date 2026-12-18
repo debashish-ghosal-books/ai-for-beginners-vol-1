@@ -2,22 +2,22 @@
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 
-### 1. Explain It With an Everyday Analogy
-
-```text
-Explain [concept] using an everyday analogy from [cooking, sports, travel, or something I know: ___]. Use plain words, in about 120 words. Then tell me one place where the analogy breaks down, so I don't take it too far, and ask me one question to check what I understood.
-```
-
-### 2. Explain It at Three Levels
+### 1. Explain It at Three Levels
 
 ```text
 Explain [topic] three times: first for a curious 10-year-old, then for a smart adult new to the subject, then for someone who works in the field. Keep each under 100 words. Then tell me what I should learn next after the second level.
 ```
 
-### 3. A 14-Day Plan at 20 Minutes a Day
+### 2. A 14-Day Plan at 20 Minutes a Day
 
 ```text
 I want to learn [skill] over 14 days, with 20 minutes a day. My current level is [level], and my goal is [what I want to be able to do]. Ask me up to 3 questions first. Then build a day-by-day plan with one small task each day, ending with a small project I can finish. Include 2 lighter days for catch-up.
+```
+
+### 3. A Review Schedule That Helps You Remember
+
+```text
+I've been learning [topic or skill], and these are the things I covered, with the dates I first studied them: [list]. Build me a review schedule that brings each one back after about 1 day, 3 days, 1 week, 2 weeks, and 1 month. Show it as one table with a row for every single review (5 per topic), with the columns Date, What to Review, and How, such as quizzing myself, explaining it out loud, or doing one practice problem. Keep each session under [15] minutes, count forward carefully from my dates, and use only my topics and dates.
 ```
 
 ### 4. Flashcards for Active Recall
@@ -44,7 +44,7 @@ Be my conversation partner for practicing [language]. My level is [beginner / in
 ### 7. Troubleshoot My Mistakes
 
 ```text
-I'm learning [skill] and I keep having trouble with [problem]. Here is what I did and what happened: [description or example]. List the 3 most likely reasons, tell me how I can tell which one it is, and give me one small exercise for each. Ask me questions if you need more detail.
+I'm learning [skill] and I keep having trouble with [problem]. Here is what I did and what happened: [description or example]. List the 3 most likely reasons, tell me how I can tell which one it is, and give me one small exercise for each. Ask me questions if you need more detail, and after I answer, update the list and keep the how-to-tell and the exercise for each reason. If my answers rule one out, replace it with another likely reason, so I still see 3.
 ```
 
 ### 8. Teach It Back
@@ -66,4 +66,13 @@ I want to learn [advanced topic]. List the 6 building-block ideas I should under
 
 ```text
 Suggest 5 small projects, each doable in under 2 hours, that would help me practice [skill] at a [beginner] level. For each, describe the goal, the steps in 4 to 5 bullets, and how I will know it worked. Make them relevant to my life: [interests].
+```
+
+### 11. A One-Page Cheat Sheet
+
+```text
+Turn the notes below into a one-page cheat sheet on [topic]: the 5 to 8 key ideas in one line each, any formulas, steps, or dates written exactly as in my notes, and 3 common mistakes to avoid. Use only my notes. If something important seems to be missing, list it at the bottom under "Maybe check this," without filling it in.
+--- NOTES START ---
+[Paste your notes]
+--- NOTES END ---
 ```

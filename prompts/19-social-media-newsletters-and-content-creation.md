@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Honest Opening Hooks
 
 ```text
-Write 6 opening lines for a post about [topic]. Make them honest and curious, without exaggeration, false urgency or "you won't believe." Make two start with a question, two with a short true statement, and two with a small moment from my experience: [moment]. Each should be under 20 words.
+Write 6 opening lines for a post about [topic]. Make them honest and curious, without exaggeration, false urgency or "you won't believe." Make two start with a question, two with a short true statement, and two with a small moment from my experience: [moment]. Use only what I've told you, and don't invent habits or feelings. Each should be under 20 words.
 ```
 
 ### 2. Interview Me for Post Material
@@ -17,7 +17,7 @@ Interview me to find a good post. Ask me one question at a time about [my work o
 ### 3. An Article or Transcript to a Newsletter
 
 ```text
-Turn the text below into a newsletter edition of about [400] words for [audience]. Use a friendly, personal tone, a clear subject line, a short opening, 3 main points with one example each from the text, and a closing line with one thing readers can do. Use only the text, and don't add facts.
+Turn the text below into a newsletter edition of up to [400] words for [audience]. Use a friendly, personal tone, a clear subject line, a short opening, 3 main points with one example each from the text, and a closing line with one thing readers can do. Use only the text, and don't add facts, numbers, or benefits that aren't in it.
 --- TEXT START ---
 [Paste your article or transcript]
 --- TEXT END ---
@@ -44,16 +44,7 @@ Write a script for a 60-second video about [topic] in a natural, spoken voice, a
 Plan a week of content around one core idea: [idea]. Give me 5 posts, one for each weekday, each with a different angle and format (story, tip, question, behind-the-scenes, recap). For each, give a one-line description and the real detail from my experience I should include, using only these notes: [notes]. Mark where I still need to add a real story.
 ```
 
-### 7. What Made My Past Posts Work
-
-```text
-Below are 6 of my past posts with their results: [likes, comments, shares, or "not available"]. Describe what the most successful ones have in common, such as topic, length, opening, or format, and what the least successful ones share. Say clearly where the data is too thin to tell, and suggest 3 things to try next.
---- POSTS START ---
-[Paste the posts and their results]
---- POSTS END ---
-```
-
-### 8. Replying to Comments Graciously
+### 7. Replying to Comments Graciously
 
 ```text
 Write a short, warm reply to each comment below on my post about [topic]. Thank them where it fits, answer questions only with facts I give here ([facts]), and for critical comments, respond calmly, acknowledge what's fair, and don't argue. Keep each reply under 40 words.
@@ -62,8 +53,14 @@ Write a short, warm reply to each comment below on my post about [topic]. Thank 
 --- COMMENTS END ---
 ```
 
-### 9. A Customer Question Turned Into a Post
+### 8. Announce Something Without the Hype
 
 ```text
-A customer or follower asked me this: [question, with names removed]. Turn it into a helpful post: restate the question in a friendly way, answer it in 3 to 5 short points using only this information: [my answer and facts], and end with an invitation for more questions. Keep it under 150 words.
+Write a post announcing [the news] for [platform] in about [100] words. Say what it is, who it's for, and the one thing I want readers to do: [action, such as sign up or save the date]. Include these real details: [details]. Sound pleased and plain, with no hype words such as "thrilled" or "game-changer," and thank [name or group] if I've listed one. Don't add details, numbers, or claims I didn't give you.
+```
+
+### 9. A Short Bio for Your Profile
+
+```text
+Write three versions of a short bio for me, in the third person: about 20 words for a social profile, about 50 words for a speaker page or team site, and about 100 words for a website. Use only these facts: [your role, what you do, one thing you're known for, and one personal detail you're happy to share]. Keep it plain and friendly, with no buzzwords, and don't invent awards, employers, or numbers.
 ```

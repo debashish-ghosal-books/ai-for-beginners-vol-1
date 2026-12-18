@@ -11,16 +11,7 @@ Below is a rough explanation of how I do [process], typed or dictated as I thoug
 --- EXPLANATION END ---
 ```
 
-### 2. A Full SOP From Rough Notes
-
-```text
-Write a standard operating procedure from my notes. Use these sections: Purpose, Who This Is For, What You Need Before You Start, Steps (numbered), Common Mistakes, and Who to Ask. Keep the language plain and the steps short. Use only my notes, and write "To confirm" where information is missing.
---- NOTES START ---
-[Paste your notes]
---- NOTES END ---
-```
-
-### 3. The Gap Finder
+### 2. The Gap Finder
 
 ```text
 Read the process below as if you were a new teammate doing it alone for the first time. List every place where you would get stuck: undefined terms, missing steps, unclear decisions, or places where I assume something I didn't say. For each, ask one question that would fix it.
@@ -29,7 +20,7 @@ Read the process below as if you were a new teammate doing it alone for the firs
 --- PROCESS END ---
 ```
 
-### 4. A Troubleshooting Tree
+### 3. A Troubleshooting Tree
 
 ```text
 Turn the notes below into a simple troubleshooting guide for [problem area]. Use "If this happens, check this, then do this" statements, ordered from the most common cause to the least common. End with when to stop and call [person or team]. Use only my notes, and mark anything uncertain with "Verify."
@@ -38,7 +29,7 @@ Turn the notes below into a simple troubleshooting guide for [problem area]. Use
 --- NOTES END ---
 ```
 
-### 5. A Handoff Guide Before You Go Away
+### 4. A Handoff Guide Before You Go Away
 
 ```text
 I will be away from [date] to [date]. Turn my notes into a handoff guide for [name]: what needs to happen each day or week, the status of open items, decisions they can make alone, decisions that should wait for me, and who to contact for each situation. Use only my notes, and mark gaps with "To confirm before I leave."
@@ -47,7 +38,7 @@ I will be away from [date] to [date]. Turn my notes into a handoff guide for [na
 --- NOTES END ---
 ```
 
-### 6. A Long Policy to One Clear Page
+### 5. A Long Policy to One Clear Page
 
 ```text
 Summarize the policy below in plain English on one page: who it applies to, the 5 most important rules, what happens if someone doesn't follow them, and who to ask with questions. Stay faithful to the text, don't add rules that aren't there, and write "Not stated" where the policy is silent. Add the section number for each rule so a reader can check the original.
@@ -56,7 +47,7 @@ Summarize the policy below in plain English on one page: who it applies to, the 
 --- POLICY END ---
 ```
 
-### 7. A Checklist From Past Mistakes
+### 6. A Checklist From Past Mistakes
 
 ```text
 Below are notes on mistakes we have made doing [task]. Turn them into a pre-flight checklist of 8 to 12 items that would have caught each mistake. Write each item as a yes-or-no question. Group the items under Before, During, and After. Use only the mistakes in my notes.
@@ -65,11 +56,17 @@ Below are notes on mistakes we have made doing [task]. Turn them into a pre-flig
 --- MISTAKES END ---
 ```
 
-### 8. Rewrite for a Total Beginner
+### 7. Find the Slow or Wasteful Steps
 
 ```text
-Rewrite the document below for someone who has never worked here. Replace shorthand and acronyms with plain words, or add a short definition the first time each appears. Keep every step and fact, and don't remove any step. List the terms you defined at the end.
---- DOCUMENT START ---
-[Paste the document]
---- DOCUMENT END ---
+Below is how we do [process] today, with the time each step usually takes if I know it: [times, or "unknown"]. Act as a careful outsider and list up to 5 steps that look slow, repeated, or unnecessary. For each one, say why it caught your eye, suggest one change (remove it, combine it with another step, or hand it to a tool or another person), and name one risk of that change. Don't assume anything about our tools or rules. If you need to know something first, ask me.
+--- PROCESS START ---
+[Paste the steps]
+--- PROCESS END ---
+```
+
+### 8. Announce a Process Change
+
+```text
+Write a short message to [team or group] announcing a change to how we do [process]. Say what is changing and what stays the same ([what stays the same]), give the reason in one plain sentence ([reason]), the date it starts ([date]), what each person needs to do ([what to do]), and who to ask for help ([name]). Keep it friendly, direct, and under [150] words. Use only these facts, and don't add benefits I didn't list.
 ```

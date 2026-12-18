@@ -53,7 +53,16 @@ Look at the data below. Describe in plain words the 3 most noticeable patterns, 
 My column has entries typed inconsistently, for example: [paste 5 to 8 samples]. Tell me how to clean them in [Excel or Google Sheets], with the exact steps or formulas, so that all entries match this format: [format you want]. Warn me about any entries that might get changed incorrectly.
 ```
 
-### 9. A Table to Three Sentences
+### 9. Messy Text to a Neat Table
+
+```text
+Turn the text below into a table with these columns: [column names]. Make one row for each [thing, such as each invoice or each person]. Copy values exactly as written. If a value is missing, write "Not stated" and don't guess. Give me the table in a form I can paste into [Excel or Google Sheets], and list any rows you weren't sure about.
+--- TEXT START ---
+[Paste the text]
+--- TEXT END ---
+```
+
+### 10. A Table to Three Sentences
 
 ```text
 Turn the table below into a three-sentence takeaway for [boss or audience]. Sentence 1 says what happened, sentence 2 says what it means, and sentence 3 says what I recommend or what to watch next. Use only numbers from the table, copied exactly, and don't add explanations that the data doesn't show.
@@ -62,20 +71,14 @@ Turn the table below into a three-sentence takeaway for [boss or audience]. Sent
 --- TABLE END ---
 ```
 
-### 10. Design a Simple Tracker
+### 11. Design a Simple Tracker
 
 ```text
 I want a spreadsheet to track [what, such as invoices, a job search, or household expenses]. Suggest the columns I need, what kind of data goes in each, which columns should be dropdowns, and 3 simple summaries I would like to see at the top. Keep it simple enough for one person to maintain.
 ```
 
-### 11. Pick the Right Chart
+### 12. Ask Questions of a Spreadsheet You Upload
 
 ```text
-I want to show [what I want people to see] to [audience]. My data is [describe the data]. Recommend the best chart type and one alternative, explain why in one sentence each, and tell me which labels, colors, and title would make it easy to read. Suggest what to leave out.
-```
-
-### 12. Sanity-Check My Numbers
-
-```text
-Here are my numbers and what I calculated: [paste]. Check the logic as well as the arithmetic. Does the calculation answer the question I asked, are the units consistent, and is anything double-counted or missing? Show your steps, and tell me which results I should confirm in the spreadsheet itself.
+I've attached a spreadsheet. First tell me what you see: the sheet names, the columns, about how many rows, and anything that looks messy or missing. Then answer this question: [your question]. Show how you got the answer, such as which columns and filters you used, and give me the formula or steps so I can check it in my own sheet. If an answer depends on a guess, say so. Don't change my file.
 ```

@@ -42,16 +42,7 @@ From the text below, pull out every number, date, and name, and list each with t
 --- TEXT END ---
 ```
 
-### 5. A Study Guide From a Long Document
-
-```text
-Turn the text below into a study guide: a 5-sentence overview, the 8 main ideas with one sentence each, 5 terms with plain definitions, and 8 questions I can use to test myself, with the answers listed separately at the bottom. Use only the text.
---- TEXT START ---
-[Paste the text]
---- TEXT END ---
-```
-
-### 6. Facts Versus Opinions
+### 5. Facts Versus Opinions
 
 ```text
 Go through the article below and sort its statements into three groups: facts that could be checked, opinions or judgments, and predictions about the future. Quote each statement briefly. For the facts, say what kind of source would confirm them.
@@ -60,7 +51,7 @@ Go through the article below and sort its statements into three groups: facts th
 --- ARTICLE END ---
 ```
 
-### 7. A Long Document in Layers
+### 6. A Long Document in Layers
 
 ```text
 Summarize the document below in three layers: (1) one sentence, (2) one paragraph, and (3) a list of its sections with a one-line description of each and a rating of how much each section matters for my goal, which is [your goal]. Use only the document.
@@ -69,11 +60,25 @@ Summarize the document below in three layers: (1) one sentence, (2) one paragrap
 --- DOCUMENT END ---
 ```
 
-### 8. Questions to Ask After Reading
+### 7. A Research Plan Before You Search
 
 ```text
-Based on the text below, write 8 questions I should ask the author or an expert before I rely on it. Cover evidence, who is affected, what was left out, and what could go wrong. Put the most important first and say in one line why each one matters.
---- TEXT START ---
-[Paste the text]
---- TEXT END ---
+I need to find out about [topic] because [why, such as a decision I'm making]. What I already know: [what you know, or "very little"]. Write a short research plan: the 5 questions I need answered, the kind of source that would best answer each one (for example a government site, a company page, a published study, or an expert), and 3 search phrases to try for each. Then list what I should double-check before I rely on anything I find. Don't state facts about the topic yourself. This is only a plan.
+```
+
+### 8. One Page From Several Sources
+
+```text
+Below are excerpts from [number] sources about [topic], each with a label. Write a one-page briefing for [who will read it] with: the main answer in two sentences, the points where the sources agree, the points where they disagree or leave gaps, and what I still need to find out. After each point, name the source it came from (A, B, or C). Use only these excerpts, and write "Not covered" where they are silent.
+--- SOURCE A START ---
+[Paste, with its title and date]
+--- SOURCE A END ---
+
+--- SOURCE B START ---
+[Paste, with its title and date]
+--- SOURCE B END ---
+
+--- SOURCE C START ---
+[Paste, with its title and date]
+--- SOURCE C END ---
 ```

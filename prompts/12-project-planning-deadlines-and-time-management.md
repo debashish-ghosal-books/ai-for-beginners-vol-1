@@ -8,13 +8,10 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 My deadline is [date] for [project], and today is [date]. Work backward and build a plan with milestones and dates. My fixed limits are: [meetings, days off, approvals that take a set time]. Put the riskiest or slowest steps first. Where the timing is a guess, write "Estimate. Check with [person]."
 ```
 
-### 2. Spot the Hidden Snags
+### 2. Time-Block My Day
 
 ```text
-Here is my plan. Find the 5 places where it is most likely to slip: steps that depend on other people, steps with no buffer, steps that are unclear, and anything I may have forgotten. For each, suggest one thing I could do this week to reduce the risk.
---- PLAN START ---
-[Paste your plan]
---- PLAN END ---
+Build a schedule for [today / tomorrow] from [start time] to [end time]. My fixed commitments are: [meetings with their times]. The tasks I need to do are: [tasks with rough time estimates]. I do my best thinking in the [morning / afternoon]. Put the hardest task in my best hours, group the small tasks into one block, leave a 15-minute buffer after each meeting, and list anything that doesn't fit. Use only the times and tasks I gave you.
 ```
 
 ### 3. Impact Versus Effort
@@ -32,13 +29,7 @@ Sort my to-do list into four groups: High Impact and Low Effort (do first), High
 Here are my recurring meetings: [name, length, how often, and what I do in each]. Sort them into Keep, Shorten, Send an Update Instead, and Ask to Skip. Give each a one-line reason, and draft a short message to the organizer for any I want to change. Use only what I told you, and put anything you can't judge under Ask Me.
 ```
 
-### 5. Check My Time Estimates
-
-```text
-I think [task] will take [my estimate]. Break it into the steps people usually forget, such as waiting for others, review, rework, and setup, and tell me whether my estimate seems realistic. Ask me up to 3 questions about my situation first.
-```
-
-### 6. A One-Page Project Plan
+### 5. A One-Page Project Plan
 
 ```text
 Turn my notes into a one-page project plan with: the goal in one sentence, why it matters, what's included and not included, the main milestones with dates, who does what, the biggest risks, and how we will know it worked. Use only my notes, and write "To decide" for anything not settled.
@@ -47,19 +38,19 @@ Turn my notes into a one-page project plan with: the goal in one sentence, why i
 --- NOTES END ---
 ```
 
-### 7. Today's Top Three
-
-```text
-Here is everything on my plate today and what I know about deadlines: [list]. Pick the 3 things that matter most and tell me why. Suggest what can wait, what I can ask someone else to do, and a sensible order for the 3 priorities given my meetings: [meetings].
-```
-
-### 8. Rescue a Slipping Project
+### 6. Rescue a Slipping Project
 
 ```text
 My project is behind. The deadline is [date], and I have [time left]. What's done: [done]. What's left: [left]. Give me 3 options: cut scope, add help, or move the date, and list what each would cost. Then draft a short message to [the person who needs to know] that explains the situation plainly and asks which option they prefer. Don't promise anything that I have not listed.
 ```
 
-### 9. The Weekly Review
+### 7. Add This New Request to My Plate
+
+```text
+My current commitments are: [list, with deadlines]. [Name, role] has just asked me to take on [the new request], due [date]. Tell me what would realistically have to move, shrink, or wait if I say yes. Then write three short replies to them, each under [70] words, calm and friendly: a yes that spells out the trade-offs, a yes with a later date, and a polite no. Use only the commitments I listed. Put any trade-off or promise I haven't stated in [CONFIRM] brackets so I can check it before I send.
+```
+
+### 8. The Weekly Review
 
 ```text
 Help me do a 10-minute weekly review. Ask me 6 short questions, one at a time: what I finished, what I didn't finish and why, what drained me, what energized me, what needs to move to next week, and one change I want to try. After my answers, summarize in 5 lines and write my top 3 priorities for next week.

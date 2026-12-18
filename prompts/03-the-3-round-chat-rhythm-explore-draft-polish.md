@@ -173,7 +173,7 @@ Here is the job description and a summary of my background. Tell me the top 5 pr
 **Round 2: Draft**
 
 ```text
-Write a 4 to 5 sentence answer for each of the 5 problems, in my natural voice, using only my real experience. Write "Add detail here" wherever a story is thin.
+Write a 4 to 5 sentence answer for each of the 5 problems, in my natural voice, using only my real experience and nothing I haven't told you. Don't add skills, numbers, or feelings that aren't in my background. If it doesn't support a sentence, write "Add detail here" instead of that sentence.
 ```
 
 **Round 3: Polish**
@@ -193,13 +193,13 @@ I'm planning [number] days in [place] with [who is traveling]. Ask me up to 4 sh
 **Round 2: Draft**
 
 ```text
-Build a day-by-day plan in style [A], with no more than [3] stops a day and a rest break after lunch. Don't guess prices or opening hours. Write "Check before you go" for anything that can change.
+Build a day-by-day plan in style [A], with no more than [3] stops a day, counting meals, and a rest break after lunch every day. Don't guess prices or opening hours. Write "Check before you go" for anything that can change.
 ```
 
 **Round 3: Polish**
 
 ```text
-Check each day for anything rushed or too far apart, fix it, and then give me a packing checklist for [weather and activities].
+Check every day for anything rushed or too far apart, fix it, and then give me a packing checklist for [weather and activities].
 ```
 
 ### 10. A 14-Day Learning Plan

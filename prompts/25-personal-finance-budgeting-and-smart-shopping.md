@@ -20,19 +20,25 @@ From the list below, point out charges that look like subscriptions or repeating
 --- LIST END ---
 ```
 
-### 3. A Savings Plan for a Big Goal
+### 3. Build a Simple Monthly Budget
+
+```text
+Help me build a simple monthly budget. My take-home income is [amount] a month. My fixed bills are: [list with amounts]. My other regular spending last month was about: [rough amounts, or paste your category totals]. I want to save [amount, or "something"] each month for [goal]. Show a table with each category, its amount, and what's left, and flag anywhere the total goes over my income. Use only these numbers, show your arithmetic, and ask me about anything I left out.
+```
+
+### 4. Where Could I Trim $[Amount]?
+
+```text
+I want to spend about [amount] less each month. Here are my monthly totals by category: [paste]. Suggest 5 places I could trim, starting with the easiest. For each, say about how much it could save, one concrete way to do it, and what I'd give up. Mark any amount that is a guess. Don't suggest anything that affects my health or safety, and don't tell me what I must cut. I'll choose.
+```
+
+### 5. A Savings Plan for a Big Goal
 
 ```text
 I want to save [amount] for [goal] by [date]. I can set aside about [amount] per [week or month]. Show me how long it would take, and give me 3 options: keep my pace, reach the date by saving more, or reach the date by lowering the goal. Show the arithmetic step by step so I can check it, and ask me about anything I left out.
 ```
 
-### 4. Compare Two Purchases
-
-```text
-Compare these two options for me: [Option A with price and features] and [Option B with price and features]. Make a table that includes price, the features I care about ([list]), total cost over [time period] if relevant, and what I might regret about each. Use only the information I gave you, and tell me what else I should check before buying.
-```
-
-### 5. Compare Service Plans by True Cost
+### 6. Compare Service Plans by True Cost
 
 ```text
 Compare the plans below by total cost over [12] months, including setup fees, promotional prices that end, and any required extras. Show the calculation for each in a table, and list anything in the text that's unclear or that I should ask about. Use only the text I paste.
@@ -41,28 +47,22 @@ Compare the plans below by total cost over [12] months, including setup fees, pr
 --- PLANS END ---
 ```
 
-### 6. Negotiate a Bill Politely
+### 7. Negotiate a Bill Politely
 
 ```text
 Help me prepare a call to [company] to ask for a lower price on my [service]. I have been a customer for [time], I pay [amount], and I have seen a competing offer: [offer or "none"]. Write a calm opening, 3 points that I can make politely, what to say if they decline, and a closing that thanks them. Don't suggest anything dishonest.
 ```
 
-### 7. Questions Before Talking to a Bank or Advisor
+### 8. Questions Before Talking to a Bank or Advisor
 
 ```text
 I have a meeting with [a bank / a lender / a financial advisor] about [topic, such as a loan or saving for retirement]. List 10 questions I should ask, grouped under Costs and Fees, Risks, What Happens If Things Change, and What I Need to Bring. Explain any term in plain English. Don't give me advice or recommend a product.
 ```
 
-### 8. A Money Term in Plain English
+### 9. A Calm Money Talk
 
 ```text
-Explain [term, such as APR, deductible, or compound interest] in plain English with a simple example using small round numbers. Say how it might affect an everyday person, and what to ask a professional if it matters for my decision. Remind me that the details can vary by country and product.
-```
-
-### 9. A Smart-Shopping Checklist for a Big Purchase
-
-```text
-I'm thinking about buying [item] for about [price]. Ask me 8 short questions to help me decide: what problem it solves, how often I will use it, what I already own that does something similar, what else the money could do, and whether I can wait a week. After my answers, tell me what my answers suggest, without telling me what to buy.
+I want to talk with my [partner / parent / roommate] about [money topic, such as a shared budget or a big purchase]. The facts: [facts]. What matters to me: [what matters]. Write (1) a calm, kind opening of 2 or 3 sentences, (2) 3 questions that help me hear their view, (3) one sentence I can say if it gets tense, and (4) a small, specific next step to suggest. Don't blame anyone, and don't guess what they will say.
 ```
 
 ### 10. A Ten-Minute Monthly Money Check-In

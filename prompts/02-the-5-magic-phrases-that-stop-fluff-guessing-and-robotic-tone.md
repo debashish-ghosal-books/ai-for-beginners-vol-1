@@ -13,7 +13,7 @@ Do not guess or invent missing details. If you need more information to give a s
 ### 2. The No-Fluff Tone Rule
 
 ```text
-Write like a calm, direct colleague. Skip intros, conclusions, buzzwords, and exclamation points.
+Write like a calm, direct colleague. Your first sentence must state the point, and your last sentence must state a fact. Skip intros, greetings, sign-offs, conclusions, buzzwords, and exclamation points.
 ```
 
 ### 3. The Stick-to-the-Facts Rule
@@ -39,7 +39,7 @@ Do not just agree with me. Point out the 2 biggest flaws, blind spots, or risks 
 ### 1. Asking Questions Before Drafting
 
 ```text
-I need help writing [an email / a proposal / a plan] about [topic] for [audience]. My main goal is [goal]. Do not write the draft yet. Ask me up to 4 short questions to gather the details you need so the first draft hits the mark.
+I need help writing [an email / a proposal / a plan] about [topic] for [audience]. My main goal is [goal]. Do not write the draft yet. Ask me up to 4 short questions in one message to gather the details you need, and write the first draft only after I answer.
 ```
 
 ### 2. The Buzzword Broom
@@ -127,7 +127,7 @@ Question: [Your question]
 ### 12. Style-Match From Your Own Sample
 
 ```text
-Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic] using that same natural voice. Do not copy phrases word for word. Just match the rhythm and warmth.
+Study the writing style, sentence length, and tone of my sample below. Then write a new [email / post / note] about [new topic] using that same natural voice. Do not reuse any sentence, phrase, or sign-off from my sample. Just match the rhythm and warmth. Use only the topic and facts I give you, and don't invent dates, names, or details. If a date or name is missing, write it in [brackets] so I can fill it in.
 
 --- MY WRITING SAMPLE --- [Paste 1 or 2 paragraphs you wrote before]
 --- SAMPLE END ---

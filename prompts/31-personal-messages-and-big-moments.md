@@ -11,43 +11,43 @@ Help me write a short note to [name] after [loss, such as the death of their fat
 ### 2. A Toast You Can Say in a Minute
 
 ```text
-Write a toast of about 100 words, to say out loud in under a minute, for [person or couple] at [occasion]. I'm their [relationship]. Use these true details: [two or three memories, qualities, or a short story]. Start with a line that gets a smile, include one moment that shows who they are, and end by raising a glass to [a wish]. Use short sentences that are easy to say. Don't invent stories or jokes about them that I haven't described.
+Write a toast of about 100 words, to say out loud in under a minute, for [person or couple] at [occasion]. I'm their [relationship]. Use these true details: [two or three memories, qualities, or a short story]. Start with a line that gets a smile, using only the true details above, include one moment that shows who they are, and end by raising a glass to [a wish]. Use short sentences that are easy to say. Don't invent stories or jokes about them that I haven't described.
 ```
 
 ### 3. A Card Message for a Big Occasion
 
 ```text
-Write 3 different short messages for a [wedding / birthday / retirement / new baby] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [40] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and don't mention anything I haven't listed.
+Write 3 different short messages for a [wedding / birthday / retirement / new baby] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [35] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and put any fact or habit beyond that detail in [CONFIRM] brackets.
 ```
 
-### 4. An Apology to a Friend
+### 4. Congratulations That Aren't Generic
+
+```text
+Write a short congratulations message to [name] on [news, such as a new job, a baby, or finishing a degree]. I'm their [relationship]. Mention one true thing I admire or remember about them: [detail], told only as I described it. Write 2 versions: a short text of about 30 words and a card message of about 50 words. Keep both warm and sincere, with no clichés like "well deserved," and don't mention anything I haven't listed, such as a job, a family, or a future.
+```
+
+### 5. An Apology to a Friend
 
 ```text
 Help me write an apology to [friend] for [what happened, in one or two plain sentences]. What I understand about how it affected them: [your understanding]. Say sorry in the first two sentences without "but" or excuses. Say what I'll do differently: [your promise, or "I'm not sure yet"], and leave them room to answer in their own time. Keep it under 120 words, sincere, and not dramatic. Don't blame them, and don't explain my reasons.
 ```
 
-### 5. A Kind No to a Family Member
+### 6. Telling a Friend Something Hard
+
+```text
+Help me tell [friend] something hard: [what happened, in plain facts]. How it affected me: [one sentence]. What I'd like to happen: [request]. Write a message that begins by saying the friendship matters, describes what happened without blame or labels, uses "I" statements, makes one clear request, and invites their side. Keep it calm and under 150 words. Don't guess at their motives.
+```
+
+### 7. A Kind No to a Family Member
 
 ```text
 Help me tell [relative] that I can't [what, such as host the holidays this year]. The reason I'm comfortable sharing is [reason, or "none"]. What I can offer instead: [alternative, or "nothing right now"]. Write 2 versions: a text message under 60 words, and 3 or 4 sentences I can say aloud on a call. Keep both warm and clear, say no once without apologizing repeatedly, and don't invite a debate.
 ```
 
-### 6. A Thank-You for a Gift
-
-```text
-Write a short thank-you note to [name] for [gift or kindness]. Mention one real way I'll use or enjoy it: [detail]. If I didn't love the gift, don't say I did. Thank them for the thought and mention only what's true. Keep it under 60 words, warm, and in my voice: [one sample sentence of how I write].
-```
-
-### 7. A Short Tribute From a Few Memories
+### 8. A Short Tribute From a Few Memories
 
 ```text
 Help me write a short tribute to [name] for [occasion, such as a memorial, a retirement, or a milestone]. I'm their [relationship]. Here are my memories and details, in no order: [paste them]. Turn them into a tribute of about [200] words that I can read aloud in two minutes, with a simple beginning, two or three moments that show who they are, and a closing line. Use only what I've told you, and put [ADD] wherever a missing detail would make it better.
-```
-
-### 8. Reaching Out After a Long Silence
-
-```text
-I'd like to get in touch with [name], whom I haven't spoken to for [time]. We lost touch because [one sentence, or "we drifted apart"]. What I hope for: [for example, to say hello with no pressure]. Write 3 short openers, each under 60 words, that don't blame anyone, don't demand a reply, and don't pretend nothing happened. Then tell me which of the three leaves the most room for them to answer however they want.
 ```
 
 ### 9. What to Say When You Don't Know What to Say

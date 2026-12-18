@@ -14,44 +14,44 @@ Write a short, friendly note to [name], whom I last spoke with [when] when we [w
 Write a message to [name, role] asking for a 20-minute conversation. I admire [specific thing about their work, as I know it]. I would like to learn about [topic]. Offer two easy ways to say yes (a call or a coffee) and make it easy to say no without any awkwardness. Keep it under 90 words and don't flatter or exaggerate.
 ```
 
-### 3. A LinkedIn Comment That Adds Something
+### 3. A Thank-You That Keeps the Door Open
 
 ```text
-Below is a LinkedIn post. Write 3 comment options of 1 to 3 sentences each: one that shares a related experience of mine ([my real experience]), one that asks a thoughtful question, and one that respectfully adds a different point of view. Don't repeat the post back, and don't exaggerate. Use only the experience I give you.
---- POST START ---
-[Paste the post]
---- POST END ---
+Write a thank-you message to [name and role] for [what they did, such as a 30-minute call or an introduction]. Mention one specific thing I learned or one result so far: [detail]. Say what I'm going to do next with their advice: [next step], and offer to tell them how it turns out. Keep it warm and plain, with no flattery, under [80] words. Use only the details I gave you.
 ```
 
-### 4. A LinkedIn Post From Something That Really Happened
+### 4. A Conference Follow-Up
+
+```text
+Write a follow-up message to [name], whom I met at [event] on [day]. We talked about [topic]. Mention one specific thing from our conversation: [detail]. Offer [one useful thing, such as an article or an introduction, or "nothing"] and suggest a next step: [next step]. Keep it under 90 words and friendly.
+```
+
+### 5. Asking for an Introduction
+
+```text
+Write a message to [name] asking for an introduction to [person they know]. Say in one sentence why I would like to meet them ([reason]), and include a short blurb about me that [name] can forward as is, in 3 sentences, using only these facts: [my facts]. Make it easy to say no. Keep the whole message under 120 words.
+```
+
+### 6. What I Do, in Plain English
+
+```text
+Write 3 versions of a spoken answer to "What do you do?" of about 20 seconds each. Base them on this: my role is [role], I help [who] with [what problem], and I'm proudest of [real achievement]. Use everyday words that a relative could understand. Use only these facts and don't invent examples. Make one friendly, one curious, and one confident. Avoid buzzwords and clichés, and keep each to 50 words or fewer.
+```
+
+### 7. Your LinkedIn About Section
+
+```text
+Write the About section of my LinkedIn profile in the first person, about [180] words. Open with a sentence about the people I help or the problem I work on, not with my job title. Use plain language, skip buzzwords such as "passionate" or "results-driven," and don't invent achievements, numbers, or employers. Use only the facts below.
+--- MY FACTS START ---
+[Paste your current role, the work you do best, two things you're proud of, and what you'd like to do next]
+--- MY FACTS END ---
+```
+
+### 8. A LinkedIn Post From Something That Really Happened
 
 ```text
 Turn the notes below into a LinkedIn post of about [120] words. Open with a first line that makes people curious, use short paragraphs, share the lesson in plain language, and end with a question for readers. Use only my notes, write in the first person, and avoid buzzwords and hype.
 --- NOTES START ---
 [Paste what happened and what you learned]
 --- NOTES END ---
-```
-
-### 5. A Conference Follow-Up
-
-```text
-Write a follow-up message to [name], whom I met at [event] on [day]. We talked about [topic]. Mention one specific thing from our conversation: [detail]. Offer [one useful thing, such as an article or an introduction, or "nothing"] and suggest a next step: [next step]. Keep it under 90 words and friendly.
-```
-
-### 6. What I Do, in Plain English
-
-```text
-Write 3 versions of a spoken answer to "What do you do?" of about 20 seconds each. Base them on this: my role is [role], I help [who] with [what problem], and I'm proudest of [real achievement]. Use everyday words that a relative could understand. Make one friendly, one curious, and one confident. Avoid buzzwords and clichés.
-```
-
-### 7. Asking for an Introduction
-
-```text
-Write a message to [name] asking for an introduction to [person they know]. Say in one sentence why I would like to meet them ([reason]), and include a short blurb about me that [name] can forward as is, in 3 sentences, using only these facts: [my facts]. Make it easy to say no. Keep the whole message under 120 words.
-```
-
-### 8. Congratulating Someone on News
-
-```text
-Write a short congratulations message to [name] on [news]. Mention one quality or moment I really appreciated about working with them: [detail]. Keep it warm, sincere, and under 50 words, with no clichés like "well deserved" unless I say it fits.
 ```

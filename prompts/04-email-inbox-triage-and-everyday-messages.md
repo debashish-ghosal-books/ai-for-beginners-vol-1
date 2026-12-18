@@ -23,52 +23,52 @@ Read the email thread below and give me a brief in exactly three lines: (1) what
 ### 3. Bullets to a Polished Email
 
 ```text
-Turn the bullet points below into an email to my [boss / peer / client / vendor]. Keep it under [120] words, with a clear subject line and the main point in the first sentence. Use a [warm and professional] tone. Don't add facts, promises, or dates that aren't in my bullets.
+Turn the bullet points below into an email to my [boss / peer / client / vendor]. Keep it under [120] words, with a clear subject line and the main point in the first sentence. Use a [warm and professional] tone. Don't add facts, promises, or dates that aren't in my bullets, and don't offer to follow up or keep anyone updated unless a bullet says so.
 --- BULLETS START ---
 [Paste your bullet points]
 --- BULLETS END ---
 ```
 
-### 4. Soften a Blunt Draft
+### 4. Reply to This Email
 
 ```text
-Rewrite the draft below so it's kind and still clear. Keep every fact and every request exactly as written, remove anything that sounds sharp or accusatory, and keep it roughly the same length. The reader is my [relationship, such as teammate or client]. After the rewrite, list in two bullets what you softened.
+Write a reply to the email below. The reader is my [relationship, such as manager or client]. What I want to say: [your answer in one or two plain lines, such as "Yes to Tuesday, but I need the files by Monday"]. Answer every question they asked, in the order they asked it. Put my answer in the first sentence, keep it under [100] words, and use a [warm and professional] tone. Use only the facts I gave you above. If they asked something I didn't cover, write [YOUR ANSWER NEEDED] in that spot instead of guessing.
+--- THEIR EMAIL START ---
+[Paste the email you received]
+--- THEIR EMAIL END ---
+```
+
+### 5. Soften a Blunt Draft
+
+```text
+Rewrite the draft below so it's kind and still clear. Keep every fact, number, and request exactly as written, remove anything that sounds sharp or accusatory, and keep it within 20 words of the draft's length. The reader is my [relationship, such as teammate or client]. After the rewrite, list in two bullets what you softened.
 --- DRAFT START ---
 [Paste your draft]
 --- DRAFT END ---
 ```
 
-### 5. The Graceful No
+### 6. The Graceful No
 
 ```text
 Write 3 short replies declining [the request] from my [relationship]. Make one warm with an alternative, one brief and neutral, and one firm. Keep each under [60] words, apologize no more than once, and don't offer anything I have not listed here: [the alternative I can offer, or "none"].
 ```
 
-### 6. The Third Follow-Up Without the Edge
+### 7. The Third Follow-Up Without the Edge
 
 ```text
 I have emailed [person and relationship] twice about [topic] without a reply. Write a friendly third follow-up that makes it easy to answer. State the one thing I need in one sentence, offer two easy ways to reply (a yes or no, or a quick date), and say that I will [what you will do] if I have not heard back by [date]. No guilt and no sarcasm. Keep it under 80 words.
 ```
 
-### 7. A Clear Escalation When a Project Is Stuck
+### 8. A Clear Escalation When a Project Is Stuck
 
 ```text
 A project is stuck: [what's blocked]. Write an email to [person who can unblock it] that states (1) what's blocked, (2) what has already been tried, (3) the exact help I need, and (4) the date it matters by. Keep it factual and calm, assign no blame, and keep it under 150 words. Use only these facts: [paste your facts].
 ```
 
-### 8. A Delicate Apology After a Mistake
+### 9. A Delicate Apology After a Mistake
 
 ```text
 Write an apology email to my [relationship] about [what happened]. Own the mistake in the first two sentences without excuses, then say what I am doing to fix it: [my fix]. If I have told you how I will prevent a repeat, include it: [prevention, or "none yet"]. Keep it sincere, under 120 words, and free of dramatic language. Don't invent steps I have not taken.
-```
-
-### 9. A Quick Slack or Teams Update
-
-```text
-Turn the notes below into a message for [channel or person]. Lead with the status in one line, add up to 3 short bullets, and end with the one thing I need from them, if anything. Keep it casual but clear, and skip the greeting and sign-off. Use only what's in my notes, and don't add dates or promises.
---- NOTES START ---
-[Paste your notes]
---- NOTES END ---
 ```
 
 ### 10. Reply to a Difficult Email
