@@ -17,7 +17,7 @@ Write a toast of about 100 words, to say out loud in under a minute, for [person
 ### 3. A Card Message for a Big Occasion
 
 ```text
-Write 3 different short messages for a [wedding / birthday / retirement / new home] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [35] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and put any fact or habit beyond that detail in [CONFIRM] brackets.
+Write 3 different short messages for a [wedding / birthday / retirement / new home] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [35] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and put "Check this" after any fact or habit beyond that detail.
 ```
 
 ### 4. Congratulations That Aren't Generic

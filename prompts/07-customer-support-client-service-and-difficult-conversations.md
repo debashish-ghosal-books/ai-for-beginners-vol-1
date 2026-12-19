@@ -26,7 +26,7 @@ A client keeps asking for extras beyond our agreement. The agreed scope is: [sco
 ### 4. A Reusable Help-Center Reply
 
 ```text
-Turn the question and the facts below into a reusable reply for our help center. Open with a one-sentence answer, add numbered steps if there are steps, mention the most common mistake, and end with where to go if the problem continues. Use plain language for someone who has never used our product. Use only these facts, and add no reassurances or explanations of your own: [paste the facts]. Write [CONFIRM] where a detail is missing.
+Turn the question and the facts below into a reusable reply for our help center. Open with a one-sentence answer, add numbered steps if there are steps, mention the most common mistake, and end with where to go if the problem continues. Use plain language for someone who has never used our product. Use only these facts, and add no reassurances or explanations of your own: [paste the facts]. Write "Check this" where a detail is missing.
 --- QUESTION START ---
 [Paste the question]
 --- QUESTION END ---

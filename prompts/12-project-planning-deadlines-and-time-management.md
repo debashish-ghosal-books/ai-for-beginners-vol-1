@@ -47,7 +47,7 @@ My project is behind. The deadline is [date], and I have [time left]. What's don
 ### 7. Add This New Request to My Plate
 
 ```text
-My current commitments are: [list, with deadlines]. [Name, role] has just asked me to take on [the new request], due [date]. Tell me what would realistically have to move, shrink, or wait if I say yes. Then write three short replies to them, each under [70] words, calm and friendly: a yes that spells out the trade-offs, a yes with a later date, and a polite no. Use only the commitments I listed. Put any trade-off or promise I haven't stated in [CONFIRM] brackets so I can check it before I send.
+My current commitments are: [list, with deadlines]. [Name, role] has just asked me to take on [the new request], due [date]. Tell me what would realistically have to move, shrink, or wait if I say yes. Then write three short replies to them, each under [70] words, calm and friendly: a yes that spells out the trade-offs, a yes with a later date, and a polite no. Use only the commitments I listed. Put "Check this" after any trade-off or promise I haven't stated, so I can check it before I send.
 ```
 
 ### 8. The Weekly Review
