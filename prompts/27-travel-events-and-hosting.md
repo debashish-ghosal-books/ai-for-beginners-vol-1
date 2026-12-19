@@ -11,7 +11,7 @@ I'm planning [a trip / an event] for [who] around [dates or timeframe]. Don't pl
 ### 2. A Paced Day-by-Day Itinerary
 
 ```text
-Build a day-by-day plan for [number] days in [place] for [who is traveling, such as two adults and a 5-year-old, a solo traveler, or travelers in their 70s]. Pace: [relaxed / moderate]. Include no more than [3] stops a day, a rest break in the middle, and meal ideas. Group nearby places on the same day. Write "Check before you go" for opening hours, prices, and bookings, and don't state them as facts.
+Build a day-by-day plan for [number] days in [place] for [who is traveling, such as a couple, a solo traveler, or travelers in their 70s]. Pace: [relaxed / moderate]. Include no more than [3] stops a day, a rest break in the middle, and meal ideas. Group nearby places on the same day. Write "Check before you go" for opening hours, prices, and bookings, and don't state them as facts.
 ```
 
 ### 3. A Packing List for the Weather and Activities
@@ -23,7 +23,7 @@ Create a packing checklist for [number] days in [place] during [time of year], w
 ### 4. A Travel-Day Timeline
 
 ```text
-Build a timeline for my travel day: departure at [time] from [place] to [place]. Work backward from the departure to give me when to leave home, when to arrive, and what to do the night before. Add buffer time for [kids / luggage / traffic]. Use the times I give you, and write "Check airline or transit guidance" for check-in and arrival rules.
+Build a timeline for my travel day: departure at [time] from [airport or station] to [place]. Getting there from home takes me about [travel time]. Work backward from the departure to give me when to leave home, when to arrive at the [airport or station], and what to do the night before. Add buffer time for [slow walkers / luggage / traffic], and show how many minutes you added. Use the times I give you, and write "Check airline or transit guidance" for check-in and arrival rules.
 ```
 
 ### 5. Booking Emails to One Itinerary

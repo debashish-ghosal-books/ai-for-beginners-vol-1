@@ -1,4 +1,4 @@
-# Chapter 34: Fix-It, DIY, Cars & Garden
+# Chapter 33: Fix-It, DIY, Cars & Garden
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 
@@ -75,5 +75,5 @@ Make a yearly home maintenance calendar for a [house / apartment] in [climate or
 ### 11. Plants That Suit My Spot
 
 ```text
-I want to grow plants in [balcony / small yard / sunny windowsill]. Conditions: [hours of sun, wind, soil or pot size, region or climate, and how much time I have each week]. Suggest 8 plants that suit those conditions, grouped as Easiest, A Bit More Work, and A Fun Challenge, with care instructions in 2 lines each. Flag any plant that is harmful to pets or children. Tell me what to confirm with a local garden center, since local conditions vary.
+I want to grow plants in [balcony / small yard / sunny windowsill]. Conditions: [hours of sun, wind, soil or pot size, region or climate, and how much time I have each week]. Suggest 8 plants that suit those conditions, grouped as Easiest, A Bit More Work, and A Fun Challenge, with care instructions in 2 lines each. Flag any plant that is harmful to pets or people. Tell me what to confirm with a local garden center, since local conditions vary.
 ```

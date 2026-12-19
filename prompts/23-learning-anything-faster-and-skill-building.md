@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Explain It at Three Levels
 
 ```text
-Explain [topic] three times: first for a curious 10-year-old, then for a smart adult new to the subject, then for someone who works in the field. Keep each under 100 words. Then tell me what I should learn next after the second level.
+Explain [topic] three times: first for someone who has never heard of it, then for a smart adult new to the subject, then for someone who works in the field. Keep each under 100 words. Then tell me what I should learn next after the second level.
 ```
 
 ### 2. A 14-Day Plan at 20 Minutes a Day

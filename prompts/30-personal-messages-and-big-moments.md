@@ -1,4 +1,4 @@
-# Chapter 31: Personal Messages & Big Moments
+# Chapter 30: Personal Messages & Big Moments
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 
@@ -17,13 +17,13 @@ Write a toast of about 100 words, to say out loud in under a minute, for [person
 ### 3. A Card Message for a Big Occasion
 
 ```text
-Write 3 different short messages for a [wedding / birthday / retirement / new baby] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [35] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and put any fact or habit beyond that detail in [CONFIRM] brackets.
+Write 3 different short messages for a [wedding / birthday / retirement / new home] card to [person], from me, their [relationship]. Make one warm, one funny, and one brief and simple, each under [35] words. Weave in this true detail: [one memory or quality]. Don't use clichés like "wishing you all the best," and put any fact or habit beyond that detail in [CONFIRM] brackets.
 ```
 
 ### 4. Congratulations That Aren't Generic
 
 ```text
-Write a short congratulations message to [name] on [news, such as a new job, a baby, or finishing a degree]. I'm their [relationship]. Mention one true thing I admire or remember about them: [detail], told only as I described it. Write 2 versions: a short text of about 30 words and a card message of about 50 words. Keep both warm and sincere, with no clichés like "well deserved," and don't mention anything I haven't listed, such as a job, a family, or a future.
+Write a short congratulations message to [name] on [news, such as a new job, a new home, or finishing a degree]. I'm their [relationship]. Mention one true thing I admire or remember about them: [detail], told only as I described it. Write 2 versions: a short text of about 30 words and a card message of about 50 words. Keep both warm and sincere, with no clichés like "well deserved," and don't mention anything I haven't listed, such as a job, a family, or a future.
 ```
 
 ### 5. An Apology to a Friend
@@ -59,5 +59,5 @@ A friend just told me [the news, in general words, such as they lost their job o
 ### 10. A Letter to Open Later
 
 ```text
-Help me write a letter to [my child / my grandchild / myself], to be opened on [occasion or age]. First, ask me these questions one at a time: what I hope for them, a memory I want them to keep, something I learned that I wish I'd known sooner, and what I want them to know about how I feel. After my answers, shape them into a letter of about [300] words in my own voice. Keep my wording wherever you can, and don't add memories I haven't told you.
+Help me write a letter to [my partner / my friend / myself], to be opened on [occasion or date]. First, ask me these questions one at a time: what I hope for them, a memory I want them to keep, something I learned that I wish I'd known sooner, and what I want them to know about how I feel. After my answers, shape them into a letter of about [300] words in my own voice. Keep my wording wherever you can, and don't add memories I haven't told you.
 ```

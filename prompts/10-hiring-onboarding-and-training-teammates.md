@@ -23,7 +23,7 @@ Review the job posting below. Point out (1) any jargon or phrases a newcomer wou
 ### 3. Structured Interview Questions
 
 ```text
-Write 8 interview questions for a [role], the same for every candidate. Include 3 about their experience, 2 that both ask how they would handle the exact situation I describe below, without changing it, and 3 about how the person works with others. For each question, add what a strong answer might include. Don't include questions about age, marriage, children, pregnancy, health, disability, religion, race, national origin, or other personal topics.
+Write 8 interview questions for a [role], the same for every candidate. Include 3 about their experience, 2 that both ask how they would handle the exact situation I describe below, without changing it, and 3 about how the person works with others. For each question, add what a strong answer might include. Don't include questions about age, marriage, family plans, pregnancy, health, disability, religion, race, national origin, or other personal topics.
 
 Situation: [a realistic situation from the role]
 ```
@@ -31,7 +31,7 @@ Situation: [a realistic situation from the role]
 ### 4. A Simple Interview Scorecard
 
 ```text
-Create an interview scorecard for a [role], based only on the job posting below. List 5 things we are looking for. For each, give a one-line description, what a strong answer shows, what a weak answer shows, and a 1 to 4 rating scale. Use plain words, and don't include anything about age, marriage, children, pregnancy, health, disability, religion, race, national origin, or other personal topics.
+Create an interview scorecard for a [role], based only on the job posting below. List 5 things we are looking for. For each, give a one-line description, what a strong answer shows, what a weak answer shows, and a 1 to 4 rating scale. Use plain words, and don't include anything about age, marriage, family plans, pregnancy, health, disability, religion, race, national origin, or other personal topics.
 --- JOB POSTING START ---
 [Paste the posting]
 --- JOB POSTING END ---

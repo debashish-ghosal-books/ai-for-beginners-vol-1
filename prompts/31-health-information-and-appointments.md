@@ -1,4 +1,4 @@
-# Chapter 32: Health Information & Appointments
+# Chapter 31: Health Information & Appointments
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 

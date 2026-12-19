@@ -29,7 +29,7 @@ I want to build the habit of [habit]. Help me make it tiny: describe a version t
 ### 5. A Realistic Morning Routine
 
 ```text
-Help me design a morning routine of [30] minutes. My real situation: I wake up at [time], I need to leave by [time], and my constraints are [kids, commute, energy, etc.]. I want to include [2 or 3 things I care about]. Give me a simple version and a "bad morning" version that takes 10 minutes. Keep it realistic.
+Help me design a morning routine of [30] minutes. My real situation: I wake up at [time], I need to leave by [time], and my constraints are [commute, shift work, energy, etc.]. I want to include [2 or 3 things I care about]. Give me a simple version and a "bad morning" version that takes 10 minutes. Keep it realistic.
 ```
 
 ### 6. A Gentle Restart After a Rough Week

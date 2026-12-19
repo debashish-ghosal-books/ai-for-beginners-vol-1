@@ -1,4 +1,4 @@
-# Chapter 35: Building Your Personal 10-Prompt Starter Kit (Plus Master Index)
+# Chapter 34: Building Your Personal 10-Prompt Starter Kit (Plus Master Index)
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 

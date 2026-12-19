@@ -1,4 +1,4 @@
-# Chapter 33: Shopping, Gifts & Product Research
+# Chapter 32: Shopping, Gifts & Product Research
 
 Swap the [brackets] for your own details. Leave names, account numbers, and private details out, or use placeholders such as [Client A].
 

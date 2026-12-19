@@ -15,7 +15,7 @@ About Me (Use This Context for My Request):
 - Accuracy Rule: [e.g., never guess missing facts. Ask me up to 3 quick questions if anything is unclear]
 ```
 
-## Guardrail Phrases, Short Versions
+## Guardrail Phrases
 
 **Stop guessing**
 

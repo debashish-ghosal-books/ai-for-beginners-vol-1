@@ -11,7 +11,7 @@ Write a short email to my team of [number, e.g., 6] people letting them know we 
 ### 2. Getting a Summary That Fits Your Role
 
 ```text
-Read the text below and give me a summary tailored for a [your role, e.g., project manager / busy parent / small business owner]. Include: (1) a two-sentence big-picture takeaway, (2) up to 5 bullet points of what changes or matters in practice, and (3) one open question or risk to watch. Do not add outside facts not in the text.
+Read the text below and give me a summary tailored for a [your role, e.g., project manager / busy caregiver / small business owner]. Include: (1) a two-sentence big-picture takeaway, (2) up to 5 bullet points of what changes or matters in practice, and (3) one open question or risk to watch. Do not add outside facts not in the text.
 --- TEXT START ---
 [Paste article or notes here]
 --- TEXT END ---
