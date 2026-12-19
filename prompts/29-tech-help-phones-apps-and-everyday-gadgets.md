@@ -38,7 +38,7 @@ Explain what the setting "[setting name]" does on [device or app], in plain Engl
 ### 6. Steps for a Parent or Grandparent
 
 ```text
-Write step-by-step instructions for [name, such as my mother] to [task, such as join a video call] on her [device]. She's [comfortable with X / nervous about Y]. Use short steps with one action each and everyday words. If a technical word can't be avoided, explain it in brackets. After each step, say what she should see on the screen, so she knows she's on track. Add a short box called "If something looks different" with two things to try. Keep it to one page, in a layout I can print in large type.
+Write step-by-step instructions for [name, such as my mother] to [task, such as join a video call] on their [device]. They're [comfortable with X / nervous about Y]. Use short steps with one action each and everyday words. If a technical word can't be avoided, explain it in brackets. After each step, say what they should see on the screen, so they know they're on track. Add a short box called "If something looks different" with two things to try. Keep it to one page, in a layout I can print in large type.
 ```
 
 ### 7. A Clear Message to Tech Support
