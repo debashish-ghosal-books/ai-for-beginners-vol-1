@@ -15,6 +15,7 @@ The book is for people who want real help from AI chat without becoming tech exp
 - Formats: Kindle e-book and paperback (6 x 9 in, 428 pages)
 - E-book ASIN: B0HX1DDZV7
 - Paperback ISBN: 9798154639573
+- Paperback ASIN: B0HX34N2Q5
 - Published: December 2026
 - Amazon: [amazon.com/dp/B0HX1DDZV7](https://www.amazon.com/dp/B0HX1DDZV7)
 
