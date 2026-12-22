@@ -5,7 +5,7 @@ Swap the [brackets] for your own details. Leave names, account numbers, and priv
 ### 1. Honest Opening Hooks
 
 ```text
-Write 6 opening lines for a post about [topic]. My post so far: [paste it, or write "none"]. A hook is the first line that makes people keep reading. Make them honest and curious, without exaggeration, false urgency or "you won't believe." Make two start with a question, two with a short, widely known true statement about [topic] that is not about me, and two with a small moment from my experience: [moment]. Use only what I've told you, and don't invent habits or feelings. Each should be under 20 words.
+Write 6 opening lines for a post about [topic]. My post so far: [paste it, or write "none"]. A hook is the first line that makes people keep reading. Make them honest and curious, without exaggeration, false urgency or "you won't believe." Make two start with a question, two with a short, widely known true statement about [topic] that is not about me, and two with a small moment from my experience: [moment]. About me, use only what I've told you. In those last two, just retell the moment, and don't add what I thought, felt, or did next. Each should be under 20 words.
 ```
 
 ### 2. Interview Me for Post Material

@@ -20,7 +20,7 @@ Write a product description of up to [80] words for [product]. For each feature 
 ### 3. Landing Page Sections
 
 ```text
-Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and the words on the button (for example, "Book a call"). Every sentence must restate one of these facts: [facts, including the problem this solves]. Where you would need more, write [ADD: what's needed] instead of inventing it. Use plain language and no hype. Leave "[ADD: proof]" where I need a real testimonial or number.
+Draft these sections for a landing page about [offer] for [audience]: a headline and subheadline, a short paragraph on the problem, 3 benefits with one line each, how it works in 3 steps, and the words on the button (for example, "Book a call"). Every sentence must restate one of these facts: [facts, including the problem this solves]. Where you would need more, write [ADD: what's needed] instead of inventing it. Use plain language and no hype. Leave [ADD: proof] where I need a real testimonial or number.
 ```
 
 ### 4. Write Headlines to Test

@@ -53,7 +53,7 @@ I'm planning [number] days in [place] for [who]. Here are the costs I already kn
 ### 8. A Dinner-Party Timeline
 
 ```text
-I'm hosting a dinner for [number] guests on [day] at [time]. The menu: [dishes]. I have [oven / stove capacity]. Build a short timeline that works backward from the time we sit down, as a list of days and clock times: what to shop for, what to prepare ahead, what to do on the day, and what to do in the last hour. Include time to get myself ready. Mention any dish that can be made a day early.
+I'm hosting a dinner for [number] guests on [day] at [time]. The menu: [dishes]. I have [oven / stove capacity]. Build a short timeline that works backward from the time we sit down, as a list of days and clock times, earliest first: what to shop for, what to prepare ahead, what to do on the day, and what to do in the last hour. Include time to get myself ready. Mention any dish that can be made a day early.
 ```
 
 ### 9. A Party Plan and Budget
